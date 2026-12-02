@@ -1,1 +1,5 @@
-[{"t":"O Pacto","tp":"filme","s":"o-pacto","imdb":"The Covenant","ano":2023,"refazer":true}]
+[
+{"t":"Percy Jackson e o Ladrão de Raios","tp":"filme","s":"percy-jackson-e-o-ladrao-de-raios","imdb":"Percy Jackson & the Olympians: The Lightning Thief","ano":2010},
+{"t":"Percy Jackson e o Mar de Monstros","tp":"filme","s":"percy-jackson-e-o-mar-de-monstros","imdb":"Percy Jackson: Sea of Monsters","ano":2013},
+{"t":"Percy Jackson e os Olimpianos","tp":"serie","s":"percy-jackson-e-os-olimpianos","q":"Percy Jackson and the Olympians"}
+]
