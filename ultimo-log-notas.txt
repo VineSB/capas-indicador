@@ -1,15 +1,5 @@
 serie: Mars -> null
-filme: O Pacto -> The Covenant (2023) (IMDb)
-filme: Guerra Sem Regras -> The Ministry of Ungentlemanly Warfare (2024) (IMDb)
-filme: Beekeeper: Rede de Vingança -> The Beekeeper (2024) (IMDb)
-serie: Band of Brothers (Irmãos de Guerra) -> Band of Brothers (2001) (IMDb)
-serie: O Justiceiro -> The Punisher (2017) (IMDb)
-   jikan falhou: fetch failed ETIMEDOUT
-anime: Zom 100: 100 Coisas para Fazer Antes de Virar Zumbi -> Zom 100: Bucket List of the Dead (2023) (AniList) | AniList 7.6 | MAL null | Kitsu 7.9
-   jikan falhou: fetch failed ETIMEDOUT
-anime: The Wrong Way to Use Healing Magic -> The Wrong Way to Use Healing Magic (2024) (AniList) | AniList 7.5 | MAL null | Kitsu 7.7
-filme: Missão Resgate de Natal -> The Man with the Bag (2026) (IMDb)
-filme: As Novas Desventuras de Cliff Booth -> The Further Mis-Adventures of Cliff Booth (2026) (IMDb)
-   jikan falhou: fetch failed ETIMEDOUT
-anime: Mashle (3ª temporada) -> MASHLE: MAGIC AND MUSCLES (2023) (AniList) | AniList 7.6 | MAL null | Kitsu 7.7
-Pronto. Com nota: 322 de 333
+filme: Percy Jackson e o Ladrão de Raios -> Percy Jackson & the Olympians: The Lightning Thief (2010) (IMDb)
+filme: Percy Jackson e o Mar de Monstros -> Percy Jackson: Sea of Monsters (2013) (IMDb)
+serie: Percy Jackson e os Olimpianos -> Percy Jackson and the Olympians (2023) (IMDb)
+Pronto. Com nota: 325 de 336
