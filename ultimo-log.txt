@@ -1,3 +1,6 @@
-   imdb "The Covenant" 2023 -> The Covenant (2023, feature) | The Covenant (2006, feature) | The Covenant (2025, feature) | Alien: Covenant (2017, feature) | The Holcroft Covenant (1985, feature) | The Covenant (2023, feature)
-ok: O Pacto -> The Covenant (2023) (IMDb)
-Pronto. Com capa: 1. Sem capa: 0
+   imdb "Percy Jackson & the Olympians: The Lightning Thief" 2010 -> Percy Jackson & the Olympians: The Lightning Thief (2010, feature) | Percy Jackson and the Olympians (2023, TV series) | Percy Jackson & The Olympians: The Lightning Thief: Deleted Scenes (2010, video) | Percy Jackson and the Olympians: Book 1 - The Lightning Thief (2005, video) | Percy Jackson and the Olympians: The Lightning Thief Fan Film (2019, feature) | Percy Jackson and the Olympians Official Podcast (2025, podcastSeries)
+ok: Percy Jackson e o Ladrão de Raios -> Percy Jackson & the Olympians: The Lightning Thief (2010) (IMDb)
+   imdb "Percy Jackson: Sea of Monsters" 2013 -> Percy Jackson: Sea of Monsters (2013, feature) | Percy Jackson and the Olympians: Book 2 - The Sea of Monsters (2006, video) | Percy Jackson and the Olympians (2023, TV series) | A Hero's Journey: The Making of Percy Jackson and the Olympians (2024, feature) | Reigo: King of the Sea Monsters (2005, feature) | Percy Jackson and the Olympians: Book 4 - The Battle of the Labyrinth (2008, video)
+ok: Percy Jackson e o Mar de Monstros -> Percy Jackson: Sea of Monsters (2013) (IMDb)
+ok: Percy Jackson e os Olimpianos -> Percy Jackson and the Olympians (TVmaze)
+Pronto. Com capa: 3. Sem capa: 0

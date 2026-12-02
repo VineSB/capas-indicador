@@ -1234,5 +1234,17 @@
  "o-pacto": {
   "titulo": "O Pacto",
   "achou": "The Covenant (2023) (IMDb)"
+ },
+ "percy-jackson-e-o-ladrao-de-raios": {
+  "titulo": "Percy Jackson e o Ladrão de Raios",
+  "achou": "Percy Jackson & the Olympians: The Lightning Thief (2010) (IMDb)"
+ },
+ "percy-jackson-e-o-mar-de-monstros": {
+  "titulo": "Percy Jackson e o Mar de Monstros",
+  "achou": "Percy Jackson: Sea of Monsters (2013) (IMDb)"
+ },
+ "percy-jackson-e-os-olimpianos": {
+  "titulo": "Percy Jackson e os Olimpianos",
+  "achou": "Percy Jackson and the Olympians (TVmaze)"
  }
 }
