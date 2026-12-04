@@ -1,5 +1,14 @@
 serie: Mars -> null
-filme: Percy Jackson e o Ladrão de Raios -> Percy Jackson & the Olympians: The Lightning Thief (2010) (IMDb)
-filme: Percy Jackson e o Mar de Monstros -> Percy Jackson: Sea of Monsters (2013) (IMDb)
-serie: Percy Jackson e os Olimpianos -> Percy Jackson and the Olympians (2023) (IMDb)
-Pronto. Com nota: 325 de 336
+filme: Chefes de Estado -> Heads of State (2025) (IMDb)
+filme: Tempo de Guerra -> Warfare (2025) (IMDb)
+serie: Twisted Metal -> Twisted Metal (2023) (IMDb)
+serie: O Dia do Chacal -> The Day of the Jackal (2024) (IMDb)
+serie: Mestres do Ar -> Masters of the Air (2024) (IMDb)
+   jikan falhou: fetch failed ETIMEDOUT
+anime: Parasyte: The Maxim -> Parasyte -the maxim- (2014) (AniList) | AniList 8.1 | MAL null | Kitsu 8.2
+   jikan falhou: fetch failed ETIMEDOUT
+anime: Campfire Cooking in Another World -> Campfire Cooking in Another World with my Absurd Skill (2023) (AniList) | AniList 7.5 | MAL null | Kitsu 7.7
+   jikan falhou: fetch failed ETIMEDOUT
+anime: Tokyo Ghoul -> Tokyo Ghoul (2014) (AniList) | AniList 7.6 | MAL null | Kitsu 8
+serie: Harry Potter e a Pedra Filosofal (série) -> Harry Potter (2026) (IMDb)
+Pronto. Com nota: 334 de 345
