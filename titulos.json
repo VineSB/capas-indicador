@@ -1982,5 +1982,14 @@
   "tp": "serie",
   "s": "percy-jackson-e-os-olimpianos",
   "q": "Percy Jackson and the Olympians"
- }
+ },
+ {"t": "Chefes de Estado", "tp": "filme", "s": "chefes-de-estado", "imdb": "Heads of State", "ano": 2025},
+ {"t": "Tempo de Guerra", "tp": "filme", "s": "tempo-de-guerra", "imdb": "Warfare", "ano": 2025},
+ {"t": "Twisted Metal", "tp": "serie", "s": "twisted-metal", "q": "Twisted Metal"},
+ {"t": "O Dia do Chacal", "tp": "serie", "s": "o-dia-do-chacal", "q": "The Day of the Jackal"},
+ {"t": "Mestres do Ar", "tp": "serie", "s": "mestres-do-ar", "q": "Masters of the Air"},
+ {"t": "Parasyte: The Maxim", "tp": "anime", "s": "parasyte-the-maxim", "q": "Kiseijuu: Sei no Kakuritsu"},
+ {"t": "Campfire Cooking in Another World", "tp": "anime", "s": "campfire-cooking-in-another-world", "q": "Tondemo Skill de Isekai Hourou Meshi"},
+ {"t": "Tokyo Ghoul", "tp": "anime", "s": "tokyo-ghoul", "q": "Tokyo Ghoul"},
+ {"t": "Harry Potter e a Pedra Filosofal (série)", "tp": "serie", "s": "harry-potter-e-a-pedra-filosofal-serie", "q": "Harry Potter", "strict": true}
 ]
