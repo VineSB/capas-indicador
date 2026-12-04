@@ -1,6 +1,12 @@
-   imdb "Percy Jackson & the Olympians: The Lightning Thief" 2010 -> Percy Jackson & the Olympians: The Lightning Thief (2010, feature) | Percy Jackson and the Olympians (2023, TV series) | Percy Jackson & The Olympians: The Lightning Thief: Deleted Scenes (2010, video) | Percy Jackson and the Olympians: Book 1 - The Lightning Thief (2005, video) | Percy Jackson and the Olympians: The Lightning Thief Fan Film (2019, feature) | Percy Jackson and the Olympians Official Podcast (2025, podcastSeries)
-ok: Percy Jackson e o Ladrão de Raios -> Percy Jackson & the Olympians: The Lightning Thief (2010) (IMDb)
-   imdb "Percy Jackson: Sea of Monsters" 2013 -> Percy Jackson: Sea of Monsters (2013, feature) | Percy Jackson and the Olympians: Book 2 - The Sea of Monsters (2006, video) | Percy Jackson and the Olympians (2023, TV series) | A Hero's Journey: The Making of Percy Jackson and the Olympians (2024, feature) | Reigo: King of the Sea Monsters (2005, feature) | Percy Jackson and the Olympians: Book 4 - The Battle of the Labyrinth (2008, video)
-ok: Percy Jackson e o Mar de Monstros -> Percy Jackson: Sea of Monsters (2013) (IMDb)
-ok: Percy Jackson e os Olimpianos -> Percy Jackson and the Olympians (TVmaze)
-Pronto. Com capa: 3. Sem capa: 0
+   imdb "Heads of State" 2025 -> Heads of State (2025, feature) | The 24th summit of the Council of Heads of State of the Shanghai Cooperation Organization (2024, TV special) | Head of State (2003, feature) | State Farm: Talking Heads (2025, TV special) | Head of State (2016, feature) | Baracka Flacka Flames: Head of the State (2010, musicVideo) [sem img]
+ok: Chefes de Estado -> Heads of State (2025) (IMDb)
+   imdb "Warfare" 2025 -> Warfare (2025, feature) | The Ministry of Ungentlemanly Warfare (2024, feature) | Rogue Warfare (2019, feature) | Rogue Warfare: The Hunt (2019, feature) | Call of Duty: Modern Warfare 4 (2026, video game) | Rogue Warfare: Death of a Nation (2020, feature)
+ok: Tempo de Guerra -> Warfare (2025) (IMDb)
+ok: Twisted Metal -> Twisted Metal (TVmaze)
+ok: O Dia do Chacal -> The Day of the Jackal (TVmaze)
+ok: Mestres do Ar -> Masters of the Air (TVmaze)
+ok: Parasyte: The Maxim -> Parasyte -the maxim- (AniList)
+ok: Campfire Cooking in Another World -> Campfire Cooking in Another World with my Absurd Skill (AniList)
+ok: Tokyo Ghoul -> Tokyo Ghoul (AniList)
+ok: Harry Potter e a Pedra Filosofal (série) -> Harry Potter (TVmaze)
+Pronto. Com capa: 9. Sem capa: 0
