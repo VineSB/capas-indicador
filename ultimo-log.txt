@@ -1,12 +1,4 @@
-   imdb "Heads of State" 2025 -> Heads of State (2025, feature) | The 24th summit of the Council of Heads of State of the Shanghai Cooperation Organization (2024, TV special) | Head of State (2003, feature) | State Farm: Talking Heads (2025, TV special) | Head of State (2016, feature) | Baracka Flacka Flames: Head of the State (2010, musicVideo) [sem img]
-ok: Chefes de Estado -> Heads of State (2025) (IMDb)
-   imdb "Warfare" 2025 -> Warfare (2025, feature) | The Ministry of Ungentlemanly Warfare (2024, feature) | Rogue Warfare (2019, feature) | Rogue Warfare: The Hunt (2019, feature) | Call of Duty: Modern Warfare 4 (2026, video game) | Rogue Warfare: Death of a Nation (2020, feature)
-ok: Tempo de Guerra -> Warfare (2025) (IMDb)
-ok: Twisted Metal -> Twisted Metal (TVmaze)
-ok: O Dia do Chacal -> The Day of the Jackal (TVmaze)
-ok: Mestres do Ar -> Masters of the Air (TVmaze)
-ok: Parasyte: The Maxim -> Parasyte -the maxim- (AniList)
-ok: Campfire Cooking in Another World -> Campfire Cooking in Another World with my Absurd Skill (AniList)
-ok: Tokyo Ghoul -> Tokyo Ghoul (AniList)
-ok: Harry Potter e a Pedra Filosofal (série) -> Harry Potter (TVmaze)
-Pronto. Com capa: 9. Sem capa: 0
+   fonte falhou: HTTP 404 https://graphql.anilist.co
+ok: A Returner's Magic Should Be Special -> Chillin' in My 30s after Getting Fired from the Demon King's Army (Kitsu)
+ok: The World's Strongest Witch -> The World's Strongest Witch (AniList)
+Pronto. Com capa: 2. Sem capa: 0
