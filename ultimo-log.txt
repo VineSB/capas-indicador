@@ -1,4 +1,2 @@
-   fonte falhou: HTTP 404 https://graphql.anilist.co
-ok: A Returner's Magic Should Be Special -> Chillin' in My 30s after Getting Fired from the Demon King's Army (Kitsu)
-ok: The World's Strongest Witch -> The World's Strongest Witch (AniList)
-Pronto. Com capa: 2. Sem capa: 0
+ok: A Returner's Magic Should Be Special -> A Returner's Magic Should Be Special (AniList)
+Pronto. Com capa: 1. Sem capa: 0
