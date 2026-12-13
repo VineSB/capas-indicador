@@ -1983,13 +1983,130 @@
   "s": "percy-jackson-e-os-olimpianos",
   "q": "Percy Jackson and the Olympians"
  },
- {"t": "Chefes de Estado", "tp": "filme", "s": "chefes-de-estado", "imdb": "Heads of State", "ano": 2025},
- {"t": "Tempo de Guerra", "tp": "filme", "s": "tempo-de-guerra", "imdb": "Warfare", "ano": 2025},
- {"t": "Twisted Metal", "tp": "serie", "s": "twisted-metal", "q": "Twisted Metal"},
- {"t": "O Dia do Chacal", "tp": "serie", "s": "o-dia-do-chacal", "q": "The Day of the Jackal"},
- {"t": "Mestres do Ar", "tp": "serie", "s": "mestres-do-ar", "q": "Masters of the Air"},
- {"t": "Parasyte: The Maxim", "tp": "anime", "s": "parasyte-the-maxim", "q": "Kiseijuu: Sei no Kakuritsu"},
- {"t": "Campfire Cooking in Another World", "tp": "anime", "s": "campfire-cooking-in-another-world", "q": "Tondemo Skill de Isekai Hourou Meshi"},
- {"t": "Tokyo Ghoul", "tp": "anime", "s": "tokyo-ghoul", "q": "Tokyo Ghoul"},
- {"t": "Harry Potter e a Pedra Filosofal (série)", "tp": "serie", "s": "harry-potter-e-a-pedra-filosofal-serie", "q": "Harry Potter", "strict": true}
+ {
+  "t": "Chefes de Estado",
+  "tp": "filme",
+  "s": "chefes-de-estado",
+  "imdb": "Heads of State",
+  "ano": 2025
+ },
+ {
+  "t": "Tempo de Guerra",
+  "tp": "filme",
+  "s": "tempo-de-guerra",
+  "imdb": "Warfare",
+  "ano": 2025
+ },
+ {
+  "t": "Twisted Metal",
+  "tp": "serie",
+  "s": "twisted-metal",
+  "q": "Twisted Metal"
+ },
+ {
+  "t": "O Dia do Chacal",
+  "tp": "serie",
+  "s": "o-dia-do-chacal",
+  "q": "The Day of the Jackal"
+ },
+ {
+  "t": "Mestres do Ar",
+  "tp": "serie",
+  "s": "mestres-do-ar",
+  "q": "Masters of the Air"
+ },
+ {
+  "t": "Parasyte: The Maxim",
+  "tp": "anime",
+  "s": "parasyte-the-maxim",
+  "q": "Kiseijuu: Sei no Kakuritsu"
+ },
+ {
+  "t": "Campfire Cooking in Another World",
+  "tp": "anime",
+  "s": "campfire-cooking-in-another-world",
+  "q": "Tondemo Skill de Isekai Hourou Meshi"
+ },
+ {
+  "t": "Tokyo Ghoul",
+  "tp": "anime",
+  "s": "tokyo-ghoul",
+  "q": "Tokyo Ghoul"
+ },
+ {
+  "t": "Harry Potter e a Pedra Filosofal (série)",
+  "tp": "serie",
+  "s": "harry-potter-e-a-pedra-filosofal-serie",
+  "q": "Harry Potter",
+  "strict": true
+ },
+ {
+  "t": "A Returner's Magic Should Be Special",
+  "tp": "anime",
+  "s": "a-returner-s-magic-should-be-special",
+  "q": "Kikansha no Mahou wa Tokubetsu desu"
+ },
+ {
+  "t": "The World's Strongest Witch",
+  "tp": "anime",
+  "s": "the-world-s-strongest-witch",
+  "q": "The World's Strongest Witch"
+ },
+ {
+  "t": "F1: O Filme",
+  "tp": "filme",
+  "s": "f1-o-filme",
+  "imdb": "F1: The Movie",
+  "ano": 2025
+ },
+ {
+  "t": "O Sobrevivente",
+  "tp": "filme",
+  "s": "o-sobrevivente",
+  "imdb": "The Running Man",
+  "ano": 2025
+ },
+ {
+  "t": "Alita: Anjo de Combate",
+  "tp": "filme",
+  "s": "alita-anjo-de-combate",
+  "imdb": "Alita: Battle Angel",
+  "ano": 2019
+ },
+ {
+  "t": "O Último Reino (The Last Kingdom)",
+  "tp": "serie",
+  "s": "o-ultimo-reino-the-last-kingdom",
+  "q": "The Last Kingdom"
+ },
+ {
+  "t": "Alien: Earth",
+  "tp": "serie",
+  "s": "alien-earth",
+  "q": "Alien: Earth"
+ },
+ {
+  "t": "Black Sails",
+  "tp": "serie",
+  "s": "black-sails",
+  "q": "Black Sails"
+ },
+ {
+  "t": "Dungeon Meshi (Delicious in Dungeon)",
+  "tp": "anime",
+  "s": "dungeon-meshi-delicious-in-dungeon",
+  "q": "Dungeon Meshi"
+ },
+ {
+  "t": "Trigun Stampede",
+  "tp": "anime",
+  "s": "trigun-stampede",
+  "q": "Trigun Stampede"
+ },
+ {
+  "t": "The Devil Is a Part-Timer!",
+  "tp": "anime",
+  "s": "the-devil-is-a-part-timer",
+  "q": "Hataraku Maou-sama!"
+ }
 ]
