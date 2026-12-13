@@ -1,14 +1,16 @@
-serie: Mars -> null
-filme: Chefes de Estado -> Heads of State (2025) (IMDb)
-filme: Tempo de Guerra -> Warfare (2025) (IMDb)
-serie: Twisted Metal -> Twisted Metal (2023) (IMDb)
-serie: O Dia do Chacal -> The Day of the Jackal (2024) (IMDb)
-serie: Mestres do Ar -> Masters of the Air (2024) (IMDb)
+serie: Mars -> Mars (2016) (IMDb)
    jikan falhou: fetch failed ETIMEDOUT
-anime: Parasyte: The Maxim -> Parasyte -the maxim- (2014) (AniList) | AniList 8.1 | MAL null | Kitsu 8.2
+anime: A Returner's Magic Should Be Special -> A Returner's Magic Should Be Special (2023) (AniList) | AniList 6.9 | MAL null | Kitsu 7.1
    jikan falhou: fetch failed ETIMEDOUT
-anime: Campfire Cooking in Another World -> Campfire Cooking in Another World with my Absurd Skill (2023) (AniList) | AniList 7.5 | MAL null | Kitsu 7.7
+anime: The World's Strongest Witch -> The World's Strongest Witch (2026) (AniList) | AniList 7.1 | MAL null | Kitsu 7.5
+filme: F1: O Filme -> F1: The Movie (2025) (IMDb)
+filme: O Sobrevivente -> The Running Man (2025) (IMDb)
+filme: Alita: Anjo de Combate -> Alita: Battle Angel (2019) (IMDb)
+serie: O Último Reino (The Last Kingdom) -> The Last Kingdom (2015) (IMDb)
+serie: Alien: Earth -> Alien: Earth (2025) (IMDb)
+serie: Black Sails -> Black Sails (2014) (IMDb)
    jikan falhou: fetch failed ETIMEDOUT
-anime: Tokyo Ghoul -> Tokyo Ghoul (2014) (AniList) | AniList 7.6 | MAL null | Kitsu 8
-serie: Harry Potter e a Pedra Filosofal (série) -> Harry Potter (2026) (IMDb)
-Pronto. Com nota: 334 de 345
+anime: Dungeon Meshi (Delicious in Dungeon) -> Delicious in Dungeon (2024) (AniList) | AniList 8.5 | MAL null | Kitsu 8.5
+anime: Trigun Stampede -> TRIGUN STAMPEDE (2023) (AniList) | AniList 7.7 | MAL null | Kitsu 7.8
+anime: The Devil Is a Part-Timer! -> The Devil is a Part-Timer! (2013) (AniList) | AniList 7.5 | MAL null | Kitsu 8
+Pronto. Com nota: 345 de 356
