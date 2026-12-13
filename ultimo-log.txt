@@ -1,2 +1,9 @@
-ok: A Returner's Magic Should Be Special -> A Returner's Magic Should Be Special (AniList)
-Pronto. Com capa: 1. Sem capa: 0
+   imdb "The Running Man" 2025 -> Holiday Watch Guide (?, ?) | The Running Man (2025, feature) | Arnold Schwarzenegger (?, ?) | The Running Man (1987, feature) | The Running Man (1963, feature) | Night of the Running Man (1995, feature)
+ok: O Sobrevivente -> The Running Man (2025) (IMDb)
+   imdb "Alita: Battle Angel" 2019 -> Alita: Battle Angel (2019, feature) | Battle Angel (1993, TV mini-series) | Battle Angels: Capital Punishment (2007, video) [sem img] | Griff Kohout (?, ?) [sem img]
+ok: Alita: Anjo de Combate -> Alita: Battle Angel (2019) (IMDb)
+ok: O Último Reino (The Last Kingdom) -> The Last Kingdom (TVmaze)
+ok: Alien: Earth -> Alien: Earth (TVmaze)
+ok: Dungeon Meshi (Delicious in Dungeon) -> Delicious in Dungeon (AniList)
+ok: The Devil Is a Part-Timer! -> The Devil is a Part-Timer! (AniList)
+Pronto. Com capa: 6. Sem capa: 0
