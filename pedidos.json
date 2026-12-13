@@ -1,3 +1,40 @@
 [
-{"t": "A Returner's Magic Should Be Special", "tp": "anime", "s": "a-returner-s-magic-should-be-special", "q": "Kikansha no Mahou wa Tokubetsu desu", "refazer": true}
+{
+"t": "O Sobrevivente",
+"tp": "filme",
+"s": "o-sobrevivente",
+"imdb": "The Running Man",
+"ano": 2025
+},
+{
+"t": "Alita: Anjo de Combate",
+"tp": "filme",
+"s": "alita-anjo-de-combate",
+"imdb": "Alita: Battle Angel",
+"ano": 2019
+},
+{
+"t": "O Último Reino (The Last Kingdom)",
+"tp": "serie",
+"s": "o-ultimo-reino-the-last-kingdom",
+"q": "The Last Kingdom"
+},
+{
+"t": "Alien: Earth",
+"tp": "serie",
+"s": "alien-earth",
+"q": "Alien: Earth"
+},
+{
+"t": "Dungeon Meshi (Delicious in Dungeon)",
+"tp": "anime",
+"s": "dungeon-meshi-delicious-in-dungeon",
+"q": "Dungeon Meshi"
+},
+{
+"t": "The Devil Is a Part-Timer!",
+"tp": "anime",
+"s": "the-devil-is-a-part-timer",
+"q": "Hataraku Maou-sama!"
+}
 ]
