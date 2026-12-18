@@ -1,9 +1,13 @@
-   imdb "The Running Man" 2025 -> Holiday Watch Guide (?, ?) | The Running Man (2025, feature) | Arnold Schwarzenegger (?, ?) | The Running Man (1987, feature) | The Running Man (1963, feature) | Night of the Running Man (1995, feature)
-ok: O Sobrevivente -> The Running Man (2025) (IMDb)
-   imdb "Alita: Battle Angel" 2019 -> Alita: Battle Angel (2019, feature) | Battle Angel (1993, TV mini-series) | Battle Angels: Capital Punishment (2007, video) [sem img] | Griff Kohout (?, ?) [sem img]
-ok: Alita: Anjo de Combate -> Alita: Battle Angel (2019) (IMDb)
-ok: O Último Reino (The Last Kingdom) -> The Last Kingdom (TVmaze)
-ok: Alien: Earth -> Alien: Earth (TVmaze)
-ok: Dungeon Meshi (Delicious in Dungeon) -> Delicious in Dungeon (AniList)
-ok: The Devil Is a Part-Timer! -> The Devil is a Part-Timer! (AniList)
-Pronto. Com capa: 6. Sem capa: 0
+   imdb "Monkey Man" 2024 -> Monkey Man (2024, feature) | Monkey Man (2019, TV series) | Monkey Man (2017, short) | Langur the Man Monkey (2025, short) | The Monkey Man Show 1 (2021, short) | The Man Monkey (1909, short) [sem img]
+ok: Monkey Man -> Monkey Man (2024) (IMDb)
+   imdb "The Gray Man" 2022 -> The Gray Man (2022, feature) | The Gray Man: On Target (?, feature) [sem img] | The Gray Man (2007, feature) | The Man in the Gray Flannel Suit (1956, feature) | The Man in Gray (1997, feature) | The Gray Man (2002, feature) [sem img]
+ok: Agente Oculto (The Gray Man) -> The Gray Man (2022) (IMDb)
+   imdb "300" 2006 -> 300 (2006, feature) | 300: Rise of an Empire (2014, feature) | 300: The Resurgence (?, feature) | The 300 Spartans (1962, feature) | 300 (2014, TV series) | 300 and Mistakes: The Story of a Illusion (2026, short)
+ok: 300 -> 300 (2006) (IMDb)
+ok: A Roda do Tempo -> The Wheel of Time (TVmaze)
+ok: Lord of Mysteries -> Lord of Mysteries (AniList)
+ok: Goblin Slayer -> GOBLIN SLAYER (AniList)
+ok: Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real -> I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (Special) - The Legendary Dragon—Awakens (AniList)
+ok: Harry Potter (série) -> Harry Potter (TVmaze)
+ok: One-Punch Man (3ª temporada, parte 2) -> One-Punch Man (AniList)
+Pronto. Com capa: 9. Sem capa: 0

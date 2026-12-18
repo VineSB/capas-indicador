@@ -3,6 +3,10 @@
   "titulo": "3%",
   "achou": "3% (TVmaze)"
  },
+ "300": {
+  "titulo": "300",
+  "achou": "300 (2006) (IMDb)"
+ },
  "piratas-do-caribe": {
   "titulo": "Piratas do Caribe",
   "achou": "Pirates of the Caribbean: The Curse of the Black Pearl (Wikipedia pt, página exata)"
@@ -1314,5 +1318,37 @@
  "the-devil-is-a-part-timer": {
   "titulo": "The Devil Is a Part-Timer!",
   "achou": "The Devil is a Part-Timer! (AniList)"
+ },
+ "monkey-man": {
+  "titulo": "Monkey Man",
+  "achou": "Monkey Man (2024) (IMDb)"
+ },
+ "agente-oculto-the-gray-man": {
+  "titulo": "Agente Oculto (The Gray Man)",
+  "achou": "The Gray Man (2022) (IMDb)"
+ },
+ "a-roda-do-tempo": {
+  "titulo": "A Roda do Tempo",
+  "achou": "The Wheel of Time (TVmaze)"
+ },
+ "lord-of-mysteries": {
+  "titulo": "Lord of Mysteries",
+  "achou": "Lord of Mysteries (AniList)"
+ },
+ "goblin-slayer": {
+  "titulo": "Goblin Slayer",
+  "achou": "GOBLIN SLAYER (AniList)"
+ },
+ "ganhei-um-poder-apelao-em-outro-mundo-e-agora-sou-imbativel-no-mundo-real": {
+  "titulo": "Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real",
+  "achou": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (Special) - The Legendary Dragon—Awakens (AniList)"
+ },
+ "harry-potter-serie": {
+  "titulo": "Harry Potter (série)",
+  "achou": "Harry Potter (TVmaze)"
+ },
+ "one-punch-man-3-temporada-parte-2": {
+  "titulo": "One-Punch Man (3ª temporada, parte 2)",
+  "achou": "One-Punch Man (AniList)"
  }
 }
