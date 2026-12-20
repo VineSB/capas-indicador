@@ -2108,5 +2108,74 @@
   "tp": "anime",
   "s": "the-devil-is-a-part-timer",
   "q": "Hataraku Maou-sama!"
+ },
+ {
+  "t": "Monkey Man",
+  "tp": "filme",
+  "s": "monkey-man",
+  "imdb": "Monkey Man",
+  "ano": 2024
+ },
+ {
+  "t": "Agente Oculto (The Gray Man)",
+  "tp": "filme",
+  "s": "agente-oculto-the-gray-man",
+  "imdb": "The Gray Man",
+  "ano": 2022
+ },
+ {
+  "t": "300",
+  "tp": "filme",
+  "s": "300",
+  "imdb": "300",
+  "ano": 2006
+ },
+ {
+  "t": "Shōgun",
+  "tp": "serie",
+  "s": "shogun",
+  "q": "Shōgun"
+ },
+ {
+  "t": "Narcos",
+  "tp": "serie",
+  "s": "narcos",
+  "q": "Narcos"
+ },
+ {
+  "t": "A Roda do Tempo",
+  "tp": "serie",
+  "s": "a-roda-do-tempo",
+  "q": "The Wheel of Time"
+ },
+ {
+  "t": "Lord of Mysteries",
+  "tp": "anime",
+  "s": "lord-of-mysteries",
+  "q": "Lord of Mysteries"
+ },
+ {
+  "t": "Goblin Slayer",
+  "tp": "anime",
+  "s": "goblin-slayer",
+  "q": "Goblin Slayer"
+ },
+ {
+  "t": "Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real",
+  "tp": "anime",
+  "s": "ganhei-um-poder-apelao-em-outro-mundo-e-agora-sou-imbativel-no-mundo-real",
+  "q": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too"
+ },
+ {
+  "t": "Harry Potter (série)",
+  "tp": "serie",
+  "s": "harry-potter-serie",
+  "q": "Harry Potter"
+ },
+ {
+  "t": "One-Punch Man (3ª temporada, parte 2)",
+  "tp": "anime",
+  "s": "one-punch-man-3-temporada-parte-2",
+  "q": "One-Punch Man"
  }
 ]
