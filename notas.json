@@ -1,4 +1,15 @@
 {
+ "300": {
+  "t": "300",
+  "tp": "filme",
+  "imdb": {
+   "id": "tt0416449",
+   "exato": true,
+   "nota": 7.6,
+   "votos": 926571
+  },
+  "achou": "300 (2006) (IMDb)"
+ },
  "rush": {
   "t": "Rush",
   "tp": "filme",
@@ -6,7 +17,7 @@
    "id": "tt1979320",
    "exato": true,
    "nota": 8.1,
-   "votos": 571525
+   "votos": 571907
   },
   "achou": "Rush (2013) (IMDb)"
  },
@@ -17,7 +28,7 @@
    "id": "tt5232792",
    "exato": true,
    "nota": 7.3,
-   "votos": 115580
+   "votos": 115655
   },
   "achou": "Lost in Space (2018) (IMDb)"
  },
@@ -56,7 +67,7 @@
    "id": "tt2661044",
    "exato": true,
    "nota": 7.5,
-   "votos": 310545
+   "votos": 310744
   },
   "achou": "The 100 (2014) (IMDb)"
  },
@@ -95,7 +106,7 @@
    "id": "tt1951265",
    "exato": true,
    "nota": 6.6,
-   "votos": 567566
+   "votos": 569001
   },
   "achou": "The Hunger Games: Mockingjay - Part 1 (2014) (IMDb)"
  },
@@ -106,7 +117,7 @@
    "id": "tt1520211",
    "exato": true,
    "nota": 8.1,
-   "votos": 1224605
+   "votos": 1225200
   },
   "achou": "The Walking Dead (2010) (IMDb)"
  },
@@ -117,7 +128,7 @@
    "id": "tt1375670",
    "exato": true,
    "nota": 6,
-   "votos": 322464
+   "votos": 322706
   },
   "achou": "Grown Ups (2010) (IMDb)"
  },
@@ -142,7 +153,7 @@
    "id": "tt7221388",
    "exato": true,
    "nota": 8.4,
-   "votos": 248829
+   "votos": 248996
   },
   "achou": "Cobra Kai (2018) (IMDb)"
  },
@@ -167,7 +178,7 @@
    "id": "tt10545296",
    "exato": true,
    "nota": 6.6,
-   "votos": 205554
+   "votos": 207108
   },
   "achou": "The Hunger Games: The Ballad of Songbirds & Snakes (2023) (IMDb)"
  },
@@ -192,7 +203,7 @@
    "id": "tt13016388",
    "exato": true,
    "nota": 7.5,
-   "votos": 188747
+   "votos": 189067
   },
   "achou": "3 Body Problem (2024) (IMDb)"
  },
@@ -217,7 +228,7 @@
    "id": "tt2369135",
    "exato": true,
    "nota": 6.4,
-   "votos": 189458
+   "votos": 189544
   },
   "achou": "Need for Speed (2014) (IMDb)"
  },
@@ -228,7 +239,7 @@
    "id": "tt4123430",
    "exato": true,
    "nota": 6.5,
-   "votos": 337913
+   "votos": 338139
   },
   "achou": "Fantastic Beasts: The Crimes of Grindelwald (2018) (IMDb)"
  },
@@ -253,7 +264,7 @@
    "id": "tt26576161",
    "exato": true,
    "nota": 7.5,
-   "votos": 33759
+   "votos": 33882
   },
   "achou": "The Terminal List: Dark Wolf (2025) (IMDb)"
  },
@@ -278,7 +289,7 @@
    "id": "tt2908446",
    "exato": true,
    "nota": 6.2,
-   "votos": 276294
+   "votos": 276485
   },
   "achou": "The Divergent Series: Insurgent (2015) (IMDb)"
  },
@@ -289,7 +300,7 @@
    "id": "tt5057054",
    "exato": true,
    "nota": 8,
-   "votos": 198859
+   "votos": 198991
   },
   "achou": "Jack Ryan (2018) (IMDb)"
  },
@@ -300,7 +311,7 @@
    "id": "tt4500922",
    "exato": true,
    "nota": 6.3,
-   "votos": 199631
+   "votos": 199940
   },
   "achou": "Maze Runner: The Death Cure (2018) (IMDb)"
  },
@@ -311,7 +322,7 @@
    "id": "tt7949218",
    "exato": true,
    "nota": 7.6,
-   "votos": 113758
+   "votos": 113851
   },
   "achou": "See (2019) (IMDb)"
  },
@@ -322,7 +333,7 @@
    "id": "tt1950186",
    "exato": false,
    "nota": 8.1,
-   "votos": 594886
+   "votos": 595565
   },
   "achou": "Ford v Ferrari (2019) (IMDb)"
  },
@@ -332,8 +343,8 @@
   "imdb": {
    "id": "tt7888964",
    "exato": true,
-   "nota": 7.4,
-   "votos": 411908
+   "nota": 7.3,
+   "votos": 413089
   },
   "achou": "Nobody (2021) (IMDb)"
  },
@@ -344,7 +355,7 @@
    "id": "tt13603966",
    "exato": true,
    "nota": 5.7,
-   "votos": 70197
+   "votos": 70227
   },
   "achou": "Heart of Stone (2023) (IMDb)"
  },
@@ -369,7 +380,7 @@
    "id": "tt4495098",
    "exato": true,
    "nota": 7.1,
-   "votos": 141165
+   "votos": 141320
   },
   "achou": "Gran Turismo (2023) (IMDb)"
  },
@@ -380,7 +391,7 @@
    "id": "tt5753856",
    "exato": true,
    "nota": 8.7,
-   "votos": 571453
+   "votos": 572190
   },
   "achou": "Dark (2017) (IMDb)"
  },
@@ -391,7 +402,7 @@
    "id": "tt1392170",
    "exato": true,
    "nota": 7.2,
-   "votos": 1115765
+   "votos": 1118077
   },
   "achou": "The Hunger Games (2012) (IMDb)"
  },
@@ -402,7 +413,7 @@
    "id": "tt3183660",
    "exato": true,
    "nota": 7.2,
-   "votos": 549348
+   "votos": 549666
   },
   "achou": "Fantastic Beasts and Where to Find Them (2016) (IMDb)"
  },
@@ -413,7 +424,7 @@
    "id": "tt13918776",
    "exato": true,
    "nota": 7.4,
-   "votos": 167109
+   "votos": 167257
   },
   "achou": "The Night Agent (2023) (IMDb)"
  },
@@ -466,7 +477,7 @@
    "id": "tt3410834",
    "exato": true,
    "nota": 5.7,
-   "votos": 150543
+   "votos": 150696
   },
   "achou": "The Divergent Series: Allegiant (2016) (IMDb)"
  },
@@ -477,7 +488,7 @@
    "id": "tt5884052",
    "exato": true,
    "nota": 6.5,
-   "votos": 201430
+   "votos": 201562
   },
   "achou": "Pokémon: Detective Pikachu (2019) (IMDb)"
  },
@@ -488,7 +499,7 @@
    "id": "tt1951264",
    "exato": true,
    "nota": 7.5,
-   "votos": 799655
+   "votos": 801397
   },
   "achou": "The Hunger Games: Catching Fire (2013) (IMDb)"
  },
@@ -499,7 +510,7 @@
    "id": "tt4046784",
    "exato": true,
    "nota": 6.3,
-   "votos": 316365
+   "votos": 316702
   },
   "achou": "Maze Runner: The Scorch Trials (2015) (IMDb)"
  },
@@ -510,7 +521,7 @@
    "id": "tt14331144",
    "exato": true,
    "nota": 7.8,
-   "votos": 69095
+   "votos": 69240
   },
   "achou": "Jujutsu Kaisen 0 (2021) (IMDb)"
  },
@@ -535,7 +546,7 @@
    "id": "tt2531336",
    "exato": true,
    "nota": 7.5,
-   "votos": 167687
+   "votos": 167945
   },
   "achou": "Lupin (2021) (IMDb)"
  },
@@ -546,7 +557,7 @@
    "id": "tt4649466",
    "exato": true,
    "nota": 6.7,
-   "votos": 408879
+   "votos": 409134
   },
   "achou": "Kingsman: The Golden Circle (2017) (IMDb)"
  },
@@ -585,7 +596,7 @@
    "id": "tt0460637",
    "exato": true,
    "nota": 7.6,
-   "votos": 47322
+   "votos": 47358
   },
   "achou": "Everybody Hates Chris (2005) (IMDb)"
  },
@@ -624,7 +635,7 @@
    "id": "tt1790864",
    "exato": true,
    "nota": 6.8,
-   "votos": 578135
+   "votos": 578713
   },
   "achou": "The Maze Runner (2014) (IMDb)"
  },
@@ -635,7 +646,7 @@
    "id": "tt1853728",
    "exato": true,
    "nota": 8.5,
-   "votos": 1931281
+   "votos": 1932618
   },
   "achou": "Django Unchained (2012) (IMDb)"
  },
@@ -646,7 +657,7 @@
    "id": "tt1840309",
    "exato": true,
    "nota": 6.6,
-   "votos": 526514
+   "votos": 526833
   },
   "achou": "Divergent (2014) (IMDb)"
  },
@@ -657,7 +668,7 @@
    "id": "tt2449638",
    "exato": true,
    "nota": 4.2,
-   "votos": 2466
+   "votos": 2467
   },
   "achou": "Atomica (2017) (IMDb)"
  },
@@ -682,7 +693,7 @@
    "id": "tt38208306",
    "exato": true,
    "nota": 5.4,
-   "votos": 129
+   "votos": 130
   },
   "achou": "Agentes Muito Especiais (2025) (IMDb)"
  },
@@ -693,7 +704,7 @@
    "id": "tt13159924",
    "exato": true,
    "nota": 7.6,
-   "votos": 159156
+   "votos": 159313
   },
   "achou": "Gen V (2023) (IMDb)"
  },
@@ -760,7 +771,7 @@
    "id": "tt2802144",
    "exato": true,
    "nota": 7.7,
-   "votos": 788885
+   "votos": 789319
   },
   "achou": "Kingsman: The Secret Service (2014) (IMDb)"
  },
@@ -771,7 +782,7 @@
    "id": "tt8111088",
    "exato": true,
    "nota": 8.6,
-   "votos": 671549
+   "votos": 672044
   },
   "achou": "The Mandalorian (2019) (IMDb)"
  },
@@ -782,7 +793,7 @@
    "id": "tt3397884",
    "exato": true,
    "nota": 7.7,
-   "votos": 556930
+   "votos": 557496
   },
   "achou": "Sicario (2015) (IMDb)"
  },
@@ -793,7 +804,7 @@
    "id": "tt4123432",
    "exato": true,
    "nota": 6.2,
-   "votos": 197952
+   "votos": 198174
   },
   "achou": "Fantastic Beasts: The Secrets of Dumbledore (2022) (IMDb)"
  },
@@ -818,7 +829,7 @@
    "id": "tt1951266",
    "exato": true,
    "nota": 6.6,
-   "votos": 434366
+   "votos": 435713
   },
   "achou": "The Hunger Games: Mockingjay - Part 2 (2015) (IMDb)"
  },
@@ -843,7 +854,7 @@
    "id": "tt1972591",
    "exato": true,
    "nota": 6.7,
-   "votos": 252125
+   "votos": 252253
   },
   "achou": "King Arthur: Legend of the Sword (2017) (IMDb)"
  },
@@ -882,7 +893,7 @@
    "id": "tt2403776",
    "exato": true,
    "nota": 7.5,
-   "votos": 127098
+   "votos": 127160
   },
   "achou": "Shadow and Bone (2021) (IMDb)"
  },
@@ -893,7 +904,7 @@
    "id": "tt3230854",
    "exato": true,
    "nota": 8.5,
-   "votos": 197013
+   "votos": 197165
   },
   "achou": "The Expanse (2015) (IMDb)"
  },
@@ -904,7 +915,7 @@
    "id": "tt2261227",
    "exato": true,
    "nota": 7.9,
-   "votos": 205607
+   "votos": 205705
   },
   "achou": "Altered Carbon (2018) (IMDb)"
  },
@@ -929,7 +940,7 @@
    "id": "tt7772588",
    "exato": true,
    "nota": 8.1,
-   "votos": 95339
+   "votos": 95459
   },
   "achou": "For All Mankind (2019) (IMDb)"
  },
@@ -940,7 +951,7 @@
    "id": "tt3393786",
    "exato": true,
    "nota": 6.2,
-   "votos": 197460
+   "votos": 197601
   },
   "achou": "Jack Reacher: Never Go Back (2016) (IMDb)"
  },
@@ -951,7 +962,7 @@
    "id": "tt19231492",
    "exato": true,
    "nota": 7.6,
-   "votos": 88843
+   "votos": 89143
   },
   "achou": "Dark Matter (2024) (IMDb)"
  },
@@ -962,7 +973,7 @@
    "id": "tt11311302",
    "exato": true,
    "nota": 7.4,
-   "votos": 73371
+   "votos": 73437
   },
   "achou": "Vikings: Valhalla (2022) (IMDb)"
  },
@@ -1001,7 +1012,7 @@
    "id": "tt19395018",
    "exato": true,
    "nota": 6.7,
-   "votos": 22739
+   "votos": 22760
   },
   "achou": "Constellation (2024) (IMDb)"
  },
@@ -1012,7 +1023,7 @@
    "id": "tt9170108",
    "exato": true,
    "nota": 7.4,
-   "votos": 94299
+   "votos": 94357
   },
   "achou": "Raised by Wolves (2020) (IMDb)"
  },
@@ -1093,7 +1104,7 @@
    "id": "tt5743796",
    "exato": true,
    "nota": 8.4,
-   "votos": 55112
+   "votos": 55150
   },
   "achou": "Warrior (2019) (IMDb)"
  },
@@ -1128,7 +1139,7 @@
    "id": "tt15239678",
    "exato": false,
    "nota": 8.4,
-   "votos": 815058
+   "votos": 823302
   },
   "achou": "Dune: Part Two (2024) (IMDb)"
  },
@@ -1139,7 +1150,7 @@
    "id": "tt4196776",
    "exato": true,
    "nota": 6.6,
-   "votos": 262428
+   "votos": 262612
   },
   "achou": "Jason Bourne (2016) (IMDb)"
  },
@@ -1150,7 +1161,7 @@
    "id": "tt1124373",
    "exato": true,
    "nota": 8.5,
-   "votos": 363324
+   "votos": 363535
   },
   "achou": "Sons of Anarchy (2008) (IMDb)"
  },
@@ -1203,7 +1214,7 @@
    "id": "tt27995113",
    "exato": true,
    "nota": 7.2,
-   "votos": 85422
+   "votos": 86048
   },
   "achou": "Black Doves (2024) (IMDb)"
  },
@@ -1214,7 +1225,7 @@
    "id": "tt34384661",
    "exato": true,
    "nota": 7.8,
-   "votos": 36390
+   "votos": 37132
   },
   "achou": "Godzilla Minus Zero (2026) (IMDb)"
  },
@@ -1224,8 +1235,8 @@
   "imdb": {
    "id": "tt35866986",
    "exato": false,
-   "nota": 6.3,
-   "votos": 9499
+   "nota": 6.2,
+   "votos": 12821
   },
   "achou": "How to Rob a Bank (2026) (IMDb)"
  },
@@ -1234,7 +1245,9 @@
   "tp": "filme",
   "imdb": {
    "id": "tt21357150",
-   "exato": false
+   "exato": false,
+   "nota": 6.9,
+   "votos": 130450
   },
   "achou": "Avengers: Doomsday (2026) (IMDb)"
  },
@@ -2083,7 +2096,7 @@
    "id": "tt3032476",
    "exato": true,
    "nota": 9,
-   "votos": 882084
+   "votos": 883355
   },
   "achou": "Better Call Saul (2015) (IMDb)"
  },
@@ -2094,7 +2107,7 @@
    "id": "tt10919420",
    "exato": true,
    "nota": 7.9,
-   "votos": 785817
+   "votos": 786453
   },
   "achou": "Squid Game (2021) (IMDb)"
  },
@@ -2105,7 +2118,7 @@
    "id": "tt4574334",
    "exato": true,
    "nota": 8.6,
-   "votos": 1761317
+   "votos": 1763085
   },
   "achou": "Stranger Things (2016) (IMDb)"
  },
@@ -2116,7 +2129,7 @@
    "id": "tt0455275",
    "exato": true,
    "nota": 8.3,
-   "votos": 686108
+   "votos": 686512
   },
   "achou": "Prison Break (2005) (IMDb)"
  },
@@ -2127,7 +2140,7 @@
    "id": "tt6468322",
    "exato": false,
    "nota": 8.2,
-   "votos": 625344
+   "votos": 625756
   },
   "achou": "Money Heist (2017) (IMDb)"
  },
@@ -2138,7 +2151,7 @@
    "id": "tt2085059",
    "exato": true,
    "nota": 8.7,
-   "votos": 756503
+   "votos": 756983
   },
   "achou": "Black Mirror (2011) (IMDb)"
  },
@@ -2149,7 +2162,7 @@
    "id": "tt31510819",
    "exato": true,
    "nota": 8.4,
-   "votos": 154135
+   "votos": 155967
   },
   "achou": "MobLand (2025) (IMDb)"
  },
@@ -2160,7 +2173,7 @@
    "id": "tt6741278",
    "exato": true,
    "nota": 8.7,
-   "votos": 357978
+   "votos": 358381
   },
   "achou": "Invincible (2021) (IMDb)"
  },
@@ -2171,7 +2184,7 @@
    "id": "tt2442560",
    "exato": true,
    "nota": 8.7,
-   "votos": 801765
+   "votos": 802400
   },
   "achou": "Peaky Blinders (2013) (IMDb)"
  },
@@ -2182,7 +2195,7 @@
    "id": "tt1190634",
    "exato": true,
    "nota": 8.5,
-   "votos": 1039775
+   "votos": 1040814
   },
   "achou": "The Boys (2019) (IMDb)"
  },
@@ -2193,7 +2206,7 @@
    "id": "tt3581920",
    "exato": true,
    "nota": 8.4,
-   "votos": 758071
+   "votos": 758548
   },
   "achou": "The Last of Us (2023) (IMDb)"
  },
@@ -2204,7 +2217,7 @@
    "id": "tt11198330",
    "exato": false,
    "nota": 8.2,
-   "votos": 580336
+   "votos": 581079
   },
   "achou": "House of the Dragon (2022) (IMDb)"
  },
@@ -2215,7 +2228,7 @@
    "id": "tt9288030",
    "exato": true,
    "nota": 8,
-   "votos": 332449
+   "votos": 333292
   },
   "achou": "Reacher (2022) (IMDb)"
  },
@@ -2226,7 +2239,7 @@
    "id": "tt11743610",
    "exato": false,
    "nota": 7.9,
-   "votos": 139382
+   "votos": 139774
   },
   "achou": "The Terminal List (2022) (IMDb)"
  },
@@ -2237,7 +2250,7 @@
    "id": "tt0903747",
    "exato": true,
    "nota": 9.5,
-   "votos": 2714593
+   "votos": 2717153
   },
   "achou": "Breaking Bad (2008) (IMDb)"
  },
@@ -2248,7 +2261,7 @@
    "id": "tt2306299",
    "exato": true,
    "nota": 8.5,
-   "votos": 654549
+   "votos": 654905
   },
   "achou": "Vikings (2013) (IMDb)"
  },
@@ -2259,7 +2272,7 @@
    "id": "tt5180504",
    "exato": true,
    "nota": 7.8,
-   "votos": 628912
+   "votos": 629222
   },
   "achou": "The Witcher (2019) (IMDb)"
  },
@@ -2270,7 +2283,7 @@
    "id": "tt12637874",
    "exato": true,
    "nota": 8.3,
-   "votos": 409454
+   "votos": 409889
   },
   "achou": "Fallout (2024) (IMDb)"
  },
@@ -2281,7 +2294,7 @@
    "id": "tt0944947",
    "exato": true,
    "nota": 9.2,
-   "votos": 2691652
+   "votos": 2693595
   },
   "achou": "Game of Thrones (2011) (IMDb)"
  },
@@ -2292,7 +2305,7 @@
    "id": "tt0460681",
    "exato": false,
    "nota": 8.4,
-   "votos": 554676
+   "votos": 555060
   },
   "achou": "Supernatural (2005) (IMDb)"
  },
@@ -2303,7 +2316,7 @@
    "id": "tt0861739",
    "exato": false,
    "nota": 8,
-   "votos": 122242
+   "votos": 122322
   },
   "achou": "Elite Squad (2007) (IMDb)"
  },
@@ -2314,7 +2327,7 @@
    "id": "tt1392190",
    "exato": false,
    "nota": 8.1,
-   "votos": 1230244
+   "votos": 1231051
   },
   "achou": "Mad Max: Fury Road (2015) (IMDb)"
  },
@@ -2325,7 +2338,7 @@
    "id": "tt0117060",
    "exato": false,
    "nota": 7.2,
-   "votos": 527181
+   "votos": 527505
   },
   "achou": "Mission: Impossible (1996) (IMDb)"
  },
@@ -2336,7 +2349,7 @@
    "id": "tt0816692",
    "exato": false,
    "nota": 8.7,
-   "votos": 2645054
+   "votos": 2648158
   },
   "achou": "Interstellar (2014) (IMDb)"
  },
@@ -2347,7 +2360,7 @@
    "id": "tt1320253",
    "exato": false,
    "nota": 6.4,
-   "votos": 384669
+   "votos": 384809
   },
   "achou": "The Expendables (2010) (IMDb)"
  },
@@ -2358,7 +2371,7 @@
    "id": "tt1677720",
    "exato": true,
    "nota": 7.4,
-   "votos": 557103
+   "votos": 557592
   },
   "achou": "Ready Player One (2018) (IMDb)"
  },
@@ -2369,7 +2382,7 @@
    "id": "tt6264654",
    "exato": true,
    "nota": 7.1,
-   "votos": 503092
+   "votos": 503593
   },
   "achou": "Free Guy (2021) (IMDb)"
  },
@@ -2380,7 +2393,7 @@
    "id": "tt1464335",
    "exato": true,
    "nota": 6.3,
-   "votos": 311502
+   "votos": 311739
   },
   "achou": "Uncharted (2022) (IMDb)"
  },
@@ -2391,7 +2404,7 @@
    "id": "tt0478970",
    "exato": false,
    "nota": 7.2,
-   "votos": 803231
+   "votos": 804426
   },
   "achou": "Ant-Man (2015) (IMDb)"
  },
@@ -2401,8 +2414,8 @@
   "imdb": {
    "id": "tt7888964",
    "exato": true,
-   "nota": 7.4,
-   "votos": 411908
+   "nota": 7.3,
+   "votos": 413089
   },
   "achou": "Nobody (2021) (IMDb)"
  },
@@ -2413,7 +2426,7 @@
    "id": "tt28996126",
    "exato": true,
    "nota": 6.3,
-   "votos": 108863
+   "votos": 109360
   },
   "achou": "Nobody 2 (2025) (IMDb)"
  },
@@ -2424,7 +2437,7 @@
    "id": "tt1745960",
    "exato": true,
    "nota": 8.2,
-   "votos": 916477
+   "votos": 917394
   },
   "achou": "Top Gun: Maverick (2022) (IMDb)"
  },
@@ -2435,7 +2448,7 @@
    "id": "tt4495098",
    "exato": true,
    "nota": 7.1,
-   "votos": 141165
+   "votos": 141320
   },
   "achou": "Gran Turismo (2023) (IMDb)"
  },
@@ -2446,7 +2459,7 @@
    "id": "tt1631867",
    "exato": true,
    "nota": 7.9,
-   "votos": 823504
+   "votos": 824139
   },
   "achou": "Edge of Tomorrow (2014) (IMDb)"
  },
@@ -2457,7 +2470,7 @@
    "id": "tt0112442",
    "exato": true,
    "nota": 6.8,
-   "votos": 321152
+   "votos": 321312
   },
   "achou": "Bad Boys (1995) (IMDb)"
  },
@@ -2468,7 +2481,7 @@
    "id": "tt12263384",
    "exato": false,
    "nota": 7,
-   "votos": 178496
+   "votos": 178690
   },
   "achou": "Extraction II (2023) (IMDb)"
  },
@@ -2479,7 +2492,7 @@
    "id": "tt0455944",
    "exato": false,
    "nota": 7.3,
-   "votos": 476320
+   "votos": 476636
   },
   "achou": "The Equalizer (2014) (IMDb)"
  },
@@ -2490,7 +2503,7 @@
    "id": "tt2140479",
    "exato": true,
    "nota": 7.3,
-   "votos": 407326
+   "votos": 407630
   },
   "achou": "The Accountant (2016) (IMDb)"
  },
@@ -2501,7 +2514,7 @@
    "id": "tt7068946",
    "exato": false,
    "nota": 6.6,
-   "votos": 139605
+   "votos": 139839
   },
   "achou": "The Accountant 2 (2025) (IMDb)"
  },
@@ -2512,7 +2525,7 @@
    "id": "tt7181546",
    "exato": true,
    "nota": 6.8,
-   "votos": 167466
+   "votos": 167926
   },
   "achou": "Ballerina (2025) (IMDb)"
  },
@@ -2523,7 +2536,7 @@
    "id": "tt0325980",
    "exato": true,
    "nota": 8.1,
-   "votos": 1356848
+   "votos": 1357760
   },
   "achou": "Pirates of the Caribbean: The Curse of the Black Pearl (2003) (IMDb)"
  },
@@ -2534,7 +2547,7 @@
    "id": "tt0800369",
    "exato": true,
    "nota": 7,
-   "votos": 993576
+   "votos": 995021
   },
   "achou": "Thor (2011) (IMDb)"
  },
@@ -2545,7 +2558,7 @@
    "id": "tt1211837",
    "exato": false,
    "nota": 7.5,
-   "votos": 907691
+   "votos": 909121
   },
   "achou": "Doctor Strange (2016) (IMDb)"
  },
@@ -2556,7 +2569,7 @@
    "id": "tt9376612",
    "exato": false,
    "nota": 7.3,
-   "votos": 512728
+   "votos": 514988
   },
   "achou": "Shang-Chi and the Legend of the Ten Rings (2021) (IMDb)"
  },
@@ -2567,7 +2580,7 @@
    "id": "tt0120737",
    "exato": true,
    "nota": 8.9,
-   "votos": 2258641
+   "votos": 2260397
   },
   "achou": "The Lord of the Rings: The Fellowship of the Ring (2001) (IMDb)"
  },
@@ -2578,7 +2591,7 @@
    "id": "tt0241527",
    "exato": false,
    "nota": 7.7,
-   "votos": 978949
+   "votos": 980160
   },
   "achou": "Harry Potter and the Sorcerer's Stone (2001) (IMDb)"
  },
@@ -2589,7 +2602,7 @@
    "id": "tt2737304",
    "exato": true,
    "nota": 6.6,
-   "votos": 430861
+   "votos": 431088
   },
   "achou": "Bird Box (2018) (IMDb)"
  },
@@ -2600,7 +2613,7 @@
    "id": "tt0133093",
    "exato": false,
    "nota": 8.7,
-   "votos": 2299596
+   "votos": 2301202
   },
   "achou": "The Matrix (1999) (IMDb)"
  },
@@ -2611,7 +2624,7 @@
    "id": "tt0234215",
    "exato": false,
    "nota": 7.2,
-   "votos": 681039
+   "votos": 681449
   },
   "achou": "The Matrix Reloaded (2003) (IMDb)"
  },
@@ -2622,7 +2635,7 @@
    "id": "tt0242653",
    "exato": false,
    "nota": 6.8,
-   "votos": 583699
+   "votos": 584036
   },
   "achou": "The Matrix Revolutions (2003) (IMDb)"
  },
@@ -2633,7 +2646,7 @@
    "id": "tt10838180",
    "exato": false,
    "nota": 5.6,
-   "votos": 309523
+   "votos": 309842
   },
   "achou": "The Matrix Resurrections (2021) (IMDb)"
  },
@@ -2644,7 +2657,7 @@
    "id": "tt2250912",
    "exato": true,
    "nota": 7.4,
-   "votos": 851001
+   "votos": 852644
   },
   "achou": "Spider-Man: Homecoming (2017) (IMDb)"
  },
@@ -2655,7 +2668,7 @@
    "id": "tt6320628",
    "exato": false,
    "nota": 7.3,
-   "votos": 688638
+   "votos": 690367
   },
   "achou": "Spider-Man: Far from Home (2019) (IMDb)"
  },
@@ -2666,7 +2679,7 @@
    "id": "tt10872600",
    "exato": true,
    "nota": 8.1,
-   "votos": 1094745
+   "votos": 1097492
   },
   "achou": "Spider-Man: No Way Home (2021) (IMDb)"
  },
@@ -2677,7 +2690,7 @@
    "id": "tt0848228",
    "exato": true,
    "nota": 8,
-   "votos": 1596965
+   "votos": 1600086
   },
   "achou": "The Avengers (2012) (IMDb)"
  },
@@ -2688,7 +2701,7 @@
    "id": "tt2395427",
    "exato": false,
    "nota": 7.3,
-   "votos": 1034843
+   "votos": 1037652
   },
   "achou": "Avengers: Age of Ultron (2015) (IMDb)"
  },
@@ -2699,7 +2712,7 @@
    "id": "tt4154756",
    "exato": false,
    "nota": 8.4,
-   "votos": 1430903
+   "votos": 1435323
   },
   "achou": "Avengers: Infinity War (2018) (IMDb)"
  },
@@ -2710,7 +2723,7 @@
    "id": "tt4154796",
    "exato": true,
    "nota": 8.4,
-   "votos": 1516623
+   "votos": 1521700
   },
   "achou": "Avengers: Endgame (2019) (IMDb)"
  },
@@ -2721,7 +2734,7 @@
    "id": "tt0371746",
    "exato": false,
    "nota": 7.9,
-   "votos": 1262744
+   "votos": 1264604
   },
   "achou": "Iron Man (2008) (IMDb)"
  },
@@ -2732,7 +2745,7 @@
    "id": "tt1228705",
    "exato": false,
    "nota": 6.9,
-   "votos": 967506
+   "votos": 968893
   },
   "achou": "Iron Man 2 (2010) (IMDb)"
  },
@@ -2743,7 +2756,7 @@
    "id": "tt1300854",
    "exato": false,
    "nota": 7.1,
-   "votos": 993475
+   "votos": 994856
   },
   "achou": "Iron Man 3 (2013) (IMDb)"
  },
@@ -2754,7 +2767,7 @@
    "id": "tt2015381",
    "exato": true,
    "nota": 8,
-   "votos": 1396261
+   "votos": 1397718
   },
   "achou": "Guardians of the Galaxy (2014) (IMDb)"
  },
@@ -2765,7 +2778,7 @@
    "id": "tt3896198",
    "exato": false,
    "nota": 7.6,
-   "votos": 856399
+   "votos": 857656
   },
   "achou": "Guardians of the Galaxy: Vol. 2 (2017) (IMDb)"
  },
@@ -2776,7 +2789,7 @@
    "id": "tt6791350",
    "exato": true,
    "nota": 7.9,
-   "votos": 497194
+   "votos": 498642
   },
   "achou": "Guardians of the Galaxy Vol. 3 (2023) (IMDb)"
  },
@@ -2787,7 +2800,7 @@
    "id": "tt1431045",
    "exato": true,
    "nota": 8,
-   "votos": 1282244
+   "votos": 1283410
   },
   "achou": "Deadpool (2016) (IMDb)"
  },
@@ -2798,7 +2811,7 @@
    "id": "tt5463162",
    "exato": true,
    "nota": 7.6,
-   "votos": 766126
+   "votos": 767172
   },
   "achou": "Deadpool 2 (2018) (IMDb)"
  },
@@ -2809,7 +2822,7 @@
    "id": "tt6263850",
    "exato": true,
    "nota": 7.5,
-   "votos": 607326
+   "votos": 610112
   },
   "achou": "Deadpool & Wolverine (2024) (IMDb)"
  },
@@ -2820,7 +2833,7 @@
    "id": "tt0232500",
    "exato": true,
    "nota": 6.8,
-   "votos": 471066
+   "votos": 471444
   },
   "achou": "The Fast and the Furious (2001) (IMDb)"
  },
@@ -2831,7 +2844,7 @@
    "id": "tt0322259",
    "exato": true,
    "nota": 6,
-   "votos": 333509
+   "votos": 333801
   },
   "achou": "2 Fast 2 Furious (2003) (IMDb)"
  },
@@ -2842,7 +2855,7 @@
    "id": "tt0463985",
    "exato": true,
    "nota": 6.1,
-   "votos": 342325
+   "votos": 342666
   },
   "achou": "The Fast and the Furious: Tokyo Drift (2006) (IMDb)"
  },
@@ -2853,7 +2866,7 @@
    "id": "tt1119646",
    "exato": true,
    "nota": 7.7,
-   "votos": 953203
+   "votos": 953791
   },
   "achou": "The Hangover (2009) (IMDb)"
  },
@@ -2864,7 +2877,7 @@
    "id": "tt1411697",
    "exato": true,
    "nota": 6.5,
-   "votos": 590865
+   "votos": 591224
   },
   "achou": "The Hangover Part II (2011) (IMDb)"
  },
@@ -2875,7 +2888,7 @@
    "id": "tt1951261",
    "exato": false,
    "nota": 5.9,
-   "votos": 372515
+   "votos": 372776
   },
   "achou": "The Hangover Part III (2013) (IMDb)"
  },
@@ -2886,7 +2899,7 @@
    "id": "tt2911666",
    "exato": true,
    "nota": 7.5,
-   "votos": 848465
+   "votos": 849117
   },
   "achou": "John Wick (2014) (IMDb)"
  },
@@ -2897,7 +2910,7 @@
    "id": "tt4425200",
    "exato": true,
    "nota": 7.4,
-   "votos": 584129
+   "votos": 584591
   },
   "achou": "John Wick: Chapter 2 (2017) (IMDb)"
  },
@@ -2908,7 +2921,7 @@
    "id": "tt6146586",
    "exato": true,
    "nota": 7.4,
-   "votos": 493081
+   "votos": 493471
   },
   "achou": "John Wick: Chapter 3 - Parabellum (2019) (IMDb)"
  },
@@ -2919,7 +2932,7 @@
    "id": "tt10366206",
    "exato": false,
    "nota": 7.6,
-   "votos": 424684
+   "votos": 425098
   },
   "achou": "John Wick: Chapter 4 (2023) (IMDb)"
  },
@@ -2930,7 +2943,7 @@
    "id": "tt3659388",
    "exato": false,
    "nota": 8,
-   "votos": 1039147
+   "votos": 1039932
   },
   "achou": "The Martian (2015) (IMDb)"
  },
@@ -2941,7 +2954,7 @@
    "id": "tt12042730",
    "exato": false,
    "nota": 8.2,
-   "votos": 622912
+   "votos": 630133
   },
   "achou": "Project Hail Mary (2026) (IMDb)"
  },
@@ -2952,7 +2965,7 @@
    "id": "tt8936646",
    "exato": true,
    "nota": 6.8,
-   "votos": 296671
+   "votos": 296896
   },
   "achou": "Extraction (2020) (IMDb)"
  },
@@ -2993,7 +3006,7 @@
    "id": "tt8787802",
    "exato": true,
    "nota": 6.6,
-   "votos": 27438
+   "votos": 27442
   },
   "achou": "Away (2020) (IMDb)",
   "tvmaze": {
@@ -3007,7 +3020,7 @@
    "id": "tt4939064",
    "exato": true,
    "nota": 7.4,
-   "votos": 15689
+   "votos": 15691
   },
   "achou": "Mars (2016) (IMDb)",
   "tvmaze": {
@@ -3049,7 +3062,7 @@
    "id": "tt2283362",
    "exato": true,
    "nota": 6.9,
-   "votos": 517669
+   "votos": 518272
   },
   "achou": "Jumanji: Welcome to the Jungle (2017) (IMDb)"
  },
@@ -3060,7 +3073,7 @@
    "id": "tt0458339",
    "exato": true,
    "nota": 6.9,
-   "votos": 998288
+   "votos": 1000054
   },
   "achou": "Captain America: The First Avenger (2011) (IMDb)"
  },
@@ -3071,7 +3084,7 @@
    "id": "tt2713180",
    "exato": true,
    "nota": 7.6,
-   "votos": 624953
+   "votos": 625333
   },
   "achou": "Fury (2014) (IMDb)"
  },
@@ -3082,7 +3095,7 @@
    "id": "tt0107290",
    "exato": true,
    "nota": 8.2,
-   "votos": 1209292
+   "votos": 1210069
   },
   "achou": "Jurassic Park (1993) (IMDb)"
  },
@@ -3093,7 +3106,7 @@
    "id": "tt1825683",
    "exato": true,
    "nota": 7.3,
-   "votos": 935857
+   "votos": 937224
   },
   "achou": "Black Panther (2018) (IMDb)"
  },
@@ -3104,7 +3117,7 @@
    "id": "tt1219289",
    "exato": true,
    "nota": 7.4,
-   "votos": 658689
+   "votos": 658984
   },
   "achou": "Limitless (2011) (IMDb)"
  },
@@ -3129,7 +3142,7 @@
    "id": "tt1103153",
    "exato": true,
    "nota": 5.5,
-   "votos": 100686
+   "votos": 100727
   },
   "achou": "Killers (2010) (IMDb)"
  },
@@ -3140,7 +3153,7 @@
    "id": "tt1013743",
    "exato": true,
    "nota": 6.3,
-   "votos": 227738
+   "votos": 227846
   },
   "achou": "Knight and Day (2010) (IMDb)"
  },
@@ -3151,7 +3164,7 @@
    "id": "tt13320622",
    "exato": true,
    "nota": 6.1,
-   "votos": 181299
+   "votos": 181613
   },
   "achou": "The Lost City (2022) (IMDb)"
  },
@@ -3162,7 +3175,7 @@
    "id": "tt1013743",
    "exato": true,
    "nota": 6.3,
-   "votos": 227738
+   "votos": 227846
   },
   "achou": "Knight and Day (2010) (IMDb)"
  },
@@ -3187,7 +3200,7 @@
    "id": "tt0356910",
    "exato": true,
    "nota": 6.5,
-   "votos": 607234
+   "votos": 607602
   },
   "achou": "Mr. & Mrs. Smith (2005) (IMDb)"
  },
@@ -3198,7 +3211,7 @@
    "id": "tt0356910",
    "exato": true,
    "nota": 6.5,
-   "votos": 607234
+   "votos": 607602
   },
   "achou": "Mr. & Mrs. Smith (2005) (IMDb)"
  },
@@ -3237,7 +3250,7 @@
    "id": "tt12593682",
    "exato": true,
    "nota": 7.3,
-   "votos": 554885
+   "votos": 555491
   },
   "achou": "Bullet Train (2022) (IMDb)"
  },
@@ -3248,7 +3261,7 @@
    "id": "tt1375666",
    "exato": true,
    "nota": 8.8,
-   "votos": 2897583
+   "votos": 2899727
   },
   "achou": "Inception (2010) (IMDb)"
  },
@@ -3259,7 +3272,7 @@
    "id": "tt0172495",
    "exato": true,
    "nota": 8.5,
-   "votos": 1899274
+   "votos": 1900524
   },
   "achou": "Gladiator (2000) (IMDb)"
  },
@@ -3270,7 +3283,7 @@
    "id": "tt3322312",
    "exato": true,
    "nota": 8.6,
-   "votos": 547553
+   "votos": 548024
   },
   "achou": "Daredevil (2015) (IMDb)"
  },
@@ -3281,7 +3294,7 @@
    "id": "tt9253284",
    "exato": true,
    "nota": 8.6,
-   "votos": 292271
+   "votos": 292671
   },
   "achou": "Andor (2022) (IMDb)"
  },
@@ -3292,7 +3305,7 @@
    "id": "tt14688458",
    "exato": true,
    "nota": 8.1,
-   "votos": 258100
+   "votos": 259000
   },
   "achou": "Silo (2023) (IMDb)"
  },
@@ -3317,7 +3330,7 @@
    "id": "tt32558705",
    "exato": true,
    "nota": 7.4,
-   "votos": 65120
+   "votos": 71698
   },
   "achou": "The Hunger Games: Sunrise on the Reaping (2026) (IMDb)"
  },
@@ -3600,7 +3613,7 @@
    "id": "tt1684562",
    "exato": true,
    "nota": 6.8,
-   "votos": 278714
+   "votos": 279041
   },
   "achou": "The Fall Guy (2024) (IMDb)"
  },
@@ -3611,7 +3624,7 @@
    "id": "tt0418279",
    "exato": true,
    "nota": 7.1,
-   "votos": 731728
+   "votos": 732128
   },
   "achou": "Transformers (2007) (IMDb)"
  },
@@ -3622,7 +3635,7 @@
    "id": "tt3766354",
    "exato": true,
    "nota": 6.7,
-   "votos": 236027
+   "votos": 236258
   },
   "achou": "The Equalizer 2 (2018) (IMDb)"
  },
@@ -3633,7 +3646,7 @@
    "id": "tt2017109",
    "exato": true,
    "nota": 8.4,
-   "votos": 154555
+   "votos": 154770
   },
   "achou": "Banshee (2013) (IMDb)"
  },
@@ -3644,7 +3657,7 @@
    "id": "tt14186672",
    "exato": true,
    "nota": 8.2,
-   "votos": 121354
+   "votos": 121671
   },
   "achou": "Landman (2024) (IMDb)"
  },
@@ -3655,7 +3668,7 @@
    "id": "tt5875444",
    "exato": true,
    "nota": 8.4,
-   "votos": 174721
+   "votos": 175593
   },
   "achou": "Slow Horses (2022) (IMDb)"
  },
@@ -3708,7 +3721,7 @@
    "id": "tt16358384",
    "exato": true,
    "nota": 7.9,
-   "votos": 126611
+   "votos": 127278
   },
   "achou": "Tulsa King (2022) (IMDb)"
  },
@@ -3719,7 +3732,7 @@
    "id": "tt18224594",
    "exato": true,
    "nota": 6.5,
-   "votos": 18719
+   "votos": 21503
   },
   "achou": "Blade Runner 2099 (2026) (IMDb)"
  },
@@ -3744,7 +3757,7 @@
    "id": "tt9140554",
    "exato": true,
    "nota": 8.2,
-   "votos": 501952
+   "votos": 504996
   },
   "achou": "Loki (2021) (IMDb)"
  },
@@ -3791,7 +3804,7 @@
    "id": "tt0095016",
    "exato": true,
    "nota": 8.2,
-   "votos": 1048206
+   "votos": 1049894
   },
   "achou": "Die Hard (1988) (IMDb)"
  },
@@ -3802,7 +3815,7 @@
    "id": "tt8936646",
    "exato": true,
    "nota": 6.8,
-   "votos": 296671
+   "votos": 296896
   },
   "achou": "Extraction (2020) (IMDb)"
  },
@@ -3813,7 +3826,7 @@
    "id": "tt4912910",
    "exato": true,
    "nota": 7.7,
-   "votos": 428082
+   "votos": 428386
   },
   "achou": "Mission: Impossible - Fallout (2018) (IMDb)"
  },
@@ -3824,7 +3837,7 @@
    "id": "tt1649418",
    "exato": true,
    "nota": 6.5,
-   "votos": 281795
+   "votos": 282071
   },
   "achou": "The Gray Man (2022) (IMDb)"
  },
@@ -3835,7 +3848,7 @@
    "id": "tt7991608",
    "exato": true,
    "nota": 6.3,
-   "votos": 363603
+   "votos": 363877
   },
   "achou": "Red Notice (2021) (IMDb)"
  },
@@ -3846,7 +3859,7 @@
    "id": "tt39370926",
    "exato": true,
    "nota": 6.1,
-   "votos": 2061
+   "votos": 2165
   },
   "achou": "Never Surrender (2026) (IMDb)"
  },
@@ -3857,7 +3870,7 @@
    "id": "tt0773262",
    "exato": true,
    "nota": 8.6,
-   "votos": 968295
+   "votos": 969454
   },
   "achou": "Dexter (2006) (IMDb)"
  },
@@ -3868,7 +3881,7 @@
    "id": "tt10795658",
    "exato": true,
    "nota": 7.8,
-   "votos": 155132
+   "votos": 155338
   },
   "achou": "Alice in Borderland (2020) (IMDb)"
  },
@@ -3921,7 +3934,7 @@
    "id": "tt4873118",
    "exato": true,
    "nota": 7.5,
-   "votos": 221286
+   "votos": 221574
   },
   "achou": "The Covenant (2023) (IMDb)"
  },
@@ -3932,7 +3945,7 @@
    "id": "tt5177120",
    "exato": true,
    "nota": 6.8,
-   "votos": 179868
+   "votos": 180405
   },
   "achou": "The Ministry of Ungentlemanly Warfare (2024) (IMDb)"
  },
@@ -3943,7 +3956,7 @@
    "id": "tt15314262",
    "exato": true,
    "nota": 6.3,
-   "votos": 190128
+   "votos": 190430
   },
   "achou": "The Beekeeper (2024) (IMDb)"
  },
@@ -3954,7 +3967,7 @@
    "id": "tt0185906",
    "exato": true,
    "nota": 9.4,
-   "votos": 615555
+   "votos": 616209
   },
   "achou": "Band of Brothers (2001) (IMDb)"
  },
@@ -3965,7 +3978,7 @@
    "id": "tt5675620",
    "exato": true,
    "nota": 8.4,
-   "votos": 319126
+   "votos": 319551
   },
   "achou": "The Punisher (2017) (IMDb)"
  },
@@ -4004,7 +4017,7 @@
    "id": "tt16995302",
    "exato": true,
    "nota": 5.6,
-   "votos": 17884
+   "votos": 24598
   },
   "achou": "The Man with the Bag (2026) (IMDb)"
  },
@@ -4015,7 +4028,7 @@
    "id": "tt36408401",
    "exato": true,
    "nota": 7.7,
-   "votos": 8159
+   "votos": 8710
   },
   "achou": "The Further Mis-Adventures of Cliff Booth (2026) (IMDb)"
  },
@@ -4040,7 +4053,7 @@
    "id": "tt0814255",
    "exato": true,
    "nota": 5.9,
-   "votos": 219765
+   "votos": 219923
   },
   "achou": "Percy Jackson & the Olympians: The Lightning Thief (2010) (IMDb)"
  },
@@ -4051,7 +4064,7 @@
    "id": "tt1854564",
    "exato": true,
    "nota": 5.7,
-   "votos": 136861
+   "votos": 136957
   },
   "achou": "Percy Jackson: Sea of Monsters (2013) (IMDb)"
  },
@@ -4062,7 +4075,7 @@
    "id": "tt12324366",
    "exato": true,
    "nota": 7,
-   "votos": 58697
+   "votos": 59553
   },
   "achou": "Percy Jackson and the Olympians (2023) (IMDb)"
  },
@@ -4073,7 +4086,7 @@
    "id": "tt13357520",
    "exato": true,
    "nota": 6.4,
-   "votos": 74128
+   "votos": 74242
   },
   "achou": "Heads of State (2025) (IMDb)"
  },
@@ -4084,7 +4097,7 @@
    "id": "tt31434639",
    "exato": true,
    "nota": 7.1,
-   "votos": 119992
+   "votos": 120299
   },
   "achou": "Warfare (2025) (IMDb)"
  },
@@ -4095,7 +4108,7 @@
    "id": "tt14261112",
    "exato": true,
    "nota": 7.3,
-   "votos": 41456
+   "votos": 41489
   },
   "achou": "Twisted Metal (2023) (IMDb)"
  },
@@ -4106,7 +4119,7 @@
    "id": "tt24053860",
    "exato": true,
    "nota": 8.1,
-   "votos": 141742
+   "votos": 142139
   },
   "achou": "The Day of the Jackal (2024) (IMDb)"
  },
@@ -4117,7 +4130,7 @@
    "id": "tt2640044",
    "exato": true,
    "nota": 7.8,
-   "votos": 73586
+   "votos": 73695
   },
   "achou": "Masters of the Air (2024) (IMDb)"
  },
@@ -4207,7 +4220,7 @@
    "id": "tt16311594",
    "exato": true,
    "nota": 7.6,
-   "votos": 406116
+   "votos": 407271
   },
   "achou": "F1: The Movie (2025) (IMDb)"
  },
@@ -4218,7 +4231,7 @@
    "id": "tt14107334",
    "exato": true,
    "nota": 6.3,
-   "votos": 129513
+   "votos": 129856
   },
   "achou": "The Running Man (2025) (IMDb)"
  },
@@ -4229,7 +4242,7 @@
    "id": "tt0437086",
    "exato": true,
    "nota": 7.3,
-   "votos": 329836
+   "votos": 330051
   },
   "achou": "Alita: Battle Angel (2019) (IMDb)"
  },
@@ -4240,7 +4253,7 @@
    "id": "tt4179452",
    "exato": true,
    "nota": 8.5,
-   "votos": 195254
+   "votos": 195406
   },
   "achou": "The Last Kingdom (2015) (IMDb)"
  },
@@ -4251,7 +4264,7 @@
    "id": "tt13623632",
    "exato": true,
    "nota": 7.1,
-   "votos": 112670
+   "votos": 112859
   },
   "achou": "Alien: Earth (2025) (IMDb)"
  },
@@ -4262,7 +4275,7 @@
    "id": "tt2375692",
    "exato": true,
    "nota": 8.2,
-   "votos": 128317
+   "votos": 128403
   },
   "achou": "Black Sails (2014) (IMDb)"
  },
@@ -4306,6 +4319,126 @@
    "nota": 8,
    "votos": 112901,
    "achou": "The Devil is a Part-Timer!"
+  }
+ },
+ "monkey-man": {
+  "t": "Monkey Man",
+  "tp": "filme",
+  "imdb": {
+   "id": "tt9214772",
+   "exato": true,
+   "nota": 6.8,
+   "votos": 102495
+  },
+  "achou": "Monkey Man (2024) (IMDb)"
+ },
+ "agente-oculto-the-gray-man": {
+  "t": "Agente Oculto (The Gray Man)",
+  "tp": "filme",
+  "imdb": {
+   "id": "tt1649418",
+   "exato": true,
+   "nota": 6.5,
+   "votos": 282071
+  },
+  "achou": "The Gray Man (2022) (IMDb)"
+ },
+ "shogun": {
+  "t": "Shōgun",
+  "tp": "serie",
+  "imdb": {
+   "id": "tt2788316",
+   "exato": true,
+   "nota": 8.6,
+   "votos": 256950
+  },
+  "achou": "Shōgun (2024) (IMDb)"
+ },
+ "narcos": {
+  "t": "Narcos",
+  "tp": "serie",
+  "imdb": {
+   "id": "tt2707408",
+   "exato": true,
+   "nota": 8.7,
+   "votos": 541505
+  },
+  "achou": "Narcos (2015) (IMDb)"
+ },
+ "a-roda-do-tempo": {
+  "t": "A Roda do Tempo",
+  "tp": "serie",
+  "imdb": {
+   "id": "tt7462410",
+   "exato": true,
+   "nota": 7.2,
+   "votos": 167225
+  },
+  "achou": "The Wheel of Time (2021) (IMDb)"
+ },
+ "lord-of-mysteries": {
+  "t": "Lord of Mysteries",
+  "tp": "anime",
+  "achou": "Lord of Mysteries (2025) (AniList)",
+  "anilist": {
+   "nota": 8.5
+  },
+  "mal": null,
+  "kitsu": {
+   "nota": 8.4,
+   "votos": 3393,
+   "achou": "Guimi Zhi Zhu"
+  }
+ },
+ "goblin-slayer": {
+  "t": "Goblin Slayer",
+  "tp": "anime",
+  "achou": "GOBLIN SLAYER (2018) (AniList)",
+  "anilist": {
+   "nota": 7.1
+  },
+  "mal": null,
+  "kitsu": {
+   "nota": 7.4,
+   "votos": 50586,
+   "achou": "Goblin Slayer"
+  }
+ },
+ "ganhei-um-poder-apelao-em-outro-mundo-e-agora-sou-imbativel-no-mundo-real": {
+  "t": "Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real",
+  "tp": "anime",
+  "achou": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (2023) (AniList)",
+  "anilist": {
+   "nota": 6.3
+  },
+  "mal": null,
+  "kitsu": {
+   "nota": 6.5,
+   "votos": 8119,
+   "achou": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta"
+  }
+ },
+ "harry-potter-serie": {
+  "t": "Harry Potter (série)",
+  "tp": "serie",
+  "imdb": {
+   "id": "tt13918446",
+   "exato": true
+  },
+  "achou": "Harry Potter (2026) (IMDb)"
+ },
+ "one-punch-man-3-temporada-parte-2": {
+  "t": "One-Punch Man (3ª temporada, parte 2)",
+  "tp": "anime",
+  "achou": "One-Punch Man (2015) (AniList)",
+  "anilist": {
+   "nota": 8.2
+  },
+  "mal": null,
+  "kitsu": {
+   "nota": 8.3,
+   "votos": 540854,
+   "achou": "One Punch Man"
   }
  }
 }

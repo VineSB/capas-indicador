@@ -1,16 +1,15 @@
-serie: Mars -> Mars (2016) (IMDb)
+filme: Monkey Man -> Monkey Man (2024) (IMDb)
+filme: Agente Oculto (The Gray Man) -> The Gray Man (2022) (IMDb)
+filme: 300 -> 300 (2006) (IMDb)
+serie: Shōgun -> Shōgun (2024) (IMDb)
+serie: Narcos -> Narcos (2015) (IMDb)
+serie: A Roda do Tempo -> The Wheel of Time (2021) (IMDb)
    jikan falhou: fetch failed ETIMEDOUT
-anime: A Returner's Magic Should Be Special -> A Returner's Magic Should Be Special (2023) (AniList) | AniList 6.9 | MAL null | Kitsu 7.1
+anime: Lord of Mysteries -> Lord of Mysteries (2025) (AniList) | AniList 8.5 | MAL null | Kitsu 8.4
    jikan falhou: fetch failed ETIMEDOUT
-anime: The World's Strongest Witch -> The World's Strongest Witch (2026) (AniList) | AniList 7.1 | MAL null | Kitsu 7.5
-filme: F1: O Filme -> F1: The Movie (2025) (IMDb)
-filme: O Sobrevivente -> The Running Man (2025) (IMDb)
-filme: Alita: Anjo de Combate -> Alita: Battle Angel (2019) (IMDb)
-serie: O Último Reino (The Last Kingdom) -> The Last Kingdom (2015) (IMDb)
-serie: Alien: Earth -> Alien: Earth (2025) (IMDb)
-serie: Black Sails -> Black Sails (2014) (IMDb)
+anime: Goblin Slayer -> GOBLIN SLAYER (2018) (AniList) | AniList 7.1 | MAL null | Kitsu 7.4
    jikan falhou: fetch failed ETIMEDOUT
-anime: Dungeon Meshi (Delicious in Dungeon) -> Delicious in Dungeon (2024) (AniList) | AniList 8.5 | MAL null | Kitsu 8.5
-anime: Trigun Stampede -> TRIGUN STAMPEDE (2023) (AniList) | AniList 7.7 | MAL null | Kitsu 7.8
-anime: The Devil Is a Part-Timer! -> The Devil is a Part-Timer! (2013) (AniList) | AniList 7.5 | MAL null | Kitsu 8
-Pronto. Com nota: 345 de 356
+anime: Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real -> I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (2023) (AniList) | AniList 6.3 | MAL null | Kitsu 6.5
+serie: Harry Potter (série) -> Harry Potter (2026) (IMDb)
+anime: One-Punch Man (3ª temporada, parte 2) -> One-Punch Man (2015) (AniList) | AniList 8.2 | MAL null | Kitsu 8.3
+Pronto. Com nota: 356 de 367
