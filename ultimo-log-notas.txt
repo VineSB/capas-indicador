@@ -1,15 +1,36 @@
-filme: Monkey Man -> Monkey Man (2024) (IMDb)
-filme: Agente Oculto (The Gray Man) -> The Gray Man (2022) (IMDb)
-filme: 300 -> 300 (2006) (IMDb)
-serie: Shōgun -> Shōgun (2024) (IMDb)
-serie: Narcos -> Narcos (2015) (IMDb)
-serie: A Roda do Tempo -> The Wheel of Time (2021) (IMDb)
+filme: Atômica -> Atomic Blonde (2017) (IMDb)
    jikan falhou: fetch failed ETIMEDOUT
-anime: Lord of Mysteries -> Lord of Mysteries (2025) (AniList) | AniList 8.5 | MAL null | Kitsu 8.4
+anime: Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku Shite Mita. -> There was a Cute Girl in the Hero’s Party, so I Tried Confessing to Her (2026) (AniList) | AniList 6.2 | MAL null | Kitsu 6.5
    jikan falhou: fetch failed ETIMEDOUT
-anime: Goblin Slayer -> GOBLIN SLAYER (2018) (AniList) | AniList 7.1 | MAL null | Kitsu 7.4
+anime: Uma Aventureira em Seu Dia a Dia -> An Adventurer’s Daily Grind at Age 29 (2026) (AniList) | AniList 6.4 | MAL null | Kitsu 6.8
    jikan falhou: fetch failed ETIMEDOUT
-anime: Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real -> I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (2023) (AniList) | AniList 6.3 | MAL null | Kitsu 6.5
-serie: Harry Potter (série) -> Harry Potter (2026) (IMDb)
-anime: One-Punch Man (3ª temporada, parte 2) -> One-Punch Man (2015) (AniList) | AniList 8.2 | MAL null | Kitsu 8.3
-Pronto. Com nota: 356 de 367
+anime: Noble Reincarnation: Born Blessed, So I'll Obtain Overwhelming Power -> Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power (2026) (AniList) | AniList 6.6 | MAL null | Kitsu 6.8
+anime: O Mago da Corte Exilado Quer Viver em Paz -> The Banished Court Magician Aims to Become the Strongest (2025) (AniList) | AniList 6.3 | MAL null | Kitsu 6.6
+anime: Yuusha Party wo Oidasareta Kiyoubinbou -> Jack-of-All-Trades, Party of None (2026) (AniList) | AniList 6.7 | MAL null | Kitsu 6.9
+anime: Sakamoto Desu ga? -> Haven't You Heard? I'm Sakamoto (2016) (AniList) | AniList 7.3 | MAL null | Kitsu 7.6
+anime: PSYREN -> PSYREN (2026) (AniList) | AniList 6.9 | MAL null | Kitsu null
+serie: Arcane -> Arcane (2021) (IMDb)
+filme: Busca Implacável -> Taken (2008) (IMDb)
+serie: Ozark -> Ozark (2017) (IMDb)
+filme: Godzilla Minus One -> Godzilla Minus One (2023) (IMDb)
+filme: Círculo de Fogo -> Pacific Rim (2013) (IMDb)
+filme: Em Ritmo de Fuga -> Baby Driver (2017) (IMDb)
+filme: Velozes & Furiosos: Hobbs & Shaw -> Fast & Furious Presents: Hobbs & Shaw (2019) (IMDb)
+filme: Furiosa: Uma Saga Mad Max -> Furiosa: A Mad Max Saga (2024) (IMDb)
+filme: Oblivion -> Oblivion (2013) (IMDb)
+filme: Thunderbolts* -> Thunderbolts* (2025) (IMDb)
+filme: Anjos da Lei -> 21 Jump Street (2012) (IMDb)
+filme: Gente Grande 2 -> Grown Ups 2 (2013) (IMDb)
+serie: O Cavaleiro dos Sete Reinos -> A Knight of the Seven Kingdoms (2026) (IMDb)
+serie: Gangs of London -> Gangs of London (2020) (IMDb)
+serie: Spartacus -> Spartacus (2010) (IMDb)
+serie: The Gentlemen -> The Gentlemen (2024) (IMDb)
+serie: Neagley: Detetive Particular -> Neagley (2026) (IMDb)
+anime: Tokyo Revengers -> Tokyo Revengers (2021) (AniList) | AniList 7.7 | MAL null | Kitsu 8.2
+anime: Baki -> BAKI (2018) (AniList) | AniList 7.2 | MAL null | Kitsu 7.4
+anime: Witch Hat Atelier -> Witch Hat Atelier (2026) (AniList) | AniList 8.5 | MAL null | Kitsu 8.6
+anime: JoJo's Bizarre Adventure -> JoJo's Bizarre Adventure (1993) (AniList) | AniList 7.3 | MAL null | Kitsu 7.5
+anime: Dorohedoro -> Dorohedoro (2020) (AniList) | AniList 7.9 | MAL null | Kitsu 8
+anime: Skeleton Knight in Another World -> Skeleton Knight in Another World (2022) (AniList) | AniList 7 | MAL null | Kitsu 7.3
+anime: Rurouni Kenshin -> Rurouni Kenshin (1996) (AniList) | AniList 7.9 | MAL null | Kitsu 8.2
+Pronto. Com nota: 386 de 392
