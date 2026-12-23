@@ -4751,5 +4751,19 @@
    "votos": 46703,
    "achou": "Rurouni Kenshin: Meiji Kenkaku Romantan"
   }
+ },
+ "jojo-s-bizarre-adventure": {
+  "t": "JoJo's Bizarre Adventure",
+  "tp": "anime",
+  "achou": "JoJo's Bizarre Adventure (TV) (2012) (AniList)",
+  "anilist": {
+   "nota": 7.7
+  },
+  "mal": null,
+  "kitsu": {
+   "nota": 8,
+   "votos": 90233,
+   "achou": "JoJo no Kimyou na Bouken (TV)"
+  }
  }
 }
