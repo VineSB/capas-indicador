@@ -349,7 +349,9 @@
  {
   "t": "Atômica",
   "tp": "filme",
-  "s": "atomica"
+  "s": "atomica",
+  "imdb": "Atomic Blonde",
+  "ano": 2017
  },
  {
   "t": "Fullmetal Alchemist",
@@ -1623,7 +1625,7 @@
   "t": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku Shite Mita.",
   "tp": "anime",
   "s": "yuusha-party-ni-kawaii-ko-ga-ita-node-kokuhaku-shite-mita",
-  "q": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku Shite Mita."
+  "q": "There was a Cute Girl in the Hero's Party, so I Tried Confessing to Her"
  },
  {
   "t": "Sentenced to Be a Hero",
@@ -1647,7 +1649,8 @@
   "t": "Uma Aventureira em Seu Dia a Dia",
   "tp": "anime",
   "s": "uma-aventureira-em-seu-dia-a-dia",
-  "q": "Nijuukyuu-sai Dokushin Chuuken Boukensha no Nichijou"
+  "q": "An Adventurer's Daily Grind at Age 29",
+  "alt": "29-sai Dokushin Chuuken Boukensha no Nichijou"
  },
  {
   "t": "Kenja no Mago",
@@ -1659,7 +1662,7 @@
   "t": "Noble Reincarnation: Born Blessed, So I'll Obtain Overwhelming Power",
   "tp": "anime",
   "s": "noble-reincarnation-born-blessed-so-i-ll-obtain-overwhelming-power",
-  "q": "Noble Reincarnation: Born Blessed, So I'll Obtain Overwhelming Power"
+  "q": "Kizoku Tensei: Megumareta Umare kara Saikyou no Chikara wo Eru"
  },
  {
   "t": "Otaku ni Yasashii Gal wa Inai!?",
@@ -1695,7 +1698,7 @@
   "t": "O Mago da Corte Exilado Quer Viver em Paz",
   "tp": "anime",
   "s": "o-mago-da-corte-exilado-quer-viver-em-paz",
-  "q": "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou sarete Saikyou wo Mezashimasu"
+  "q": "The Banished Court Magician Aims to Become the Strongest"
  },
  {
   "t": "The Exiled Heavy Knight",
@@ -1713,7 +1716,7 @@
   "t": "Yuusha Party wo Oidasareta Kiyoubinbou",
   "tp": "anime",
   "s": "yuusha-party-wo-oidasareta-kiyoubinbou",
-  "q": "Yuusha Party wo Oidasareta Kiyoubinbou"
+  "q": "Jack-of-All-Trades, Party of None"
  },
  {
   "t": "Medalist",
@@ -1813,12 +1816,6 @@
   "tp": "anime",
   "s": "cautious-hero-the-hero-is-overpowered-but-overly-cautious",
   "q": "Cautious Hero: The Hero Is Overpowered but Overly Cautious"
- },
- {
-  "t": "Os Dias de Sakamoto",
-  "tp": "anime",
-  "s": "os-dias-de-sakamoto",
-  "q": "Sakamoto Days"
  },
  {
   "t": "Fool Night",
@@ -2177,5 +2174,178 @@
   "tp": "anime",
   "s": "one-punch-man-3-temporada-parte-2",
   "q": "One-Punch Man"
+ },
+ {
+  "t": "Sakamoto Desu ga?",
+  "tp": "anime",
+  "s": "sakamoto-desu-ga",
+  "q": "Haven't You Heard? I'm Sakamoto",
+  "alt": "Sakamoto desu ga?"
+ },
+ {
+  "t": "PSYREN",
+  "tp": "anime",
+  "s": "psyren",
+  "q": "PSYREN"
+ },
+ {
+  "t": "Arcane",
+  "tp": "serie",
+  "s": "arcane",
+  "imdb": "Arcane",
+  "ano": 2021
+ },
+ {
+  "t": "Busca Implacável",
+  "tp": "filme",
+  "s": "busca-implacavel",
+  "imdb": "Taken",
+  "ano": 2008
+ },
+ {
+  "t": "Ozark",
+  "tp": "serie",
+  "s": "ozark",
+  "imdb": "Ozark",
+  "ano": 2017
+ },
+ {
+  "t": "Godzilla Minus One",
+  "tp": "filme",
+  "s": "godzilla-minus-one",
+  "imdb": "Godzilla Minus One",
+  "ano": 2023
+ },
+ {
+  "t": "Círculo de Fogo",
+  "tp": "filme",
+  "s": "circulo-de-fogo",
+  "imdb": "Pacific Rim",
+  "ano": 2013
+ },
+ {
+  "t": "Em Ritmo de Fuga",
+  "tp": "filme",
+  "s": "em-ritmo-de-fuga",
+  "imdb": "Baby Driver",
+  "ano": 2017
+ },
+ {
+  "t": "Velozes & Furiosos: Hobbs & Shaw",
+  "tp": "filme",
+  "s": "velozes-furiosos-hobbs-shaw",
+  "imdb": "Fast & Furious Presents: Hobbs & Shaw",
+  "ano": 2019
+ },
+ {
+  "t": "Furiosa: Uma Saga Mad Max",
+  "tp": "filme",
+  "s": "furiosa-uma-saga-mad-max",
+  "imdb": "Furiosa: A Mad Max Saga",
+  "ano": 2024
+ },
+ {
+  "t": "Oblivion",
+  "tp": "filme",
+  "s": "oblivion",
+  "imdb": "Oblivion",
+  "ano": 2013
+ },
+ {
+  "t": "Thunderbolts*",
+  "tp": "filme",
+  "s": "thunderbolts",
+  "imdb": "Thunderbolts*",
+  "ano": 2025
+ },
+ {
+  "t": "Anjos da Lei",
+  "tp": "filme",
+  "s": "anjos-da-lei",
+  "imdb": "21 Jump Street",
+  "ano": 2012
+ },
+ {
+  "t": "Gente Grande 2",
+  "tp": "filme",
+  "s": "gente-grande-2",
+  "imdb": "Grown Ups 2",
+  "ano": 2013
+ },
+ {
+  "t": "O Cavaleiro dos Sete Reinos",
+  "tp": "serie",
+  "s": "o-cavaleiro-dos-sete-reinos",
+  "imdb": "A Knight of the Seven Kingdoms",
+  "ano": 2026
+ },
+ {
+  "t": "Gangs of London",
+  "tp": "serie",
+  "s": "gangs-of-london",
+  "imdb": "Gangs of London",
+  "ano": 2020
+ },
+ {
+  "t": "Spartacus",
+  "tp": "serie",
+  "s": "spartacus",
+  "imdb": "Spartacus",
+  "ano": 2010
+ },
+ {
+  "t": "The Gentlemen",
+  "tp": "serie",
+  "s": "the-gentlemen",
+  "imdb": "The Gentlemen",
+  "ano": 2024
+ },
+ {
+  "t": "Neagley: Detetive Particular",
+  "tp": "serie",
+  "s": "neagley-detetive-particular",
+  "imdb": "Neagley"
+ },
+ {
+  "t": "Tokyo Revengers",
+  "tp": "anime",
+  "s": "tokyo-revengers",
+  "q": "Tokyo Revengers"
+ },
+ {
+  "t": "Baki",
+  "tp": "anime",
+  "s": "baki",
+  "q": "BAKI"
+ },
+ {
+  "t": "Witch Hat Atelier",
+  "tp": "anime",
+  "s": "witch-hat-atelier",
+  "q": "Witch Hat Atelier"
+ },
+ {
+  "t": "JoJo's Bizarre Adventure",
+  "tp": "anime",
+  "s": "jojo-s-bizarre-adventure",
+  "q": "JoJo's Bizarre Adventure"
+ },
+ {
+  "t": "Dorohedoro",
+  "tp": "anime",
+  "s": "dorohedoro",
+  "q": "Dorohedoro"
+ },
+ {
+  "t": "Skeleton Knight in Another World",
+  "tp": "anime",
+  "s": "skeleton-knight-in-another-world",
+  "q": "Skeleton Knight in Another World"
+ },
+ {
+  "t": "Rurouni Kenshin",
+  "tp": "anime",
+  "s": "rurouni-kenshin",
+  "q": "Rurouni Kenshin"
  }
 ]

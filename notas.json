@@ -661,17 +661,6 @@
   },
   "achou": "Divergent (2014) (IMDb)"
  },
- "atomica": {
-  "t": "Atômica",
-  "tp": "filme",
-  "imdb": {
-   "id": "tt2449638",
-   "exato": true,
-   "nota": 4.2,
-   "votos": 2467
-  },
-  "achou": "Atomica (2017) (IMDb)"
- },
  "fullmetal-alchemist": {
   "t": "Fullmetal Alchemist",
   "tp": "anime",
@@ -3384,14 +3373,6 @@
    "achou": "Magic Maker: Isekai Mahou no Tsukurikata"
   }
  },
- "yuusha-party-ni-kawaii-ko-ga-ita-node-kokuhaku-shite-mita": {
-  "t": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku Shite Mita.",
-  "tp": "anime",
-  "anilist": null,
-  "mal": null,
-  "kitsu": null,
-  "achou": null
- },
  "sentenced-to-be-a-hero": {
   "t": "Sentenced to Be a Hero",
   "tp": "anime",
@@ -3434,14 +3415,6 @@
    "achou": "Katainaka no Ossan, Kensei ni Naru"
   }
  },
- "uma-aventureira-em-seu-dia-a-dia": {
-  "t": "Uma Aventureira em Seu Dia a Dia",
-  "tp": "anime",
-  "anilist": null,
-  "mal": null,
-  "kitsu": null,
-  "achou": null
- },
  "kenja-no-mago": {
   "t": "Kenja no Mago",
   "tp": "anime",
@@ -3455,14 +3428,6 @@
    "votos": 25848,
    "achou": "Kenja no Mago"
   }
- },
- "noble-reincarnation-born-blessed-so-i-ll-obtain-overwhelming-power": {
-  "t": "Noble Reincarnation: Born Blessed, So I'll Obtain Overwhelming Power",
-  "tp": "anime",
-  "anilist": null,
-  "mal": null,
-  "kitsu": null,
-  "achou": null
  },
  "otaku-ni-yasashii-gal-wa-inai": {
   "t": "Otaku ni Yasashii Gal wa Inai!?",
@@ -3534,14 +3499,6 @@
    "achou": "Majutsushi Kunon wa Mieteiru"
   }
  },
- "o-mago-da-corte-exilado-quer-viver-em-paz": {
-  "t": "O Mago da Corte Exilado Quer Viver em Paz",
-  "tp": "anime",
-  "anilist": null,
-  "mal": null,
-  "kitsu": null,
-  "achou": null
- },
  "the-exiled-heavy-knight": {
   "t": "The Exiled Heavy Knight",
   "tp": "anime",
@@ -3569,14 +3526,6 @@
    "votos": 5354,
    "achou": "Ragna Crimson"
   }
- },
- "yuusha-party-wo-oidasareta-kiyoubinbou": {
-  "t": "Yuusha Party wo Oidasareta Kiyoubinbou",
-  "tp": "anime",
-  "anilist": null,
-  "mal": null,
-  "kitsu": null,
-  "achou": null
  },
  "medalist": {
   "t": "Medalist",
@@ -3773,20 +3722,6 @@
    "nota": 7.5,
    "votos": 26640,
    "achou": "Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru"
-  }
- },
- "os-dias-de-sakamoto": {
-  "t": "Os Dias de Sakamoto",
-  "tp": "anime",
-  "achou": "SAKAMOTO DAYS (2025) (AniList)",
-  "anilist": {
-   "nota": 7.6
-  },
-  "mal": null,
-  "kitsu": {
-   "nota": 7.7,
-   "votos": 6199,
-   "achou": "SAKAMOTO DAYS"
   }
  },
  "fool-night": {
