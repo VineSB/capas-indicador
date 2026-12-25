@@ -1,3 +1,10 @@
+filme: Kate -> null
+filme: Ambulância: Um Dia de Crime -> Ambulance (2022) (IMDb)
+   aprox: Special Ops: Lioness -> Lioness 2023
+serie: Special Ops: Lioness -> Lioness (2023) (IMDb)
+serie: Foundation -> Foundation (2021) (IMDb)
    jikan falhou: fetch failed ETIMEDOUT
-anime: JoJo's Bizarre Adventure -> JoJo's Bizarre Adventure (TV) (2012) (AniList) | AniList 7.7 | MAL null | Kitsu 8
-Pronto. Com nota: 386 de 392
+anime: Beastars -> BEASTARS (2019) (AniList) | AniList 7.6 | MAL null | Kitsu 7.9
+   jikan falhou: fetch failed ETIMEDOUT
+anime: Welcome to Demon School! Iruma-kun -> Welcome to Demon School! Iruma-kun (2019) (AniList) | AniList 7.7 | MAL null | Kitsu 7.9
+Pronto. Com nota: 391 de 398
