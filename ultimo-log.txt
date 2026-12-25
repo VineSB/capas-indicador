@@ -1,2 +1,6 @@
-ok: Blood Lad -> Blood Lad (AniList)
-Pronto. Com capa: 1. Sem capa: 0
+   imdb "Ambulance" 2022 -> Ambulance (2022, feature) | The Ambulance (1990, feature) | Ambulance (2005, feature) | Ambulance (2016, TV series) | Bike Ambulance Dada (2026, feature) | The Ambulance (2009, feature)
+ok: Ambulância: Um Dia de Crime -> Ambulance (2022) (IMDb)
+ok: Special Ops: Lioness -> Lioness (TVmaze)
+ok: Beastars -> BEASTARS (AniList)
+ok: Welcome to Demon School! Iruma-kun -> Welcome to Demon School! Iruma-kun (AniList)
+Pronto. Com capa: 4. Sem capa: 0
