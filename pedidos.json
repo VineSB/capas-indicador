@@ -1,8 +1,6 @@
 [
- {
-  "t": "Blood Lad",
-  "tp": "anime",
-  "s": "blood-lad",
-  "q": "Blood Lad"
- }
+ {"t":"Ambulância: Um Dia de Crime","tp":"filme","s":"ambulancia-um-dia-de-crime","imdb":"Ambulance","ano":2022},
+ {"t":"Special Ops: Lioness","tp":"serie","s":"special-ops-lioness","q":"Special Ops: Lioness"},
+ {"t":"Beastars","tp":"anime","s":"beastars","q":"Beastars"},
+ {"t":"Welcome to Demon School! Iruma-kun","tp":"anime","s":"welcome-to-demon-school-iruma-kun","q":"Mairimashita! Iruma-kun"}
 ]
