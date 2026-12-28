@@ -2387,5 +2387,475 @@
   "tp": "anime",
   "s": "welcome-to-demon-school-iruma-kun",
   "q": "Mairimashita! Iruma-kun"
+ },
+ {
+  "t": "Trem-Bala",
+  "tp": "filme",
+  "s": "trem-bala",
+  "imdb": "Bullet Train",
+  "ano": 2022
+ },
+ {
+  "t": "A Origem",
+  "tp": "filme",
+  "s": "a-origem",
+  "imdb": "Inception",
+  "ano": 2010
+ },
+ {
+  "t": "O Doador de Memórias",
+  "tp": "filme",
+  "s": "o-doador-de-memorias",
+  "imdb": "The Giver",
+  "ano": 2014
+ },
+ {
+  "t": "Battle Royale",
+  "tp": "filme",
+  "s": "battle-royale",
+  "imdb": "Battle Royale",
+  "ano": 2000
+ },
+ {
+  "t": "Senna",
+  "tp": "filme",
+  "s": "senna",
+  "imdb": "Senna",
+  "ano": 2010
+ },
+ {
+  "t": "Ferrari",
+  "tp": "filme",
+  "s": "ferrari",
+  "imdb": "Ferrari",
+  "ano": 2023
+ },
+ {
+  "t": "Ensaio sobre a Cegueira",
+  "tp": "filme",
+  "s": "ensaio-sobre-a-cegueira",
+  "imdb": "Blindness",
+  "ano": 2008
+ },
+ {
+  "t": "Blade Runner 2049",
+  "tp": "filme",
+  "s": "blade-runner-2049",
+  "imdb": "Blade Runner 2049",
+  "ano": 2017
+ },
+ {
+  "t": "Drive",
+  "tp": "filme",
+  "s": "drive",
+  "imdb": "Drive",
+  "ano": 2011
+ },
+ {
+  "t": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
+  "tp": "filme",
+  "s": "as-cronicas-de-narnia-o-leao-a-feiticeira-e-o-guarda-roupa",
+  "imdb": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+  "ano": 2005
+ },
+ {
+  "t": "Bastardos Inglórios",
+  "tp": "filme",
+  "s": "bastardos-inglorios",
+  "imdb": "Inglourious Basterds",
+  "ano": 2009
+ },
+ {
+  "t": "Kick-Ass: Quebrando Tudo",
+  "tp": "filme",
+  "s": "kick-ass-quebrando-tudo",
+  "imdb": "Kick-Ass",
+  "ano": 2010
+ },
+ {
+  "t": "Dias de Trovão",
+  "tp": "filme",
+  "s": "dias-de-trovao",
+  "imdb": "Days of Thunder",
+  "ano": 1990
+ },
+ {
+  "t": "Cubo",
+  "tp": "filme",
+  "s": "cubo",
+  "imdb": "Cube",
+  "ano": 1997
+ },
+ {
+  "t": "Corrida Mortal",
+  "tp": "filme",
+  "s": "corrida-mortal",
+  "imdb": "Death Race",
+  "ano": 2008
+ },
+ {
+  "t": "Triplo X",
+  "tp": "filme",
+  "s": "triplo-x",
+  "imdb": "xXx",
+  "ano": 2002
+ },
+ {
+  "t": "Sem Remorso",
+  "tp": "filme",
+  "s": "sem-remorso",
+  "imdb": "Without Remorse",
+  "ano": 2021
+ },
+ {
+  "t": "Como Treinar o Seu Dragão",
+  "tp": "filme",
+  "s": "como-treinar-o-seu-dragao",
+  "imdb": "How to Train Your Dragon",
+  "ano": 2010
+ },
+ {
+  "t": "A Bússola de Ouro",
+  "tp": "filme",
+  "s": "a-bussola-de-ouro",
+  "imdb": "The Golden Compass",
+  "ano": 2007
+ },
+ {
+  "t": "Eragon",
+  "tp": "filme",
+  "s": "eragon",
+  "imdb": "Eragon",
+  "ano": 2006
+ },
+ {
+  "t": "12 Anos de Escravidão",
+  "tp": "filme",
+  "s": "12-anos-de-escravidao",
+  "imdb": "12 Years a Slave",
+  "ano": 2013
+ },
+ {
+  "t": "Os Oito Odiados",
+  "tp": "filme",
+  "s": "os-oito-odiados",
+  "imdb": "The Hateful Eight",
+  "ano": 2015
+ },
+ {
+  "t": "Onde os Fracos Não Têm Vez",
+  "tp": "filme",
+  "s": "onde-os-fracos-nao-tem-vez",
+  "imdb": "No Country for Old Men",
+  "ano": 2007
+ },
+ {
+  "t": "Operação Fronteira",
+  "tp": "filme",
+  "s": "operacao-fronteira",
+  "imdb": "Triple Frontier",
+  "ano": 2019
+ },
+ {
+  "t": "Fúria de Titãs",
+  "tp": "filme",
+  "s": "furia-de-titas",
+  "imdb": "Clash of the Titans",
+  "ano": 2010
+ },
+ {
+  "t": "Operação Invasão",
+  "tp": "filme",
+  "s": "operacao-invasao",
+  "imdb": "The Raid: Redemption",
+  "ano": 2011
+ },
+ {
+  "t": "Existenz",
+  "tp": "filme",
+  "s": "existenz",
+  "imdb": "eXistenZ",
+  "ano": 1999
+ },
+ {
+  "t": "Dark City",
+  "tp": "filme",
+  "s": "dark-city",
+  "imdb": "Dark City",
+  "ano": 1998
+ },
+ {
+  "t": "Onze Homens e um Segredo",
+  "tp": "filme",
+  "s": "onze-homens-e-um-segredo",
+  "imdb": "Ocean's Eleven",
+  "ano": 2001
+ },
+ {
+  "t": "Truque de Mestre",
+  "tp": "filme",
+  "s": "truque-de-mestre",
+  "imdb": "Now You See Me",
+  "ano": 2013
+ },
+ {
+  "t": "Salt",
+  "tp": "filme",
+  "s": "salt",
+  "imdb": "Salt",
+  "ano": 2010
+ },
+ {
+  "t": "Anna: O Perigo Tem Nome",
+  "tp": "filme",
+  "s": "anna-o-perigo-tem-nome",
+  "imdb": "Anna",
+  "ano": 2019
+ },
+ {
+  "t": "O Hobbit: Uma Jornada Inesperada",
+  "tp": "filme",
+  "s": "o-hobbit-uma-jornada-inesperada",
+  "imdb": "The Hobbit: An Unexpected Journey",
+  "ano": 2012
+ },
+ {
+  "t": "Agentes do Destino",
+  "tp": "filme",
+  "s": "agentes-do-destino",
+  "imdb": "The Adjustment Bureau",
+  "ano": 2011
+ },
+ {
+  "t": "Eu Sou o Número Quatro",
+  "tp": "filme",
+  "s": "eu-sou-o-numero-quatro",
+  "imdb": "I Am Number Four",
+  "ano": 2011
+ },
+ {
+  "t": "F1: Dirigir para Viver",
+  "tp": "serie",
+  "s": "f1-dirigir-para-viver",
+  "q": "Formula 1: Drive to Survive",
+  "imdb": "Formula 1: Drive to Survive"
+ },
+ {
+  "t": "Fear the Walking Dead",
+  "tp": "serie",
+  "s": "fear-the-walking-dead",
+  "q": "Fear the Walking Dead",
+  "imdb": "Fear the Walking Dead"
+ },
+ {
+  "t": "Love, Death & Robots",
+  "tp": "serie",
+  "s": "love-death-robots",
+  "q": "Love, Death & Robots",
+  "imdb": "Love, Death & Robots"
+ },
+ {
+  "t": "SEAL Team",
+  "tp": "serie",
+  "s": "seal-team",
+  "q": "SEAL Team",
+  "imdb": "SEAL Team"
+ },
+ {
+  "t": "Homeland",
+  "tp": "serie",
+  "s": "homeland",
+  "q": "Homeland",
+  "imdb": "Homeland"
+ },
+ {
+  "t": "Bom Dia, Verônica",
+  "tp": "serie",
+  "s": "bom-dia-veronica",
+  "q": "Bom Dia, Verônica",
+  "imdb": "Bom Dia, Verônica"
+ },
+ {
+  "t": "Sherlock",
+  "tp": "serie",
+  "s": "sherlock",
+  "q": "Sherlock",
+  "imdb": "Sherlock"
+ },
+ {
+  "t": "Lost",
+  "tp": "serie",
+  "s": "lost",
+  "q": "Lost",
+  "imdb": "Lost"
+ },
+ {
+  "t": "White Collar",
+  "tp": "serie",
+  "s": "white-collar",
+  "q": "White Collar",
+  "imdb": "White Collar"
+ },
+ {
+  "t": "Initial D",
+  "tp": "anime",
+  "s": "initial-d",
+  "q": "Initial D First Stage"
+ },
+ {
+  "t": "Berserk",
+  "tp": "anime",
+  "s": "berserk",
+  "q": "Kenpuu Denki Berserk"
+ },
+ {
+  "t": "Ghost in the Shell",
+  "tp": "anime",
+  "s": "ghost-in-the-shell",
+  "q": "Koukaku Kidoutai"
+ },
+ {
+  "t": "Akira",
+  "tp": "anime",
+  "s": "akira",
+  "q": "Akira"
+ },
+ {
+  "t": "Fate/Zero",
+  "tp": "anime",
+  "s": "fate-zero",
+  "q": "Fate/Zero"
+ },
+ {
+  "t": "Banished from the Hero's Party",
+  "tp": "anime",
+  "s": "banished-from-the-hero-s-party",
+  "q": "Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside"
+ },
+ {
+  "t": "Rising Impact",
+  "tp": "anime",
+  "s": "rising-impact",
+  "q": "Rising Impact"
+ },
+ {
+  "t": "Otaku ni Koi wa Muzukashii (Wotakoi: O Amor é Difícil para Otakus)",
+  "tp": "anime",
+  "s": "otaku-ni-koi-wa-muzukashii-wotakoi-o-amor-e-dificil-para-otakus",
+  "q": "Wotaku ni Koi wa Muzukashii"
+ },
+ {
+  "t": "Seraph of the End",
+  "tp": "anime",
+  "s": "seraph-of-the-end",
+  "q": "Owari no Seraph"
+ },
+ {
+  "t": "Hellsing Ultimate",
+  "tp": "anime",
+  "s": "hellsing-ultimate",
+  "q": "Hellsing Ultimate"
+ },
+ {
+  "t": "Farming Life in Another World",
+  "tp": "anime",
+  "s": "farming-life-in-another-world",
+  "q": "Isekai Nonbiri Nouka"
+ },
+ {
+  "t": "Kuma Kuma Kuma Bear",
+  "tp": "anime",
+  "s": "kuma-kuma-kuma-bear",
+  "q": "Kuma Kuma Kuma Bear"
+ },
+ {
+  "t": "Ascendance of a Bookworm",
+  "tp": "anime",
+  "s": "ascendance-of-a-bookworm",
+  "q": "Honzuki no Gekokujou"
+ },
+ {
+  "t": "Fate/Grand Order: Absolute Demonic Front - Babylonia",
+  "tp": "anime",
+  "s": "fate-grand-order-absolute-demonic-front-babylonia",
+  "q": "Fate/Grand Order: Zettai Majuu Sensen Babylonia"
+ },
+ {
+  "t": "Baccano!",
+  "tp": "anime",
+  "s": "baccano",
+  "q": "Baccano!"
+ },
+ {
+  "t": "Durarara!!",
+  "tp": "anime",
+  "s": "durarara",
+  "q": "Durarara!!"
+ },
+ {
+  "t": "A Noiva do Mago",
+  "tp": "anime",
+  "s": "a-noiva-do-mago",
+  "q": "Mahoutsukai no Yome"
+ },
+ {
+  "t": "Gokushufudou: Tatsu Imortal",
+  "tp": "anime",
+  "s": "gokushufudou-tatsu-imortal",
+  "q": "Gokushufudou"
+ },
+ {
+  "t": "Kakegurui",
+  "tp": "anime",
+  "s": "kakegurui",
+  "q": "Kakegurui"
+ },
+ {
+  "t": "Claymore",
+  "tp": "anime",
+  "s": "claymore",
+  "q": "Claymore"
+ },
+ {
+  "t": "Made in Abyss",
+  "tp": "anime",
+  "s": "made-in-abyss",
+  "q": "Made in Abyss"
+ },
+ {
+  "t": "Tonikawa: Over the Moon for You",
+  "tp": "anime",
+  "s": "tonikawa-over-the-moon-for-you",
+  "q": "Tonikaku Kawaii"
+ },
+ {
+  "t": "Kingdom",
+  "tp": "anime",
+  "s": "kingdom",
+  "q": "Kingdom"
+ },
+ {
+  "t": "Saihate no Paladin",
+  "tp": "anime",
+  "s": "saihate-no-paladin",
+  "q": "Saihate no Paladin"
+ },
+ {
+  "t": "Isekai Cheat Magician",
+  "tp": "anime",
+  "s": "isekai-cheat-magician",
+  "q": "Isekai Cheat Magician"
+ },
+ {
+  "t": "My Next Life as a Villainess: All Routes Lead to Doom!",
+  "tp": "anime",
+  "s": "my-next-life-as-a-villainess-all-routes-lead-to-doom",
+  "q": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta..."
+ },
+ {
+  "t": "Tomo-chan Is a Girl!",
+  "tp": "anime",
+  "s": "tomo-chan-is-a-girl",
+  "q": "Tomo-chan wa Onnanoko!"
  }
 ]
