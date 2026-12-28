@@ -1658,5 +1658,797 @@
  "operacao-invasao": {
   "titulo": "Operação Invasão",
   "achou": "The Raid: Redemption (2011) (IMDb)"
+ },
+ "_match/como-perder-um-homem-em-10-dias": {
+  "titulo": "Como Perder um Homem em 10 Dias",
+  "achou": "How to Lose a Guy in 10 Days (2003) (IMDb)"
+ },
+ "_match/a-proposta": {
+  "titulo": "A Proposta",
+  "achou": "The Proposal (2009) (IMDb)"
+ },
+ "_match/diario-de-uma-paixao": {
+  "titulo": "Diário de uma Paixão",
+  "achou": "The Notebook (2004) (IMDb)"
+ },
+ "_match/questao-de-tempo": {
+  "titulo": "Questão de Tempo",
+  "achou": "About Time (2013) (IMDb)"
+ },
+ "_match/como-eu-era-antes-de-voce": {
+  "titulo": "Como Eu Era Antes de Você",
+  "achou": "Me Before You (2016) (IMDb)"
+ },
+ "_match/simplesmente-acontece": {
+  "titulo": "Simplesmente Acontece",
+  "achou": "Love, Rosie (2014) (IMDb)"
+ },
+ "_match/amor-a-toda-prova": {
+  "titulo": "Amor a Toda Prova",
+  "achou": "Crazy, Stupid, Love. (2011) (IMDb)"
+ },
+ "_match/como-se-fosse-a-primeira-vez": {
+  "titulo": "Como Se Fosse a Primeira Vez",
+  "achou": "50 First Dates (2004) (IMDb)"
+ },
+ "_match/esposa-de-mentirinha": {
+  "titulo": "Esposa de Mentirinha",
+  "achou": "Just Go with It (2011) (IMDb)"
+ },
+ "_match/la-la-land-cantando-estacoes": {
+  "titulo": "La La Land: Cantando Estações",
+  "achou": "La La Land (2016) (IMDb)"
+ },
+ "_match/orgulho-e-preconceito": {
+  "titulo": "Orgulho e Preconceito",
+  "achou": "Pride & Prejudice (2005) (IMDb)"
+ },
+ "_match/uma-linda-mulher": {
+  "titulo": "Uma Linda Mulher",
+  "achou": "Pretty Woman (1990) (IMDb)"
+ },
+ "_match/todos-menos-voce": {
+  "titulo": "Todos Menos Você",
+  "achou": "Anyone But You (2023) (IMDb)"
+ },
+ "_match/podres-de-ricos": {
+  "titulo": "Podres de Ricos",
+  "achou": "Crazy Rich Asians (2018) (IMDb)"
+ },
+ "_match/se-eu-fosse-voce": {
+  "titulo": "Se Eu Fosse Você",
+  "achou": "If I Were You (2006) (IMDb)"
+ },
+ "_match/barbie": {
+  "titulo": "Barbie",
+  "achou": "Barbie (2023) (IMDb)"
+ },
+ "_match/uma-ideia-de-voce": {
+  "titulo": "Uma Ideia de Você",
+  "achou": "The Idea of You (2024) (IMDb)"
+ },
+ "_match/e-assim-que-acaba": {
+  "titulo": "É Assim que Acaba",
+  "achou": "It Ends with Us (2024) (IMDb)"
+ },
+ "_match/para-todos-os-garotos-que-ja-amei": {
+  "titulo": "Para Todos os Garotos que Já Amei",
+  "achou": "To All the Boys I've Loved Before (2018) (IMDb)"
+ },
+ "_match/p-s-eu-te-amo": {
+  "titulo": "P.S. Eu Te Amo",
+  "achou": "P.S. I Love You (2007) (IMDb)"
+ },
+ "_match/um-lugar-chamado-notting-hill": {
+  "titulo": "Um Lugar Chamado Notting Hill",
+  "achou": "Notting Hill (1999) (IMDb)"
+ },
+ "_match/dirty-dancing-ritmo-quente": {
+  "titulo": "Dirty Dancing: Ritmo Quente",
+  "achou": "Dirty Dancing (1987) (IMDb)"
+ },
+ "_match/ghost-do-outro-lado-da-vida": {
+  "titulo": "Ghost: Do Outro Lado da Vida",
+  "achou": "Ghost (1990) (IMDb)"
+ },
+ "_match/titanic": {
+  "titulo": "Titanic",
+  "achou": "Titanic (1997) (IMDb)"
+ },
+ "_match/de-repente-30": {
+  "titulo": "De Repente 30",
+  "achou": "13 Going on 30 (2004) (IMDb)"
+ },
+ "_match/missao-madrinha-de-casamento": {
+  "titulo": "Missão Madrinha de Casamento",
+  "achou": "Bridesmaids (2011) (IMDb)"
+ },
+ "_match/casamento-grego": {
+  "titulo": "Casamento Grego",
+  "achou": "My Big Fat Greek Wedding (2002) (IMDb)"
+ },
+ "_match/vestida-para-casar": {
+  "titulo": "Vestida para Casar",
+  "achou": "27 Dresses (2008) (IMDb)"
+ },
+ "_match/sr-sra-smith": {
+  "titulo": "Sr. & Sra. Smith",
+  "achou": "Mr. & Mrs. Smith (2005) (IMDb)"
+ },
+ "_match/encontro-explosivo": {
+  "titulo": "Encontro Explosivo",
+  "achou": "Knight and Day (2010) (IMDb)"
+ },
+ "_match/cidade-perdida": {
+  "titulo": "Cidade Perdida",
+  "achou": "The Lost City (2022) (IMDb)"
+ },
+ "_match/ingresso-para-o-paraiso": {
+  "titulo": "Ingresso para o Paraíso",
+  "achou": "Ticket to Paradise (2022) (IMDb)"
+ },
+ "_match/o-plano-imperfeito": {
+  "titulo": "O Plano Imperfeito",
+  "achou": "Set It Up (2018) (IMDb)"
+ },
+ "_match/amor-com-data-marcada": {
+  "titulo": "Amor com Data Marcada",
+  "achou": "Holidate (2020) (IMDb)"
+ },
+ "_match/continencia-ao-amor": {
+  "titulo": "Continência ao Amor",
+  "achou": "Purple Hearts (2022) (IMDb)"
+ },
+ "_match/a-lista-da-minha-vida": {
+  "titulo": "A Lista da Minha Vida",
+  "achou": "The Life List (2025) (IMDb)"
+ },
+ "_match/misterio-no-mediterraneo": {
+  "titulo": "Mistério no Mediterrâneo",
+  "achou": "Murder Mystery (2019) (IMDb)"
+ },
+ "_match/familia-do-bagulho": {
+  "titulo": "Família do Bagulho",
+  "achou": "We're the Millers (2013) (IMDb)"
+ },
+ "_match/as-branquelas": {
+  "titulo": "As Branquelas",
+  "achou": "White Chicks (2004) (IMDb)"
+ },
+ "_match/click": {
+  "titulo": "Click",
+  "achou": "Click (2006) (IMDb)"
+ },
+ "_match/todo-poderoso": {
+  "titulo": "Todo Poderoso",
+  "achou": "Bruce Almighty (2003) (IMDb)"
+ },
+ "_match/o-maskara": {
+  "titulo": "O Máskara",
+  "achou": "The Mask (1994) (IMDb)"
+ },
+ "_match/projeto-x-uma-festa-fora-de-controle": {
+  "titulo": "Projeto X: Uma Festa Fora de Controle",
+  "achou": "Project X (2012) (IMDb)"
+ },
+ "_match/quero-matar-meu-chefe": {
+  "titulo": "Quero Matar Meu Chefe",
+  "achou": "Horrible Bosses (2011) (IMDb)"
+ },
+ "_match/a-noite-do-jogo": {
+  "titulo": "A Noite do Jogo",
+  "achou": "Game Night (2018) (IMDb)"
+ },
+ "_match/um-espiao-e-meio": {
+  "titulo": "Um Espião e Meio",
+  "achou": "Central Intelligence (2016) (IMDb)"
+ },
+ "_match/dois-caras-legais": {
+  "titulo": "Dois Caras Legais",
+  "achou": "The Nice Guys (2016) (IMDb)"
+ },
+ "_match/vizinhos": {
+  "titulo": "Vizinhos",
+  "achou": "Neighbors (2014) (IMDb)"
+ },
+ "_match/minha-mae-e-uma-peca-o-filme": {
+  "titulo": "Minha Mãe é uma Peça: O Filme",
+  "achou": "My Mom Is a Character (2013) (IMDb)"
+ },
+ "_match/o-auto-da-compadecida": {
+  "titulo": "O Auto da Compadecida",
+  "achou": "A Dog's Will (2000) (IMDb)"
+ },
+ "_match/entre-facas-e-segredos": {
+  "titulo": "Entre Facas e Segredos",
+  "achou": "Knives Out (2019) (IMDb)"
+ },
+ "_match/garota-exemplar": {
+  "titulo": "Garota Exemplar",
+  "achou": "Gone Girl (2014) (IMDb)"
+ },
+ "_match/ilha-do-medo": {
+  "titulo": "Ilha do Medo",
+  "achou": "Shutter Island (2010) (IMDb)"
+ },
+ "_match/o-homem-invisivel": {
+  "titulo": "O Homem Invisível",
+  "achou": "The Invisible Man (2020) (IMDb)"
+ },
+ "_match/corra": {
+  "titulo": "Corra!",
+  "achou": "Get Out (2017) (IMDb)"
+ },
+ "_match/um-contratempo": {
+  "titulo": "Um Contratempo",
+  "achou": "The Invisible Guest (2016) (IMDb)"
+ },
+ "_match/os-suspeitos": {
+  "titulo": "Os Suspeitos",
+  "achou": "Prisoners (2013) (IMDb)"
+ },
+ "_match/truque-de-mestre": {
+  "titulo": "Truque de Mestre",
+  "achou": "Now You See Me (2013) (IMDb)"
+ },
+ "_match/um-lugar-silencioso": {
+  "titulo": "Um Lugar Silencioso",
+  "achou": "A Quiet Place (2018) (IMDb)"
+ },
+ "_match/parasita": {
+  "titulo": "Parasita",
+  "achou": "Parasite (2019) (IMDb)"
+ },
+ "_match/fragmentado": {
+  "titulo": "Fragmentado",
+  "achou": "Split (2016) (IMDb)"
+ },
+ "_match/buscando": {
+  "titulo": "Buscando...",
+  "achou": "Searching (2018) (IMDb)"
+ },
+ "_match/o-menu": {
+  "titulo": "O Menu",
+  "achou": "The Menu (2022) (IMDb)"
+ },
+ "_match/a-empregada": {
+  "titulo": "A Empregada",
+  "achou": "The Housemaid (2025) (IMDb)"
+ },
+ "_match/o-telefone-preto": {
+  "titulo": "O Telefone Preto",
+  "achou": "The Black Phone (2021) (IMDb)"
+ },
+ "_match/um-pequeno-favor": {
+  "titulo": "Um Pequeno Favor",
+  "achou": "A Simple Favor (2018) (IMDb)"
+ },
+ "_match/a-garota-no-trem": {
+  "titulo": "A Garota no Trem",
+  "achou": "The Girl on the Train (2016) (IMDb)"
+ },
+ "_match/a-origem": {
+  "titulo": "A Origem",
+  "achou": "Inception (2010) (IMDb)"
+ },
+ "_match/avatar": {
+  "titulo": "Avatar",
+  "achou": "Avatar (2009) (IMDb)"
+ },
+ "_match/passageiros": {
+  "titulo": "Passageiros",
+  "achou": "Passengers (2016) (IMDb)"
+ },
+ "_match/a-chegada": {
+  "titulo": "A Chegada",
+  "achou": "Arrival (2016) (IMDb)"
+ },
+ "_match/eu-robo": {
+  "titulo": "Eu, Robô",
+  "achou": "I, Robot (2004) (IMDb)"
+ },
+ "_match/de-volta-para-o-futuro": {
+  "titulo": "De Volta para o Futuro",
+  "achou": "Back to the Future (1985) (IMDb)"
+ },
+ "_match/contra-o-tempo": {
+  "titulo": "Contra o Tempo",
+  "achou": "Source Code (2011) (IMDb)"
+ },
+ "_match/o-preco-do-amanha": {
+  "titulo": "O Preço do Amanhã",
+  "achou": "In Time (2011) (IMDb)"
+ },
+ "_match/dungeons-dragons-honra-entre-rebeldes": {
+  "titulo": "Dungeons & Dragons: Honra Entre Rebeldes",
+  "achou": "Dungeons & Dragons: Honor Among Thieves (2023) (IMDb)"
+ },
+ "_match/as-cronicas-de-narnia-o-leao-a-feiticeira-e-o-guarda-roupa": {
+  "titulo": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
+  "achou": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) (IMDb)"
+ },
+ "_match/crepusculo": {
+  "titulo": "Crepúsculo",
+  "achou": "Twilight (2008) (IMDb)"
+ },
+ "_match/stardust-o-misterio-da-estrela": {
+  "titulo": "Stardust: O Mistério da Estrela",
+  "achou": "Stardust (2007) (IMDb)"
+ },
+ "_match/wicked": {
+  "titulo": "Wicked",
+  "achou": "Wicked (2024) (IMDb)"
+ },
+ "_match/o-rei-do-show": {
+  "titulo": "O Rei do Show",
+  "achou": "The Greatest Showman (2017) (IMDb)"
+ },
+ "_match/cruella": {
+  "titulo": "Cruella",
+  "achou": "Cruella (2021) (IMDb)"
+ },
+ "_match/a-mumia": {
+  "titulo": "A Múmia",
+  "achou": "The Mummy (1999) (IMDb)"
+ },
+ "_match/enola-holmes": {
+  "titulo": "Enola Holmes",
+  "achou": "Enola Holmes (2020) (IMDb)"
+ },
+ "_match/sherlock-holmes": {
+  "titulo": "Sherlock Holmes",
+  "achou": "Sherlock Holmes (2009) (IMDb)"
+ },
+ "_match/trem-bala": {
+  "titulo": "Trem-Bala",
+  "achou": "Bullet Train (2022) (IMDb)"
+ },
+ "_match/o-duble": {
+  "titulo": "O Dublê",
+  "achou": "The Fall Guy (2024) (IMDb)"
+ },
+ "_match/em-ritmo-de-fuga": {
+  "titulo": "Em Ritmo de Fuga",
+  "achou": "Baby Driver (2017) (IMDb)"
+ },
+ "_match/busca-implacavel": {
+  "titulo": "Busca Implacável",
+  "achou": "Taken (2008) (IMDb)"
+ },
+ "_match/gladiador": {
+  "titulo": "Gladiador",
+  "achou": "Gladiator (2000) (IMDb)"
+ },
+ "_match/kill-bill-volume-1": {
+  "titulo": "Kill Bill: Volume 1",
+  "achou": "Kill Bill: Vol. 1 (2003) (IMDb)"
+ },
+ "_match/onze-homens-e-um-segredo": {
+  "titulo": "Onze Homens e um Segredo",
+  "achou": "Ocean's Eleven (2001) (IMDb)"
+ },
+ "_match/f1-o-filme": {
+  "titulo": "F1: O Filme",
+  "achou": "F1: The Movie (2025) (IMDb)"
+ },
+ "_match/chefes-de-estado": {
+  "titulo": "Chefes de Estado",
+  "achou": "Heads of State (2025) (IMDb)"
+ },
+ "_match/zumbilandia": {
+  "titulo": "Zumbilândia",
+  "achou": "Zombieland (2009) (IMDb)"
+ },
+ "_match/guerra-mundial-z": {
+  "titulo": "Guerra Mundial Z",
+  "achou": "World War Z (2013) (IMDb)"
+ },
+ "_match/eu-sou-a-lenda": {
+  "titulo": "Eu Sou a Lenda",
+  "achou": "I Am Legend (2007) (IMDb)"
+ },
+ "_match/twisters": {
+  "titulo": "Twisters",
+  "achou": "Twisters (2024) (IMDb)"
+ },
+ "_match/anjos-da-lei": {
+  "titulo": "Anjos da Lei",
+  "achou": "21 Jump Street (2012) (IMDb)"
+ },
+ "_match/a-procura-da-felicidade": {
+  "titulo": "À Procura da Felicidade",
+  "achou": "The Pursuit of Happyness (2006) (IMDb)"
+ },
+ "_match/um-sonho-possivel": {
+  "titulo": "Um Sonho Possível",
+  "achou": "The Blind Side (2009) (IMDb)"
+ },
+ "_match/intocaveis": {
+  "titulo": "Intocáveis",
+  "achou": "The Intouchables (2011) (IMDb)"
+ },
+ "_match/a-espera-de-um-milagre": {
+  "titulo": "À Espera de um Milagre",
+  "achou": "The Green Mile (1999) (IMDb)"
+ },
+ "_match/forrest-gump-o-contador-de-historias": {
+  "titulo": "Forrest Gump: O Contador de Histórias",
+  "achou": "Forrest Gump (1994) (IMDb)"
+ },
+ "_match/extraordinario": {
+  "titulo": "Extraordinário",
+  "achou": "Wonder (2017) (IMDb)"
+ },
+ "_match/sempre-ao-seu-lado": {
+  "titulo": "Sempre ao Seu Lado",
+  "achou": "Hachi: A Dog's Tale (2009) (IMDb)"
+ },
+ "_match/o-lobo-de-wall-street": {
+  "titulo": "O Lobo de Wall Street",
+  "achou": "The Wolf of Wall Street (2013) (IMDb)"
+ },
+ "_match/bohemian-rhapsody": {
+  "titulo": "Bohemian Rhapsody",
+  "achou": "Bohemian Rhapsody (2018) (IMDb)"
+ },
+ "_match/nasce-uma-estrela": {
+  "titulo": "Nasce uma Estrela",
+  "achou": "A Star Is Born (2018) (IMDb)"
+ },
+ "_match/green-book-o-guia": {
+  "titulo": "Green Book: O Guia",
+  "achou": "Green Book (2018) (IMDb)"
+ },
+ "_match/ainda-estou-aqui": {
+  "titulo": "Ainda Estou Aqui",
+  "achou": "I'm Still Here (2024) (IMDb)"
+ },
+ "_match/o-diabo-veste-prada": {
+  "titulo": "O Diabo Veste Prada",
+  "achou": "The Devil Wears Prada (2006) (IMDb)"
+ },
+ "_match/historias-cruzadas": {
+  "titulo": "Histórias Cruzadas",
+  "achou": "The Help (2011) (IMDb)"
+ },
+ "_match/ate-o-ultimo-homem": {
+  "titulo": "Até o Último Homem",
+  "achou": "Hacksaw Ridge (2016) (IMDb)"
+ },
+ "_match/o-pior-vizinho-do-mundo": {
+  "titulo": "O Pior Vizinho do Mundo",
+  "achou": "A Man Called Otto (2022) (IMDb)"
+ },
+ "_match/a-culpa-e-das-estrelas": {
+  "titulo": "A Culpa é das Estrelas",
+  "achou": "The Fault in Our Stars (2014) (IMDb)"
+ },
+ "_match/invocacao-do-mal": {
+  "titulo": "Invocação do Mal",
+  "achou": "The Conjuring (2013) (IMDb)"
+ },
+ "_match/it-a-coisa": {
+  "titulo": "It: A Coisa",
+  "achou": "It (2017) (IMDb)"
+ },
+ "_match/sorria": {
+  "titulo": "Sorria",
+  "achou": "Smile (2022) (IMDb)"
+ },
+ "_match/panico": {
+  "titulo": "Pânico",
+  "achou": "Scream (1996) (IMDb)"
+ },
+ "_match/m3gan": {
+  "titulo": "M3GAN",
+  "achou": "M3GAN (2022) (IMDb)"
+ },
+ "_match/shrek": {
+  "titulo": "Shrek",
+  "achou": "Shrek (2001) (IMDb)"
+ },
+ "_match/up-altas-aventuras": {
+  "titulo": "Up: Altas Aventuras",
+  "achou": "Up (2009) (IMDb)"
+ },
+ "_match/viva-a-vida-e-uma-festa": {
+  "titulo": "Viva: A Vida é uma Festa",
+  "achou": "Coco (2017) (IMDb)"
+ },
+ "_match/zootopia-essa-cidade-e-o-bicho": {
+  "titulo": "Zootopia: Essa Cidade é o Bicho",
+  "achou": "Zootopia (2016) (IMDb)"
+ },
+ "_match/divertida-mente": {
+  "titulo": "Divertida Mente",
+  "achou": "Inside Out (2015) (IMDb)"
+ },
+ "_match/enrolados": {
+  "titulo": "Enrolados",
+  "achou": "Tangled (2010) (IMDb)"
+ },
+ "_match/homem-aranha-no-aranhaverso": {
+  "titulo": "Homem-Aranha no Aranhaverso",
+  "achou": "Spider-Man: Into the Spider-Verse (2018) (IMDb)"
+ },
+ "_match/meu-malvado-favorito": {
+  "titulo": "Meu Malvado Favorito",
+  "achou": "Despicable Me (2010) (IMDb)"
+ },
+ "_match/os-incriveis": {
+  "titulo": "Os Incríveis",
+  "achou": "The Incredibles (2004) (IMDb)"
+ },
+ "_match/moana-um-mar-de-aventuras": {
+  "titulo": "Moana: Um Mar de Aventuras",
+  "achou": "Moana (2016) (IMDb)"
+ },
+ "_match/gato-de-botas-2-o-ultimo-pedido": {
+  "titulo": "Gato de Botas 2: O Último Pedido",
+  "achou": "Puss in Boots: The Last Wish (2022) (IMDb)"
+ },
+ "_match/soul": {
+  "titulo": "Soul",
+  "achou": "Soul (2020) (IMDb)"
+ },
+ "_match/como-treinar-o-seu-dragao": {
+  "titulo": "Como Treinar o Seu Dragão",
+  "achou": "How to Train Your Dragon (2010) (IMDb)"
+ },
+ "_match/bridgerton": {
+  "titulo": "Bridgerton",
+  "achou": "Bridgerton (2020) (IMDb)"
+ },
+ "_match/rainha-charlotte-uma-historia-bridgerton": {
+  "titulo": "Rainha Charlotte: Uma História Bridgerton",
+  "achou": "Queen Charlotte: A Bridgerton Story (2023) (IMDb)"
+ },
+ "_match/wandinha": {
+  "titulo": "Wandinha",
+  "achou": "Wednesday (2022) (IMDb)"
+ },
+ "_match/voce": {
+  "titulo": "Você",
+  "achou": "You (2018) (IMDb)"
+ },
+ "_match/emily-em-paris": {
+  "titulo": "Emily em Paris",
+  "achou": "Emily in Paris (2020) (IMDb)"
+ },
+ "_match/outlander": {
+  "titulo": "Outlander",
+  "achou": "Outlander (2014) (IMDb)"
+ },
+ "_match/virgin-river": {
+  "titulo": "Virgin River",
+  "achou": "Virgin River (2019) (IMDb)"
+ },
+ "_match/grey-s-anatomy": {
+  "titulo": "Grey's Anatomy",
+  "achou": "Grey's Anatomy (2005) (IMDb)"
+ },
+ "_match/the-good-doctor-o-bom-doutor": {
+  "titulo": "The Good Doctor: O Bom Doutor",
+  "achou": "The Good Doctor (2017) (IMDb)"
+ },
+ "_match/brooklyn-nine-nine": {
+  "titulo": "Brooklyn Nine-Nine",
+  "achou": "Brooklyn Nine-Nine (2013) (IMDb)"
+ },
+ "_match/the-office": {
+  "titulo": "The Office",
+  "achou": "The Office (2005) (IMDb)"
+ },
+ "_match/friends": {
+  "titulo": "Friends",
+  "achou": "Friends (1994) (IMDb)"
+ },
+ "_match/how-i-met-your-mother": {
+  "titulo": "How I Met Your Mother",
+  "achou": "How I Met Your Mother (2005) (IMDb)"
+ },
+ "_match/modern-family": {
+  "titulo": "Modern Family",
+  "achou": "Modern Family (2009) (IMDb)"
+ },
+ "_match/the-big-bang-theory": {
+  "titulo": "The Big Bang Theory",
+  "achou": "The Big Bang Theory (2007) (IMDb)"
+ },
+ "_match/the-good-place": {
+  "titulo": "The Good Place",
+  "achou": "The Good Place (2016) (IMDb)"
+ },
+ "_match/ted-lasso": {
+  "titulo": "Ted Lasso",
+  "achou": "Ted Lasso (2020) (IMDb)"
+ },
+ "_match/ninguem-quer": {
+  "titulo": "Ninguém Quer",
+  "achou": "Nobody Wants This (2024) (IMDb)"
+ },
+ "_match/um-dia": {
+  "titulo": "Um Dia",
+  "achou": "One Day (2024) (IMDb)"
+ },
+ "_match/pousando-no-amor": {
+  "titulo": "Pousando no Amor",
+  "achou": "Crash Landing on You (2019) (IMDb)"
+ },
+ "_match/suits": {
+  "titulo": "Suits",
+  "achou": "Suits (2011) (IMDb)"
+ },
+ "_match/sherlock": {
+  "titulo": "Sherlock",
+  "achou": "Sherlock (2010) (IMDb)"
+ },
+ "_match/o-mentalista": {
+  "titulo": "O Mentalista",
+  "achou": "The Mentalist (2008) (IMDb)"
+ },
+ "_match/castle": {
+  "titulo": "Castle",
+  "achou": "Castle (2009) (IMDb)"
+ },
+ "_match/house": {
+  "titulo": "House",
+  "achou": "House (2004) (IMDb)"
+ },
+ "_match/como-defender-um-assassino": {
+  "titulo": "Como Defender um Assassino",
+  "achou": "How to Get Away with Murder (2014) (IMDb)"
+ },
+ "_match/lista-negra": {
+  "titulo": "Lista Negra",
+  "achou": "The Blacklist (2013) (IMDb)"
+ },
+ "_match/only-murders-in-the-building": {
+  "titulo": "Only Murders in the Building",
+  "achou": "Only Murders in the Building (2021) (IMDb)"
+ },
+ "_match/the-white-lotus": {
+  "titulo": "The White Lotus",
+  "achou": "The White Lotus (2021) (IMDb)"
+ },
+ "_match/ruptura": {
+  "titulo": "Ruptura",
+  "achou": "Severance (2022) (IMDb)"
+ },
+ "_match/o-gambito-da-rainha": {
+  "titulo": "O Gambito da Rainha",
+  "achou": "The Queen's Gambit (2020) (IMDb)"
+ },
+ "_match/maid": {
+  "titulo": "Maid",
+  "achou": "Maid (2021) (IMDb)"
+ },
+ "_match/adolescencia": {
+  "titulo": "Adolescência",
+  "achou": "Adolescence (2025) (IMDb)"
+ },
+ "_match/chernobyl": {
+  "titulo": "Chernobyl",
+  "achou": "Chernobyl (2019) (IMDb)"
+ },
+ "_match/dept-q": {
+  "titulo": "Dept. Q",
+  "achou": "Dept. Q (2025) (IMDb)"
+ },
+ "_match/a-maldicao-da-residencia-hill": {
+  "titulo": "A Maldição da Residência Hill",
+  "achou": "The Haunting of Hill House (2018) (IMDb)"
+ },
+ "_match/this-is-us": {
+  "titulo": "This Is Us",
+  "achou": "This Is Us (2016) (IMDb)"
+ },
+ "_match/gilmore-girls": {
+  "titulo": "Gilmore Girls",
+  "achou": "Gilmore Girls (2000) (IMDb)"
+ },
+ "_match/gossip-girl": {
+  "titulo": "Gossip Girl",
+  "achou": "Gossip Girl (2007) (IMDb)"
+ },
+ "_match/the-vampire-diaries": {
+  "titulo": "The Vampire Diaries",
+  "achou": "The Vampire Diaries (2009) (IMDb)"
+ },
+ "_match/once-upon-a-time": {
+  "titulo": "Once Upon a Time",
+  "achou": "Once Upon a Time (2011) (IMDb)"
+ },
+ "_match/manifest-o-misterio-do-voo-828": {
+  "titulo": "Manifest: O Mistério do Voo 828",
+  "achou": "Manifest (2018) (IMDb)"
+ },
+ "_match/lost": {
+  "titulo": "Lost",
+  "achou": "Lost (2004) (IMDb)"
+ },
+ "_match/outer-banks": {
+  "titulo": "Outer Banks",
+  "achou": "Outer Banks (2020) (IMDb)"
+ },
+ "_match/the-umbrella-academy": {
+  "titulo": "The Umbrella Academy",
+  "achou": "The Umbrella Academy (2019) (IMDb)"
+ },
+ "_match/yellowstone": {
+  "titulo": "Yellowstone",
+  "achou": "Yellowstone (2018) (IMDb)"
+ },
+ "_match/vis-a-vis": {
+  "titulo": "Vis a Vis",
+  "achou": "Locked Up (2015) (IMDb)"
+ },
+ "_match/anne-with-an-e": {
+  "titulo": "Anne with an E",
+  "achou": "Anne with an E (2017) (IMDb)"
+ },
+ "_match/the-crown": {
+  "titulo": "The Crown",
+  "achou": "The Crown (2016) (IMDb)"
+ },
+ "_match/big-little-lies": {
+  "titulo": "Big Little Lies",
+  "achou": "Big Little Lies (2017) (IMDb)"
+ },
+ "_match/mare-of-easttown": {
+  "titulo": "Mare of Easttown",
+  "achou": "Mare of Easttown (2021) (IMDb)"
+ },
+ "_match/paradise": {
+  "titulo": "Paradise",
+  "achou": "Paradise (2025) (IMDb)"
+ },
+ "_match/the-pitt": {
+  "titulo": "The Pitt",
+  "achou": "The Pitt (2025) (IMDb)"
+ },
+ "_match/pluribus": {
+  "titulo": "Pluribus",
+  "achou": "Pluribus (2025) (IMDb)"
+ },
+ "_match/seguranca-em-jogo": {
+  "titulo": "Segurança em Jogo",
+  "achou": "Bodyguard (2018) (IMDb)"
+ },
+ "_match/cidade-invisivel": {
+  "titulo": "Cidade Invisível",
+  "achou": "Invisible City (2021) (IMDb)"
+ },
+ "_match/black-doves": {
+  "titulo": "Black Doves",
+  "achou": "Black Doves (2024) (IMDb)"
+ },
+ "_match/arcane": {
+  "titulo": "Arcane",
+  "achou": "Arcane (2021) (IMDb)"
+ },
+ "_match/silo": {
+  "titulo": "Silo",
+  "achou": "Silo (2023) (IMDb)"
+ },
+ "_match/xogum-a-gloriosa-saga-do-japao": {
+  "titulo": "Xógum: A Gloriosa Saga do Japão",
+  "achou": "Shōgun (2024) (IMDb)"
+ },
+ "_match/alice-in-borderland": {
+  "titulo": "Alice in Borderland",
+  "achou": "Alice in Borderland (2020) (IMDb)"
+ },
+ "_match/the-gentlemen": {
+  "titulo": "The Gentlemen",
+  "achou": "The Gentlemen (2024) (IMDb)"
+ },
+ "_match/narcos": {
+  "titulo": "Narcos",
+  "achou": "Narcos (2015) (IMDb)"
+ },
+ "_match/o-dia-do-chacal": {
+  "titulo": "O Dia do Chacal",
+  "achou": "The Day of the Jackal (2024) (IMDb)"
  }
 }
