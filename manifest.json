@@ -1557,7 +1557,7 @@
  },
  "ghost-in-the-shell": {
   "titulo": "Ghost in the Shell",
-  "achou": "Ghost in the Shell Arise: Alternative Architecture (AniList)"
+  "achou": "Ghost in the Shell (AniList)"
  },
  "akira": {
   "titulo": "Akira",
@@ -1597,7 +1597,7 @@
  },
  "ascendance-of-a-bookworm": {
   "titulo": "Ascendance of a Bookworm",
-  "achou": "Ascendance of a Bookworm Side Story (AniList)"
+  "achou": "Ascendance of a Bookworm (AniList)"
  },
  "fate-grand-order-absolute-demonic-front-babylonia": {
   "titulo": "Fate/Grand Order: Absolute Demonic Front - Babylonia",
@@ -1654,5 +1654,9 @@
  "tomo-chan-is-a-girl": {
   "titulo": "Tomo-chan Is a Girl!",
   "achou": "Tomo-chan Is a Girl! (AniList)"
+ },
+ "operacao-invasao": {
+  "titulo": "Operação Invasão",
+  "achou": "The Raid: Redemption (2011) (IMDb)"
  }
 }
