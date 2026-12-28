@@ -4770,12 +4770,6 @@
    "achou": "JoJo no Kimyou na Bouken (TV)"
   }
  },
- "kate": {
-  "t": "Kate",
-  "tp": "filme",
-  "imdb": null,
-  "achou": null
- },
  "ambulancia-um-dia-de-crime": {
   "t": "Ambulância: Um Dia de Crime",
   "tp": "filme",
@@ -5349,20 +5343,6 @@
    "achou": "Kenpuu Denki Berserk"
   }
  },
- "ghost-in-the-shell": {
-  "t": "Ghost in the Shell",
-  "tp": "anime",
-  "achou": "Ghost in the Shell Arise: Alternative Architecture (2015) (AniList)",
-  "anilist": {
-   "nota": 6.7
-  },
-  "mal": null,
-  "kitsu": {
-   "nota": 7.2,
-   "votos": 4664,
-   "achou": "Ghost in the Shell: Arise - Alternative Architecture"
-  }
- },
  "akira": {
   "t": "Akira",
   "tp": "anime",
@@ -5487,20 +5467,6 @@
    "nota": 7.3,
    "votos": 7184,
    "achou": "Kuma Kuma Kuma Bear"
-  }
- },
- "ascendance-of-a-bookworm": {
-  "t": "Ascendance of a Bookworm",
-  "tp": "anime",
-  "achou": "Ascendance of a Bookworm Side Story (2020) (AniList)",
-  "anilist": {
-   "nota": 7.4
-  },
-  "mal": null,
-  "kitsu": {
-   "nota": 7.6,
-   "votos": 2676,
-   "achou": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen OVA"
   }
  },
  "fate-grand-order-absolute-demonic-front-babylonia": {
