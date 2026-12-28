@@ -1374,5 +1374,285 @@
  "rurouni-kenshin-2023": {
   "titulo": "Rurouni Kenshin (2023)",
   "achou": "Rurouni Kenshin (2023) (AniList)"
+ },
+ "trem-bala": {
+  "titulo": "Trem-Bala",
+  "achou": "Bullet Train (2022) (IMDb)"
+ },
+ "a-origem": {
+  "titulo": "A Origem",
+  "achou": "Inception (2010) (IMDb)"
+ },
+ "o-doador-de-memorias": {
+  "titulo": "O Doador de Memórias",
+  "achou": "The Giver (2014) (IMDb)"
+ },
+ "battle-royale": {
+  "titulo": "Battle Royale",
+  "achou": "Battle Royale (2000) (IMDb)"
+ },
+ "senna": {
+  "titulo": "Senna",
+  "achou": "Senna (2010) (IMDb)"
+ },
+ "ferrari": {
+  "titulo": "Ferrari",
+  "achou": "Ferrari (2023) (IMDb)"
+ },
+ "ensaio-sobre-a-cegueira": {
+  "titulo": "Ensaio sobre a Cegueira",
+  "achou": "Blindness (2008) (IMDb)"
+ },
+ "blade-runner-2049": {
+  "titulo": "Blade Runner 2049",
+  "achou": "Blade Runner 2049 (2017) (IMDb)"
+ },
+ "drive": {
+  "titulo": "Drive",
+  "achou": "Drive (2011) (IMDb)"
+ },
+ "as-cronicas-de-narnia-o-leao-a-feiticeira-e-o-guarda-roupa": {
+  "titulo": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
+  "achou": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) (IMDb)"
+ },
+ "bastardos-inglorios": {
+  "titulo": "Bastardos Inglórios",
+  "achou": "Inglourious Basterds (2009) (IMDb)"
+ },
+ "kick-ass-quebrando-tudo": {
+  "titulo": "Kick-Ass: Quebrando Tudo",
+  "achou": "Kick-Ass (2010) (IMDb)"
+ },
+ "dias-de-trovao": {
+  "titulo": "Dias de Trovão",
+  "achou": "Days of Thunder (1990) (IMDb)"
+ },
+ "cubo": {
+  "titulo": "Cubo",
+  "achou": "Cube (1997) (IMDb)"
+ },
+ "corrida-mortal": {
+  "titulo": "Corrida Mortal",
+  "achou": "Death Race (2008) (IMDb)"
+ },
+ "triplo-x": {
+  "titulo": "Triplo X",
+  "achou": "xXx (2002) (IMDb)"
+ },
+ "sem-remorso": {
+  "titulo": "Sem Remorso",
+  "achou": "Without Remorse (2021) (IMDb)"
+ },
+ "como-treinar-o-seu-dragao": {
+  "titulo": "Como Treinar o Seu Dragão",
+  "achou": "How to Train Your Dragon (2010) (IMDb)"
+ },
+ "a-bussola-de-ouro": {
+  "titulo": "A Bússola de Ouro",
+  "achou": "The Golden Compass (2007) (IMDb)"
+ },
+ "eragon": {
+  "titulo": "Eragon",
+  "achou": "Eragon (2006) (IMDb)"
+ },
+ "12-anos-de-escravidao": {
+  "titulo": "12 Anos de Escravidão",
+  "achou": "12 Years a Slave (2013) (IMDb)"
+ },
+ "os-oito-odiados": {
+  "titulo": "Os Oito Odiados",
+  "achou": "The Hateful Eight (2015) (IMDb)"
+ },
+ "onde-os-fracos-nao-tem-vez": {
+  "titulo": "Onde os Fracos Não Têm Vez",
+  "achou": "No Country for Old Men (2007) (IMDb)"
+ },
+ "operacao-fronteira": {
+  "titulo": "Operação Fronteira",
+  "achou": "Triple Frontier (2019) (IMDb)"
+ },
+ "furia-de-titas": {
+  "titulo": "Fúria de Titãs",
+  "achou": "Clash of the Titans (2010) (IMDb)"
+ },
+ "existenz": {
+  "titulo": "Existenz",
+  "achou": "eXistenZ (1999) (IMDb)"
+ },
+ "dark-city": {
+  "titulo": "Dark City",
+  "achou": "Dark City (1998) (IMDb)"
+ },
+ "onze-homens-e-um-segredo": {
+  "titulo": "Onze Homens e um Segredo",
+  "achou": "Ocean's Eleven (2001) (IMDb)"
+ },
+ "truque-de-mestre": {
+  "titulo": "Truque de Mestre",
+  "achou": "Now You See Me (2013) (IMDb)"
+ },
+ "salt": {
+  "titulo": "Salt",
+  "achou": "Salt (2010) (IMDb)"
+ },
+ "anna-o-perigo-tem-nome": {
+  "titulo": "Anna: O Perigo Tem Nome",
+  "achou": "Anna (2019) (IMDb)"
+ },
+ "o-hobbit-uma-jornada-inesperada": {
+  "titulo": "O Hobbit: Uma Jornada Inesperada",
+  "achou": "The Hobbit: An Unexpected Journey (2012) (IMDb)"
+ },
+ "agentes-do-destino": {
+  "titulo": "Agentes do Destino",
+  "achou": "The Adjustment Bureau (2011) (IMDb)"
+ },
+ "eu-sou-o-numero-quatro": {
+  "titulo": "Eu Sou o Número Quatro",
+  "achou": "I Am Number Four (2011) (IMDb)"
+ },
+ "f1-dirigir-para-viver": {
+  "titulo": "F1: Dirigir para Viver",
+  "achou": "Formula 1: Drive to Survive (TVmaze)"
+ },
+ "fear-the-walking-dead": {
+  "titulo": "Fear the Walking Dead",
+  "achou": "Fear the Walking Dead (TVmaze)"
+ },
+ "love-death-robots": {
+  "titulo": "Love, Death & Robots",
+  "achou": "Love, Death & Robots (TVmaze)"
+ },
+ "seal-team": {
+  "titulo": "SEAL Team",
+  "achou": "SEAL Team (TVmaze)"
+ },
+ "homeland": {
+  "titulo": "Homeland",
+  "achou": "Homeland (TVmaze)"
+ },
+ "bom-dia-veronica": {
+  "titulo": "Bom Dia, Verônica",
+  "achou": "Bom dia, Verônica (TVmaze)"
+ },
+ "sherlock": {
+  "titulo": "Sherlock",
+  "achou": "Sherlock (TVmaze)"
+ },
+ "lost": {
+  "titulo": "Lost",
+  "achou": "Lost (TVmaze)"
+ },
+ "white-collar": {
+  "titulo": "White Collar",
+  "achou": "White Collar (TVmaze)"
+ },
+ "initial-d": {
+  "titulo": "Initial D",
+  "achou": "Initial D First Stage (Kitsu)"
+ },
+ "berserk": {
+  "titulo": "Berserk",
+  "achou": "Berserk (AniList)"
+ },
+ "ghost-in-the-shell": {
+  "titulo": "Ghost in the Shell",
+  "achou": "Ghost in the Shell Arise: Alternative Architecture (AniList)"
+ },
+ "akira": {
+  "titulo": "Akira",
+  "achou": "Akira (AniList)"
+ },
+ "fate-zero": {
+  "titulo": "Fate/Zero",
+  "achou": "Fate/Zero (AniList)"
+ },
+ "banished-from-the-hero-s-party": {
+  "titulo": "Banished from the Hero's Party",
+  "achou": "Banished from the Hero’s Party, I Decided to Live a Quiet Life in the Countryside (AniList)"
+ },
+ "rising-impact": {
+  "titulo": "Rising Impact",
+  "achou": "Rising Impact (AniList)"
+ },
+ "otaku-ni-koi-wa-muzukashii-wotakoi-o-amor-e-dificil-para-otakus": {
+  "titulo": "Otaku ni Koi wa Muzukashii (Wotakoi: O Amor é Difícil para Otakus)",
+  "achou": "Wotakoi: Love is Hard for Otaku (AniList)"
+ },
+ "seraph-of-the-end": {
+  "titulo": "Seraph of the End",
+  "achou": "Seraph of the End: Vampire Reign (AniList)"
+ },
+ "hellsing-ultimate": {
+  "titulo": "Hellsing Ultimate",
+  "achou": "Hellsing Ultimate (AniList)"
+ },
+ "farming-life-in-another-world": {
+  "titulo": "Farming Life in Another World",
+  "achou": "Farming Life in Another World (AniList)"
+ },
+ "kuma-kuma-kuma-bear": {
+  "titulo": "Kuma Kuma Kuma Bear",
+  "achou": "Kuma Kuma Kuma Bear (AniList)"
+ },
+ "ascendance-of-a-bookworm": {
+  "titulo": "Ascendance of a Bookworm",
+  "achou": "Ascendance of a Bookworm Side Story (AniList)"
+ },
+ "fate-grand-order-absolute-demonic-front-babylonia": {
+  "titulo": "Fate/Grand Order: Absolute Demonic Front - Babylonia",
+  "achou": "Fate/Grand Order Absolute Demonic Front: Babylonia (AniList)"
+ },
+ "baccano": {
+  "titulo": "Baccano!",
+  "achou": "Baccano! (AniList)"
+ },
+ "durarara": {
+  "titulo": "Durarara!!",
+  "achou": "Durarara!! (AniList)"
+ },
+ "a-noiva-do-mago": {
+  "titulo": "A Noiva do Mago",
+  "achou": "The Ancient Magus' Bride (AniList)"
+ },
+ "gokushufudou-tatsu-imortal": {
+  "titulo": "Gokushufudou: Tatsu Imortal",
+  "achou": "The Way of the Househusband (AniList)"
+ },
+ "kakegurui": {
+  "titulo": "Kakegurui",
+  "achou": "Kakegurui (AniList)"
+ },
+ "claymore": {
+  "titulo": "Claymore",
+  "achou": "Claymore (AniList)"
+ },
+ "made-in-abyss": {
+  "titulo": "Made in Abyss",
+  "achou": "Made in Abyss (AniList)"
+ },
+ "tonikawa-over-the-moon-for-you": {
+  "titulo": "Tonikawa: Over the Moon for You",
+  "achou": "TONIKAWA: Over The Moon For You (AniList)"
+ },
+ "kingdom": {
+  "titulo": "Kingdom",
+  "achou": "Kingdom (AniList)"
+ },
+ "saihate-no-paladin": {
+  "titulo": "Saihate no Paladin",
+  "achou": "The Faraway Paladin (AniList)"
+ },
+ "isekai-cheat-magician": {
+  "titulo": "Isekai Cheat Magician",
+  "achou": "Isekai Cheat Magician (AniList)"
+ },
+ "my-next-life-as-a-villainess-all-routes-lead-to-doom": {
+  "titulo": "My Next Life as a Villainess: All Routes Lead to Doom!",
+  "achou": "My Next Life as a Villainess: All Routes Lead to Doom! (AniList)"
+ },
+ "tomo-chan-is-a-girl": {
+  "titulo": "Tomo-chan Is a Girl!",
+  "achou": "Tomo-chan Is a Girl! (AniList)"
  }
 }
