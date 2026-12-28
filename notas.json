@@ -5664,5 +5664,44 @@
    "votos": 9967,
    "achou": "Tomo-chan wa Onnanoko!"
   }
+ },
+ "kate": {
+  "t": "Kate",
+  "tp": "filme",
+  "imdb": {
+   "id": "tt7737528",
+   "exato": false,
+   "nota": 6.3,
+   "votos": 78666
+  },
+  "achou": "Kate (2021) (IMDb)"
+ },
+ "ghost-in-the-shell": {
+  "t": "Ghost in the Shell",
+  "tp": "anime",
+  "achou": "Ghost in the Shell (1995) (AniList)",
+  "anilist": {
+   "nota": 8
+  },
+  "mal": null,
+  "kitsu": {
+   "nota": 7.5,
+   "votos": 8164,
+   "achou": "Ghost in the Shell: Arise - Border 1: Ghost Pain"
+  }
+ },
+ "ascendance-of-a-bookworm": {
+  "t": "Ascendance of a Bookworm",
+  "tp": "anime",
+  "achou": "Ascendance of a Bookworm (2019) (AniList)",
+  "anilist": {
+   "nota": 7.8
+  },
+  "mal": null,
+  "kitsu": {
+   "nota": 8,
+   "votos": 15354,
+   "achou": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen"
+  }
  }
 }
