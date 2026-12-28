@@ -32,6 +32,12 @@ const fTvmaze = async (q) => {
   const j = await getJson("https://api.tvmaze.com/search/shows?q=" + encodeURIComponent(q)); const d = j[0] && j[0].show;
   return d && d.image ? { url: d.image.original || d.image.medium, matched: d.name + " (TVmaze)" } : null;
 };
+/* série com nome comum ("You", "Lost"): só vale o nome exato, estreado no ano pedido */
+const fTvmazeAno = async (q, ano) => {
+  const j = await getJson("https://api.tvmaze.com/search/shows?q=" + encodeURIComponent(q)), nq = nz(q);
+  const d = (j || []).map((x) => x.show).find((x) => x.image && nz(x.name) === nq && (!ano || String(x.premiered || "").slice(0, 4) === String(ano)));
+  return d ? { url: d.image.original || d.image.medium, matched: d.name + " (" + String(d.premiered || "").slice(0, 4) + ") (TVmaze)" } : null;
+};
 const fItunes = async (q) => {
   const j = await getJson("https://itunes.apple.com/search?term=" + encodeURIComponent(q) + "&country=br&media=movie&entity=movie&limit=8");
   const rs = (j.results || []).filter((x) => x.artworkUrl100), nq = nz(q);
@@ -77,10 +83,10 @@ const fWikiImagens = async (titulo, lang) => {
   const u = ii && ii[0] && (ii[0].thumburl || ii[0].url);
   return u ? { url: u, matched: pg.title + " / " + bom + " (Wikipedia " + lang + ", imagem da página)" } : null;
 };
-const fImdb = async (q, ano, rotulo) => {
+const fImdb = async (q, ano, rotulo, serie) => {
   const t = nz(q).replace(/ /g, "_");
   const j = await getJson("https://v2.sg.media-imdb.com/suggestion/" + (t[0] || "a") + "/" + encodeURIComponent(t) + ".json");
-  const ds = (j.d || []).filter((x) => x.i && x.i.imageUrl && /feature|tv movie|video|short/i.test(x.q || "") );
+  const ds = (j.d || []).filter((x) => x.i && x.i.imageUrl && (serie ? /tv (mini-?)?series/i : /feature|tv movie|video|short/i).test(x.q || "") );
   console.log("   imdb", JSON.stringify(q), ano || "", "->", (j.d || []).slice(0, 6).map((x) => x.l + " (" + (x.y || "?") + ", " + (x.q || x.qid || "?") + ")" + (x.i ? "" : " [sem img]")).join(" | "));
   const nq = nz(rotulo || q);
   const exatos = ds.filter((x) => nz(x.l) === nq && (!ano || Number(x.y) === Number(ano)));
@@ -92,6 +98,7 @@ const tryAll = async (fns) => { for (const f of fns) { try { const r = await f()
 export async function achar(it) {
   const q = it.q || it.t;
   if (it.tp === "anime") return tryAll([() => fAnilist(q), () => fKitsu(q), () => fTvmaze(q)]);
+  if (it.tp === "serie" && it.imdb) return tryAll([() => fImdb(it.imdb, it.ano, it.imdbl, true), () => fTvmazeAno(it.q || it.imdb, it.ano)]);
   if (it.tp === "serie") return tryAll([() => fTvmaze(q), () => fWiki(q + " série", "pt"), () => fWiki(q + " TV series", "en")]);
   if (it.imdb) return tryAll([() => fImdb(it.imdb, it.ano, it.imdbl)]);
   if (it.wi) return tryAll([].concat(it.wi).map((t) => () => fWikiImagens(t, it.wl || "pt")));
@@ -100,12 +107,12 @@ export async function achar(it) {
   return tryAll([() => fWiki(q + " filme", "pt"), () => fWiki(q + " film", "pt")]);
 }
 
-async function salvar(url, file) {
+async function salvar(url, file, larg = 360) {
   const r = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30000) });
   if (!r.ok) throw new Error("imagem HTTP " + r.status);
   const buf = Buffer.from(await r.arrayBuffer());
   let sharp = null; try { sharp = (await import("sharp")).default; } catch {}
-  if (sharp) fs.writeFileSync(file, await sharp(buf).resize(360, 540, { fit: "inside", withoutEnlargement: true }).jpeg({ quality: 78, mozjpeg: true }).toBuffer());
+  if (sharp) fs.writeFileSync(file, await sharp(buf).resize(larg, Math.round(larg * 1.5), { fit: "inside", withoutEnlargement: true }).jpeg({ quality: 78, mozjpeg: true }).toBuffer());
   else fs.writeFileSync(file, buf);
 }
 
@@ -117,12 +124,14 @@ async function main() {
   const wait = { anime: 800, serie: 500, filme: 1200 };
   let ok = 0, falta = [];
   for (const it of pedidos) {
-    const s = it.s || slug(it.t), file = path.join(OUT, s + ".jpg");
+    /* "pasta" guarda a versão grande à parte (capas/_match/<slug>.jpg, usada nas cartas do Match); "w" é a largura */
+    const s = it.s || slug(it.t), dir = it.pasta ? path.join(OUT, it.pasta) : OUT, nome = (it.pasta ? it.pasta + "/" : "") + s, file = path.join(dir, s + ".jpg");
+    fs.mkdirSync(dir, { recursive: true });
     if (fs.existsSync(file) && !it.refazer) { ok++; continue; }
     try {
       const f = await achar(it);
       if (!f) { falta.push(it.t); console.log("não achei:", it.t); }
-      else { await salvar(f.url, file); manifest[s] = { titulo: it.t, achou: f.matched }; ok++; console.log("ok:", it.t, "->", f.matched); }
+      else { await salvar(f.url, file, it.w); manifest[nome] = { titulo: it.t, achou: f.matched }; ok++; console.log("ok:", it.t, "->", f.matched); }
     } catch (e) { falta.push(it.t); console.log("erro:", it.t, String(e.message).slice(0, 160)); }
     await sleep(wait[it.tp] || 800);
   }

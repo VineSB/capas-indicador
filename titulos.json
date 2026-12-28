@@ -2857,5 +2857,1286 @@
   "tp": "anime",
   "s": "tomo-chan-is-a-girl",
   "q": "Tomo-chan wa Onnanoko!"
+ },
+ {
+  "t": "Como Perder um Homem em 10 Dias",
+  "tp": "filme",
+  "s": "como-perder-um-homem-em-10-dias",
+  "imdb": "How to Lose a Guy in 10 Days",
+  "ano": 2003
+ },
+ {
+  "t": "A Proposta",
+  "tp": "filme",
+  "s": "a-proposta",
+  "imdb": "The Proposal",
+  "ano": 2009
+ },
+ {
+  "t": "Diário de uma Paixão",
+  "tp": "filme",
+  "s": "diario-de-uma-paixao",
+  "imdb": "The Notebook",
+  "ano": 2004
+ },
+ {
+  "t": "Questão de Tempo",
+  "tp": "filme",
+  "s": "questao-de-tempo",
+  "imdb": "About Time",
+  "ano": 2013
+ },
+ {
+  "t": "Como Eu Era Antes de Você",
+  "tp": "filme",
+  "s": "como-eu-era-antes-de-voce",
+  "imdb": "Me Before You",
+  "ano": 2016
+ },
+ {
+  "t": "Simplesmente Acontece",
+  "tp": "filme",
+  "s": "simplesmente-acontece",
+  "imdb": "Love, Rosie",
+  "ano": 2014
+ },
+ {
+  "t": "Amor a Toda Prova",
+  "tp": "filme",
+  "s": "amor-a-toda-prova",
+  "imdb": "Crazy, Stupid, Love.",
+  "ano": 2011
+ },
+ {
+  "t": "Como Se Fosse a Primeira Vez",
+  "tp": "filme",
+  "s": "como-se-fosse-a-primeira-vez",
+  "imdb": "50 First Dates",
+  "ano": 2004
+ },
+ {
+  "t": "Esposa de Mentirinha",
+  "tp": "filme",
+  "s": "esposa-de-mentirinha",
+  "imdb": "Just Go with It",
+  "ano": 2011
+ },
+ {
+  "t": "La La Land: Cantando Estações",
+  "tp": "filme",
+  "s": "la-la-land-cantando-estacoes",
+  "imdb": "La La Land",
+  "ano": 2016
+ },
+ {
+  "t": "Orgulho e Preconceito",
+  "tp": "filme",
+  "s": "orgulho-e-preconceito",
+  "imdb": "Pride & Prejudice",
+  "ano": 2005
+ },
+ {
+  "t": "Uma Linda Mulher",
+  "tp": "filme",
+  "s": "uma-linda-mulher",
+  "imdb": "Pretty Woman",
+  "ano": 1990
+ },
+ {
+  "t": "Todos Menos Você",
+  "tp": "filme",
+  "s": "todos-menos-voce",
+  "imdb": "Anyone But You",
+  "ano": 2023
+ },
+ {
+  "t": "Podres de Ricos",
+  "tp": "filme",
+  "s": "podres-de-ricos",
+  "imdb": "Crazy Rich Asians",
+  "ano": 2018
+ },
+ {
+  "t": "Se Eu Fosse Você",
+  "tp": "filme",
+  "s": "se-eu-fosse-voce",
+  "imdb": "If I Were You",
+  "ano": 2006
+ },
+ {
+  "t": "Barbie",
+  "tp": "filme",
+  "s": "barbie",
+  "imdb": "Barbie",
+  "ano": 2023
+ },
+ {
+  "t": "Uma Ideia de Você",
+  "tp": "filme",
+  "s": "uma-ideia-de-voce",
+  "imdb": "The Idea of You",
+  "ano": 2024
+ },
+ {
+  "t": "É Assim que Acaba",
+  "tp": "filme",
+  "s": "e-assim-que-acaba",
+  "imdb": "It Ends with Us",
+  "ano": 2024
+ },
+ {
+  "t": "Para Todos os Garotos que Já Amei",
+  "tp": "filme",
+  "s": "para-todos-os-garotos-que-ja-amei",
+  "imdb": "To All the Boys I've Loved Before",
+  "ano": 2018
+ },
+ {
+  "t": "P.S. Eu Te Amo",
+  "tp": "filme",
+  "s": "p-s-eu-te-amo",
+  "imdb": "P.S. I Love You",
+  "ano": 2007
+ },
+ {
+  "t": "Um Lugar Chamado Notting Hill",
+  "tp": "filme",
+  "s": "um-lugar-chamado-notting-hill",
+  "imdb": "Notting Hill",
+  "ano": 1999
+ },
+ {
+  "t": "Dirty Dancing: Ritmo Quente",
+  "tp": "filme",
+  "s": "dirty-dancing-ritmo-quente",
+  "imdb": "Dirty Dancing",
+  "ano": 1987
+ },
+ {
+  "t": "Ghost: Do Outro Lado da Vida",
+  "tp": "filme",
+  "s": "ghost-do-outro-lado-da-vida",
+  "imdb": "Ghost",
+  "ano": 1990
+ },
+ {
+  "t": "Titanic",
+  "tp": "filme",
+  "s": "titanic",
+  "imdb": "Titanic",
+  "ano": 1997
+ },
+ {
+  "t": "De Repente 30",
+  "tp": "filme",
+  "s": "de-repente-30",
+  "imdb": "13 Going on 30",
+  "ano": 2004
+ },
+ {
+  "t": "Missão Madrinha de Casamento",
+  "tp": "filme",
+  "s": "missao-madrinha-de-casamento",
+  "imdb": "Bridesmaids",
+  "ano": 2011
+ },
+ {
+  "t": "Casamento Grego",
+  "tp": "filme",
+  "s": "casamento-grego",
+  "imdb": "My Big Fat Greek Wedding",
+  "ano": 2002
+ },
+ {
+  "t": "Vestida para Casar",
+  "tp": "filme",
+  "s": "vestida-para-casar",
+  "imdb": "27 Dresses",
+  "ano": 2008
+ },
+ {
+  "t": "Ingresso para o Paraíso",
+  "tp": "filme",
+  "s": "ingresso-para-o-paraiso",
+  "imdb": "Ticket to Paradise",
+  "ano": 2022
+ },
+ {
+  "t": "O Plano Imperfeito",
+  "tp": "filme",
+  "s": "o-plano-imperfeito",
+  "imdb": "Set It Up",
+  "ano": 2018
+ },
+ {
+  "t": "Amor com Data Marcada",
+  "tp": "filme",
+  "s": "amor-com-data-marcada",
+  "imdb": "Holidate",
+  "ano": 2020
+ },
+ {
+  "t": "Continência ao Amor",
+  "tp": "filme",
+  "s": "continencia-ao-amor",
+  "imdb": "Purple Hearts",
+  "ano": 2022
+ },
+ {
+  "t": "A Lista da Minha Vida",
+  "tp": "filme",
+  "s": "a-lista-da-minha-vida",
+  "imdb": "The Life List",
+  "ano": 2025
+ },
+ {
+  "t": "Mistério no Mediterrâneo",
+  "tp": "filme",
+  "s": "misterio-no-mediterraneo",
+  "imdb": "Murder Mystery",
+  "ano": 2019
+ },
+ {
+  "t": "Família do Bagulho",
+  "tp": "filme",
+  "s": "familia-do-bagulho",
+  "imdb": "We're the Millers",
+  "ano": 2013
+ },
+ {
+  "t": "As Branquelas",
+  "tp": "filme",
+  "s": "as-branquelas",
+  "imdb": "White Chicks",
+  "ano": 2004
+ },
+ {
+  "t": "Click",
+  "tp": "filme",
+  "s": "click",
+  "imdb": "Click",
+  "ano": 2006
+ },
+ {
+  "t": "Todo Poderoso",
+  "tp": "filme",
+  "s": "todo-poderoso",
+  "imdb": "Bruce Almighty",
+  "ano": 2003
+ },
+ {
+  "t": "O Máskara",
+  "tp": "filme",
+  "s": "o-maskara",
+  "imdb": "The Mask",
+  "ano": 1994
+ },
+ {
+  "t": "Projeto X: Uma Festa Fora de Controle",
+  "tp": "filme",
+  "s": "projeto-x-uma-festa-fora-de-controle",
+  "imdb": "Project X",
+  "ano": 2012
+ },
+ {
+  "t": "Quero Matar Meu Chefe",
+  "tp": "filme",
+  "s": "quero-matar-meu-chefe",
+  "imdb": "Horrible Bosses",
+  "ano": 2011
+ },
+ {
+  "t": "A Noite do Jogo",
+  "tp": "filme",
+  "s": "a-noite-do-jogo",
+  "imdb": "Game Night",
+  "ano": 2018
+ },
+ {
+  "t": "Um Espião e Meio",
+  "tp": "filme",
+  "s": "um-espiao-e-meio",
+  "imdb": "Central Intelligence",
+  "ano": 2016
+ },
+ {
+  "t": "Dois Caras Legais",
+  "tp": "filme",
+  "s": "dois-caras-legais",
+  "imdb": "The Nice Guys",
+  "ano": 2016
+ },
+ {
+  "t": "Vizinhos",
+  "tp": "filme",
+  "s": "vizinhos",
+  "imdb": "Neighbors",
+  "ano": 2014
+ },
+ {
+  "t": "Minha Mãe é uma Peça: O Filme",
+  "tp": "filme",
+  "s": "minha-mae-e-uma-peca-o-filme",
+  "imdb": "My Mom Is a Character",
+  "ano": 2013
+ },
+ {
+  "t": "O Auto da Compadecida",
+  "tp": "filme",
+  "s": "o-auto-da-compadecida",
+  "imdb": "A Dog's Will",
+  "ano": 2000
+ },
+ {
+  "t": "Entre Facas e Segredos",
+  "tp": "filme",
+  "s": "entre-facas-e-segredos",
+  "imdb": "Knives Out",
+  "ano": 2019
+ },
+ {
+  "t": "Garota Exemplar",
+  "tp": "filme",
+  "s": "garota-exemplar",
+  "imdb": "Gone Girl",
+  "ano": 2014
+ },
+ {
+  "t": "Ilha do Medo",
+  "tp": "filme",
+  "s": "ilha-do-medo",
+  "imdb": "Shutter Island",
+  "ano": 2010
+ },
+ {
+  "t": "O Homem Invisível",
+  "tp": "filme",
+  "s": "o-homem-invisivel",
+  "imdb": "The Invisible Man",
+  "ano": 2020
+ },
+ {
+  "t": "Corra!",
+  "tp": "filme",
+  "s": "corra",
+  "imdb": "Get Out",
+  "ano": 2017
+ },
+ {
+  "t": "Um Contratempo",
+  "tp": "filme",
+  "s": "um-contratempo",
+  "imdb": "The Invisible Guest",
+  "ano": 2016
+ },
+ {
+  "t": "Os Suspeitos",
+  "tp": "filme",
+  "s": "os-suspeitos",
+  "imdb": "Prisoners",
+  "ano": 2013
+ },
+ {
+  "t": "Um Lugar Silencioso",
+  "tp": "filme",
+  "s": "um-lugar-silencioso",
+  "imdb": "A Quiet Place",
+  "ano": 2018
+ },
+ {
+  "t": "Parasita",
+  "tp": "filme",
+  "s": "parasita",
+  "imdb": "Parasite",
+  "ano": 2019
+ },
+ {
+  "t": "Fragmentado",
+  "tp": "filme",
+  "s": "fragmentado",
+  "imdb": "Split",
+  "ano": 2016
+ },
+ {
+  "t": "Buscando...",
+  "tp": "filme",
+  "s": "buscando",
+  "imdb": "Searching",
+  "ano": 2018
+ },
+ {
+  "t": "O Menu",
+  "tp": "filme",
+  "s": "o-menu",
+  "imdb": "The Menu",
+  "ano": 2022
+ },
+ {
+  "t": "A Empregada",
+  "tp": "filme",
+  "s": "a-empregada",
+  "imdb": "The Housemaid",
+  "ano": 2025
+ },
+ {
+  "t": "O Telefone Preto",
+  "tp": "filme",
+  "s": "o-telefone-preto",
+  "imdb": "The Black Phone",
+  "ano": 2021
+ },
+ {
+  "t": "Um Pequeno Favor",
+  "tp": "filme",
+  "s": "um-pequeno-favor",
+  "imdb": "A Simple Favor",
+  "ano": 2018
+ },
+ {
+  "t": "A Garota no Trem",
+  "tp": "filme",
+  "s": "a-garota-no-trem",
+  "imdb": "The Girl on the Train",
+  "ano": 2016
+ },
+ {
+  "t": "Duna",
+  "tp": "filme",
+  "s": "duna",
+  "imdb": "Dune: Part One",
+  "ano": 2021
+ },
+ {
+  "t": "Avatar",
+  "tp": "filme",
+  "s": "avatar",
+  "imdb": "Avatar",
+  "ano": 2009
+ },
+ {
+  "t": "Passageiros",
+  "tp": "filme",
+  "s": "passageiros",
+  "imdb": "Passengers",
+  "ano": 2016
+ },
+ {
+  "t": "A Chegada",
+  "tp": "filme",
+  "s": "a-chegada",
+  "imdb": "Arrival",
+  "ano": 2016
+ },
+ {
+  "t": "Eu, Robô",
+  "tp": "filme",
+  "s": "eu-robo",
+  "imdb": "I, Robot",
+  "ano": 2004
+ },
+ {
+  "t": "De Volta para o Futuro",
+  "tp": "filme",
+  "s": "de-volta-para-o-futuro",
+  "imdb": "Back to the Future",
+  "ano": 1985
+ },
+ {
+  "t": "Contra o Tempo",
+  "tp": "filme",
+  "s": "contra-o-tempo",
+  "imdb": "Source Code",
+  "ano": 2011
+ },
+ {
+  "t": "O Preço do Amanhã",
+  "tp": "filme",
+  "s": "o-preco-do-amanha",
+  "imdb": "In Time",
+  "ano": 2011
+ },
+ {
+  "t": "Dungeons & Dragons: Honra Entre Rebeldes",
+  "tp": "filme",
+  "s": "dungeons-dragons-honra-entre-rebeldes",
+  "imdb": "Dungeons & Dragons: Honor Among Thieves",
+  "ano": 2023
+ },
+ {
+  "t": "Crepúsculo",
+  "tp": "filme",
+  "s": "crepusculo",
+  "imdb": "Twilight",
+  "ano": 2008
+ },
+ {
+  "t": "Stardust: O Mistério da Estrela",
+  "tp": "filme",
+  "s": "stardust-o-misterio-da-estrela",
+  "imdb": "Stardust",
+  "ano": 2007
+ },
+ {
+  "t": "Wicked",
+  "tp": "filme",
+  "s": "wicked",
+  "imdb": "Wicked",
+  "ano": 2024
+ },
+ {
+  "t": "O Rei do Show",
+  "tp": "filme",
+  "s": "o-rei-do-show",
+  "imdb": "The Greatest Showman",
+  "ano": 2017
+ },
+ {
+  "t": "Cruella",
+  "tp": "filme",
+  "s": "cruella",
+  "imdb": "Cruella",
+  "ano": 2021
+ },
+ {
+  "t": "A Múmia",
+  "tp": "filme",
+  "s": "a-mumia",
+  "imdb": "The Mummy",
+  "ano": 1999
+ },
+ {
+  "t": "Enola Holmes",
+  "tp": "filme",
+  "s": "enola-holmes",
+  "imdb": "Enola Holmes",
+  "ano": 2020
+ },
+ {
+  "t": "Sherlock Holmes",
+  "tp": "filme",
+  "s": "sherlock-holmes",
+  "imdb": "Sherlock Holmes",
+  "ano": 2009
+ },
+ {
+  "t": "Kill Bill: Volume 1",
+  "tp": "filme",
+  "s": "kill-bill-volume-1",
+  "imdb": "Kill Bill: Vol. 1",
+  "ano": 2003
+ },
+ {
+  "t": "Zumbilândia",
+  "tp": "filme",
+  "s": "zumbilandia",
+  "imdb": "Zombieland",
+  "ano": 2009
+ },
+ {
+  "t": "Guerra Mundial Z",
+  "tp": "filme",
+  "s": "guerra-mundial-z",
+  "imdb": "World War Z",
+  "ano": 2013
+ },
+ {
+  "t": "Eu Sou a Lenda",
+  "tp": "filme",
+  "s": "eu-sou-a-lenda",
+  "imdb": "I Am Legend",
+  "ano": 2007
+ },
+ {
+  "t": "Twisters",
+  "tp": "filme",
+  "s": "twisters",
+  "imdb": "Twisters",
+  "ano": 2024
+ },
+ {
+  "t": "À Procura da Felicidade",
+  "tp": "filme",
+  "s": "a-procura-da-felicidade",
+  "imdb": "The Pursuit of Happyness",
+  "ano": 2006
+ },
+ {
+  "t": "Um Sonho Possível",
+  "tp": "filme",
+  "s": "um-sonho-possivel",
+  "imdb": "The Blind Side",
+  "ano": 2009
+ },
+ {
+  "t": "Intocáveis",
+  "tp": "filme",
+  "s": "intocaveis",
+  "imdb": "The Intouchables",
+  "ano": 2011
+ },
+ {
+  "t": "À Espera de um Milagre",
+  "tp": "filme",
+  "s": "a-espera-de-um-milagre",
+  "imdb": "The Green Mile",
+  "ano": 1999
+ },
+ {
+  "t": "Forrest Gump: O Contador de Histórias",
+  "tp": "filme",
+  "s": "forrest-gump-o-contador-de-historias",
+  "imdb": "Forrest Gump",
+  "ano": 1994
+ },
+ {
+  "t": "Extraordinário",
+  "tp": "filme",
+  "s": "extraordinario",
+  "imdb": "Wonder",
+  "ano": 2017
+ },
+ {
+  "t": "Sempre ao Seu Lado",
+  "tp": "filme",
+  "s": "sempre-ao-seu-lado",
+  "imdb": "Hachi: A Dog's Tale",
+  "ano": 2009
+ },
+ {
+  "t": "O Lobo de Wall Street",
+  "tp": "filme",
+  "s": "o-lobo-de-wall-street",
+  "imdb": "The Wolf of Wall Street",
+  "ano": 2013
+ },
+ {
+  "t": "Bohemian Rhapsody",
+  "tp": "filme",
+  "s": "bohemian-rhapsody",
+  "imdb": "Bohemian Rhapsody",
+  "ano": 2018
+ },
+ {
+  "t": "Nasce uma Estrela",
+  "tp": "filme",
+  "s": "nasce-uma-estrela",
+  "imdb": "A Star Is Born",
+  "ano": 2018
+ },
+ {
+  "t": "Green Book: O Guia",
+  "tp": "filme",
+  "s": "green-book-o-guia",
+  "imdb": "Green Book",
+  "ano": 2018
+ },
+ {
+  "t": "Ainda Estou Aqui",
+  "tp": "filme",
+  "s": "ainda-estou-aqui",
+  "imdb": "I'm Still Here",
+  "ano": 2024
+ },
+ {
+  "t": "O Diabo Veste Prada",
+  "tp": "filme",
+  "s": "o-diabo-veste-prada",
+  "imdb": "The Devil Wears Prada",
+  "ano": 2006
+ },
+ {
+  "t": "Histórias Cruzadas",
+  "tp": "filme",
+  "s": "historias-cruzadas",
+  "imdb": "The Help",
+  "ano": 2011
+ },
+ {
+  "t": "Até o Último Homem",
+  "tp": "filme",
+  "s": "ate-o-ultimo-homem",
+  "imdb": "Hacksaw Ridge",
+  "ano": 2016
+ },
+ {
+  "t": "O Pior Vizinho do Mundo",
+  "tp": "filme",
+  "s": "o-pior-vizinho-do-mundo",
+  "imdb": "A Man Called Otto",
+  "ano": 2022
+ },
+ {
+  "t": "A Culpa é das Estrelas",
+  "tp": "filme",
+  "s": "a-culpa-e-das-estrelas",
+  "imdb": "The Fault in Our Stars",
+  "ano": 2014
+ },
+ {
+  "t": "Invocação do Mal",
+  "tp": "filme",
+  "s": "invocacao-do-mal",
+  "imdb": "The Conjuring",
+  "ano": 2013
+ },
+ {
+  "t": "It: A Coisa",
+  "tp": "filme",
+  "s": "it-a-coisa",
+  "imdb": "It",
+  "ano": 2017
+ },
+ {
+  "t": "Sorria",
+  "tp": "filme",
+  "s": "sorria",
+  "imdb": "Smile",
+  "ano": 2022
+ },
+ {
+  "t": "Pânico",
+  "tp": "filme",
+  "s": "panico",
+  "imdb": "Scream",
+  "ano": 1996
+ },
+ {
+  "t": "M3GAN",
+  "tp": "filme",
+  "s": "m3gan",
+  "imdb": "M3GAN",
+  "ano": 2022
+ },
+ {
+  "t": "Shrek",
+  "tp": "filme",
+  "s": "shrek",
+  "imdb": "Shrek",
+  "ano": 2001
+ },
+ {
+  "t": "Up: Altas Aventuras",
+  "tp": "filme",
+  "s": "up-altas-aventuras",
+  "imdb": "Up",
+  "ano": 2009
+ },
+ {
+  "t": "Viva: A Vida é uma Festa",
+  "tp": "filme",
+  "s": "viva-a-vida-e-uma-festa",
+  "imdb": "Coco",
+  "ano": 2017
+ },
+ {
+  "t": "Zootopia: Essa Cidade é o Bicho",
+  "tp": "filme",
+  "s": "zootopia-essa-cidade-e-o-bicho",
+  "imdb": "Zootopia",
+  "ano": 2016
+ },
+ {
+  "t": "Divertida Mente",
+  "tp": "filme",
+  "s": "divertida-mente",
+  "imdb": "Inside Out",
+  "ano": 2015
+ },
+ {
+  "t": "Enrolados",
+  "tp": "filme",
+  "s": "enrolados",
+  "imdb": "Tangled",
+  "ano": 2010
+ },
+ {
+  "t": "Homem-Aranha no Aranhaverso",
+  "tp": "filme",
+  "s": "homem-aranha-no-aranhaverso",
+  "imdb": "Spider-Man: Into the Spider-Verse",
+  "ano": 2018
+ },
+ {
+  "t": "Meu Malvado Favorito",
+  "tp": "filme",
+  "s": "meu-malvado-favorito",
+  "imdb": "Despicable Me",
+  "ano": 2010
+ },
+ {
+  "t": "Os Incríveis",
+  "tp": "filme",
+  "s": "os-incriveis",
+  "imdb": "The Incredibles",
+  "ano": 2004
+ },
+ {
+  "t": "Moana: Um Mar de Aventuras",
+  "tp": "filme",
+  "s": "moana-um-mar-de-aventuras",
+  "imdb": "Moana",
+  "ano": 2016
+ },
+ {
+  "t": "Gato de Botas 2: O Último Pedido",
+  "tp": "filme",
+  "s": "gato-de-botas-2-o-ultimo-pedido",
+  "imdb": "Puss in Boots: The Last Wish",
+  "ano": 2022
+ },
+ {
+  "t": "Soul",
+  "tp": "filme",
+  "s": "soul",
+  "imdb": "Soul",
+  "ano": 2020
+ },
+ {
+  "t": "Bridgerton",
+  "tp": "serie",
+  "s": "bridgerton",
+  "imdb": "Bridgerton",
+  "ano": 2020,
+  "q": "Bridgerton"
+ },
+ {
+  "t": "Rainha Charlotte: Uma História Bridgerton",
+  "tp": "serie",
+  "s": "rainha-charlotte-uma-historia-bridgerton",
+  "imdb": "Queen Charlotte: A Bridgerton Story",
+  "ano": 2023,
+  "q": "Queen Charlotte: A Bridgerton Story"
+ },
+ {
+  "t": "Wandinha",
+  "tp": "serie",
+  "s": "wandinha",
+  "imdb": "Wednesday",
+  "ano": 2022,
+  "q": "Wednesday"
+ },
+ {
+  "t": "Você",
+  "tp": "serie",
+  "s": "voce",
+  "imdb": "You",
+  "ano": 2018,
+  "q": "You"
+ },
+ {
+  "t": "Emily em Paris",
+  "tp": "serie",
+  "s": "emily-em-paris",
+  "imdb": "Emily in Paris",
+  "ano": 2020,
+  "q": "Emily in Paris"
+ },
+ {
+  "t": "Outlander",
+  "tp": "serie",
+  "s": "outlander",
+  "imdb": "Outlander",
+  "ano": 2014,
+  "q": "Outlander"
+ },
+ {
+  "t": "Virgin River",
+  "tp": "serie",
+  "s": "virgin-river",
+  "imdb": "Virgin River",
+  "ano": 2019,
+  "q": "Virgin River"
+ },
+ {
+  "t": "Grey's Anatomy",
+  "tp": "serie",
+  "s": "grey-s-anatomy",
+  "imdb": "Grey's Anatomy",
+  "ano": 2005,
+  "q": "Grey's Anatomy"
+ },
+ {
+  "t": "The Good Doctor: O Bom Doutor",
+  "tp": "serie",
+  "s": "the-good-doctor-o-bom-doutor",
+  "imdb": "The Good Doctor",
+  "ano": 2017,
+  "q": "The Good Doctor"
+ },
+ {
+  "t": "Brooklyn Nine-Nine",
+  "tp": "serie",
+  "s": "brooklyn-nine-nine",
+  "imdb": "Brooklyn Nine-Nine",
+  "ano": 2013,
+  "q": "Brooklyn Nine-Nine"
+ },
+ {
+  "t": "The Office",
+  "tp": "serie",
+  "s": "the-office",
+  "imdb": "The Office",
+  "ano": 2005,
+  "q": "The Office"
+ },
+ {
+  "t": "Friends",
+  "tp": "serie",
+  "s": "friends",
+  "imdb": "Friends",
+  "ano": 1994,
+  "q": "Friends"
+ },
+ {
+  "t": "How I Met Your Mother",
+  "tp": "serie",
+  "s": "how-i-met-your-mother",
+  "imdb": "How I Met Your Mother",
+  "ano": 2005,
+  "q": "How I Met Your Mother"
+ },
+ {
+  "t": "Modern Family",
+  "tp": "serie",
+  "s": "modern-family",
+  "imdb": "Modern Family",
+  "ano": 2009,
+  "q": "Modern Family"
+ },
+ {
+  "t": "The Big Bang Theory",
+  "tp": "serie",
+  "s": "the-big-bang-theory",
+  "imdb": "The Big Bang Theory",
+  "ano": 2007,
+  "q": "The Big Bang Theory"
+ },
+ {
+  "t": "The Good Place",
+  "tp": "serie",
+  "s": "the-good-place",
+  "imdb": "The Good Place",
+  "ano": 2016,
+  "q": "The Good Place"
+ },
+ {
+  "t": "Ted Lasso",
+  "tp": "serie",
+  "s": "ted-lasso",
+  "imdb": "Ted Lasso",
+  "ano": 2020,
+  "q": "Ted Lasso"
+ },
+ {
+  "t": "Ninguém Quer",
+  "tp": "serie",
+  "s": "ninguem-quer",
+  "imdb": "Nobody Wants This",
+  "ano": 2024,
+  "q": "Nobody Wants This"
+ },
+ {
+  "t": "Um Dia",
+  "tp": "serie",
+  "s": "um-dia",
+  "imdb": "One Day",
+  "ano": 2024,
+  "q": "One Day"
+ },
+ {
+  "t": "Pousando no Amor",
+  "tp": "serie",
+  "s": "pousando-no-amor",
+  "imdb": "Crash Landing on You",
+  "ano": 2019,
+  "q": "Crash Landing on You"
+ },
+ {
+  "t": "Suits",
+  "tp": "serie",
+  "s": "suits",
+  "imdb": "Suits",
+  "ano": 2011,
+  "q": "Suits"
+ },
+ {
+  "t": "O Mentalista",
+  "tp": "serie",
+  "s": "o-mentalista",
+  "imdb": "The Mentalist",
+  "ano": 2008,
+  "q": "The Mentalist"
+ },
+ {
+  "t": "Castle",
+  "tp": "serie",
+  "s": "castle",
+  "imdb": "Castle",
+  "ano": 2009,
+  "q": "Castle"
+ },
+ {
+  "t": "House",
+  "tp": "serie",
+  "s": "house",
+  "imdb": "House",
+  "ano": 2004,
+  "q": "House"
+ },
+ {
+  "t": "Como Defender um Assassino",
+  "tp": "serie",
+  "s": "como-defender-um-assassino",
+  "imdb": "How to Get Away with Murder",
+  "ano": 2014,
+  "q": "How to Get Away with Murder"
+ },
+ {
+  "t": "Lista Negra",
+  "tp": "serie",
+  "s": "lista-negra",
+  "imdb": "The Blacklist",
+  "ano": 2013,
+  "q": "The Blacklist"
+ },
+ {
+  "t": "Only Murders in the Building",
+  "tp": "serie",
+  "s": "only-murders-in-the-building",
+  "imdb": "Only Murders in the Building",
+  "ano": 2021,
+  "q": "Only Murders in the Building"
+ },
+ {
+  "t": "The White Lotus",
+  "tp": "serie",
+  "s": "the-white-lotus",
+  "imdb": "The White Lotus",
+  "ano": 2021,
+  "q": "The White Lotus"
+ },
+ {
+  "t": "Ruptura",
+  "tp": "serie",
+  "s": "ruptura",
+  "imdb": "Severance",
+  "ano": 2022,
+  "q": "Severance"
+ },
+ {
+  "t": "O Gambito da Rainha",
+  "tp": "serie",
+  "s": "o-gambito-da-rainha",
+  "imdb": "The Queen's Gambit",
+  "ano": 2020,
+  "q": "The Queen's Gambit"
+ },
+ {
+  "t": "Maid",
+  "tp": "serie",
+  "s": "maid",
+  "imdb": "Maid",
+  "ano": 2021,
+  "q": "Maid"
+ },
+ {
+  "t": "Adolescência",
+  "tp": "serie",
+  "s": "adolescencia",
+  "imdb": "Adolescence",
+  "ano": 2025,
+  "q": "Adolescence"
+ },
+ {
+  "t": "Chernobyl",
+  "tp": "serie",
+  "s": "chernobyl",
+  "imdb": "Chernobyl",
+  "ano": 2019,
+  "q": "Chernobyl"
+ },
+ {
+  "t": "Dept. Q",
+  "tp": "serie",
+  "s": "dept-q",
+  "imdb": "Dept. Q",
+  "ano": 2025,
+  "q": "Dept. Q"
+ },
+ {
+  "t": "A Maldição da Residência Hill",
+  "tp": "serie",
+  "s": "a-maldicao-da-residencia-hill",
+  "imdb": "The Haunting of Hill House",
+  "ano": 2018,
+  "q": "The Haunting of Hill House"
+ },
+ {
+  "t": "This Is Us",
+  "tp": "serie",
+  "s": "this-is-us",
+  "imdb": "This Is Us",
+  "ano": 2016,
+  "q": "This Is Us"
+ },
+ {
+  "t": "Gilmore Girls",
+  "tp": "serie",
+  "s": "gilmore-girls",
+  "imdb": "Gilmore Girls",
+  "ano": 2000,
+  "q": "Gilmore Girls"
+ },
+ {
+  "t": "Gossip Girl",
+  "tp": "serie",
+  "s": "gossip-girl",
+  "imdb": "Gossip Girl",
+  "ano": 2007,
+  "q": "Gossip Girl"
+ },
+ {
+  "t": "The Vampire Diaries",
+  "tp": "serie",
+  "s": "the-vampire-diaries",
+  "imdb": "The Vampire Diaries",
+  "ano": 2009,
+  "q": "The Vampire Diaries"
+ },
+ {
+  "t": "Once Upon a Time",
+  "tp": "serie",
+  "s": "once-upon-a-time",
+  "imdb": "Once Upon a Time",
+  "ano": 2011,
+  "q": "Once Upon a Time"
+ },
+ {
+  "t": "Manifest: O Mistério do Voo 828",
+  "tp": "serie",
+  "s": "manifest-o-misterio-do-voo-828",
+  "imdb": "Manifest",
+  "ano": 2018,
+  "q": "Manifest"
+ },
+ {
+  "t": "Outer Banks",
+  "tp": "serie",
+  "s": "outer-banks",
+  "imdb": "Outer Banks",
+  "ano": 2020,
+  "q": "Outer Banks"
+ },
+ {
+  "t": "The Umbrella Academy",
+  "tp": "serie",
+  "s": "the-umbrella-academy",
+  "imdb": "The Umbrella Academy",
+  "ano": 2019,
+  "q": "The Umbrella Academy"
+ },
+ {
+  "t": "Yellowstone",
+  "tp": "serie",
+  "s": "yellowstone",
+  "imdb": "Yellowstone",
+  "ano": 2018,
+  "q": "Yellowstone"
+ },
+ {
+  "t": "Vis a Vis",
+  "tp": "serie",
+  "s": "vis-a-vis",
+  "imdb": "Locked Up",
+  "ano": 2015,
+  "q": "Vis a Vis"
+ },
+ {
+  "t": "Anne with an E",
+  "tp": "serie",
+  "s": "anne-with-an-e",
+  "imdb": "Anne with an E",
+  "ano": 2017,
+  "q": "Anne with an E"
+ },
+ {
+  "t": "The Crown",
+  "tp": "serie",
+  "s": "the-crown",
+  "imdb": "The Crown",
+  "ano": 2016,
+  "q": "The Crown"
+ },
+ {
+  "t": "Big Little Lies",
+  "tp": "serie",
+  "s": "big-little-lies",
+  "imdb": "Big Little Lies",
+  "ano": 2017,
+  "q": "Big Little Lies"
+ },
+ {
+  "t": "Mare of Easttown",
+  "tp": "serie",
+  "s": "mare-of-easttown",
+  "imdb": "Mare of Easttown",
+  "ano": 2021,
+  "q": "Mare of Easttown"
+ },
+ {
+  "t": "Paradise",
+  "tp": "serie",
+  "s": "paradise",
+  "imdb": "Paradise",
+  "ano": 2025,
+  "q": "Paradise"
+ },
+ {
+  "t": "The Pitt",
+  "tp": "serie",
+  "s": "the-pitt",
+  "imdb": "The Pitt",
+  "ano": 2025,
+  "q": "The Pitt"
+ },
+ {
+  "t": "Pluribus",
+  "tp": "serie",
+  "s": "pluribus",
+  "imdb": "Pluribus",
+  "ano": 2025,
+  "q": "Pluribus"
+ },
+ {
+  "t": "Segurança em Jogo",
+  "tp": "serie",
+  "s": "seguranca-em-jogo",
+  "imdb": "Bodyguard",
+  "ano": 2018,
+  "q": "Bodyguard"
+ },
+ {
+  "t": "Cidade Invisível",
+  "tp": "serie",
+  "s": "cidade-invisivel",
+  "imdb": "Invisible City",
+  "ano": 2021,
+  "q": "Invisible City"
+ },
+ {
+  "t": "Black Doves",
+  "tp": "serie",
+  "s": "black-doves",
+  "imdb": "Black Doves",
+  "ano": 2024,
+  "q": "Black Doves"
+ },
+ {
+  "t": "Xógum: A Gloriosa Saga do Japão",
+  "tp": "serie",
+  "s": "xogum-a-gloriosa-saga-do-japao",
+  "imdb": "Shōgun",
+  "ano": 2024,
+  "q": "Shōgun"
  }
 ]
