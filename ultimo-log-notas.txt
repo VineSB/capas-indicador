@@ -1,10 +1,77 @@
 filme: Kate -> null
-filme: Ambulância: Um Dia de Crime -> Ambulance (2022) (IMDb)
-   aprox: Special Ops: Lioness -> Lioness 2023
-serie: Special Ops: Lioness -> Lioness (2023) (IMDb)
-serie: Foundation -> Foundation (2021) (IMDb)
+filme: Trem-Bala -> Bullet Train (2022) (IMDb)
+filme: A Origem -> Inception (2010) (IMDb)
+filme: O Doador de Memórias -> The Giver (2014) (IMDb)
+filme: Battle Royale -> Battle Royale (2000) (IMDb)
+filme: Senna -> Senna (2010) (IMDb)
+filme: Ferrari -> Ferrari (2023) (IMDb)
+filme: Ensaio sobre a Cegueira -> Blindness (2008) (IMDb)
+filme: Blade Runner 2049 -> Blade Runner 2049 (2017) (IMDb)
+filme: Drive -> Drive (2011) (IMDb)
+filme: As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa -> The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) (IMDb)
+filme: Bastardos Inglórios -> Inglourious Basterds (2009) (IMDb)
+filme: Kick-Ass: Quebrando Tudo -> Kick-Ass (2010) (IMDb)
+filme: Dias de Trovão -> Days of Thunder (1990) (IMDb)
+filme: Cubo -> Cube (1997) (IMDb)
+filme: Corrida Mortal -> Death Race (2008) (IMDb)
+filme: Triplo X -> xXx (2002) (IMDb)
+filme: Sem Remorso -> Without Remorse (2021) (IMDb)
+filme: Como Treinar o Seu Dragão -> How to Train Your Dragon (2010) (IMDb)
+filme: A Bússola de Ouro -> The Golden Compass (2007) (IMDb)
+filme: Eragon -> Eragon (2006) (IMDb)
+filme: 12 Anos de Escravidão -> 12 Years a Slave (2013) (IMDb)
+filme: Os Oito Odiados -> The Hateful Eight (2015) (IMDb)
+filme: Onde os Fracos Não Têm Vez -> No Country for Old Men (2007) (IMDb)
+filme: Operação Fronteira -> Triple Frontier (2019) (IMDb)
+filme: Fúria de Titãs -> Clash of the Titans (2010) (IMDb)
+filme: Operação Invasão -> The Raid: Redemption (2011) (IMDb)
+filme: Existenz -> eXistenZ (1999) (IMDb)
+filme: Dark City -> Dark City (1998) (IMDb)
+filme: Onze Homens e um Segredo -> Ocean's Eleven (2001) (IMDb)
+filme: Truque de Mestre -> Now You See Me (2013) (IMDb)
+filme: Salt -> Salt (2010) (IMDb)
+filme: Anna: O Perigo Tem Nome -> Anna (2019) (IMDb)
+filme: O Hobbit: Uma Jornada Inesperada -> The Hobbit: An Unexpected Journey (2012) (IMDb)
+filme: Agentes do Destino -> The Adjustment Bureau (2011) (IMDb)
+filme: Eu Sou o Número Quatro -> I Am Number Four (2011) (IMDb)
+serie: F1: Dirigir para Viver -> Formula 1: Drive to Survive (2019) (IMDb)
+serie: Fear the Walking Dead -> Fear the Walking Dead (2015) (IMDb)
+serie: Love, Death & Robots -> Love, Death & Robots (2019) (IMDb)
+serie: SEAL Team -> SEAL Team (2017) (IMDb)
+serie: Homeland -> Homeland (2011) (IMDb)
+   aprox: Bom Dia, Verônica -> Good Morning, Verônica 2020
+serie: Bom Dia, Verônica -> Good Morning, Verônica (2020) (IMDb)
+serie: Sherlock -> Sherlock (2010) (IMDb)
+serie: Lost -> Lost (2004) (IMDb)
+serie: White Collar -> White Collar (2009) (IMDb)
    jikan falhou: fetch failed ETIMEDOUT
-anime: Beastars -> BEASTARS (2019) (AniList) | AniList 7.6 | MAL null | Kitsu 7.9
+anime: Initial D -> Initial D 1st Stage (1998) (AniList) | AniList 8.2 | MAL null | Kitsu 8.1
    jikan falhou: fetch failed ETIMEDOUT
-anime: Welcome to Demon School! Iruma-kun -> Welcome to Demon School! Iruma-kun (2019) (AniList) | AniList 7.7 | MAL null | Kitsu 7.9
-Pronto. Com nota: 391 de 398
+anime: Berserk -> Berserk (1997) (AniList) | AniList 8.4 | MAL null | Kitsu 8.2
+   jikan falhou: fetch failed ETIMEDOUT
+anime: Ghost in the Shell -> Ghost in the Shell Arise: Alternative Architecture (2015) (AniList) | AniList 6.7 | MAL null | Kitsu 7.2
+anime: Akira -> Akira (1988) (AniList) | AniList 7.9 | MAL null | Kitsu 8.1
+anime: Fate/Zero -> Fate/Zero (2011) (AniList) | AniList 8.1 | MAL null | Kitsu 8.2
+anime: Banished from the Hero's Party -> Banished from the Hero’s Party, I Decided to Live a Quiet Life in the Countryside (2021) (AniList) | AniList 6.8 | MAL null | Kitsu 6.9
+anime: Rising Impact -> Rising Impact (2024) (AniList) | AniList 7.6 | MAL null | Kitsu 7.6
+anime: Otaku ni Koi wa Muzukashii (Wotakoi: O Amor é Difícil para Otakus) -> Wotakoi: Love is Hard for Otaku (2018) (AniList) | AniList 7.8 | MAL null | Kitsu 8.1
+anime: Seraph of the End -> Seraph of the End: Vampire Reign (2015) (AniList) | AniList 7.3 | MAL null | Kitsu 7.5
+anime: Hellsing Ultimate -> Hellsing Ultimate (2006) (AniList) | AniList 8.1 | MAL null | Kitsu 8.2
+anime: Farming Life in Another World -> Farming Life in Another World (2023) (AniList) | AniList 7.4 | MAL null | Kitsu 7.6
+anime: Kuma Kuma Kuma Bear -> Kuma Kuma Kuma Bear (2020) (AniList) | AniList 7 | MAL null | Kitsu 7.3
+anime: Ascendance of a Bookworm -> Ascendance of a Bookworm Side Story (2020) (AniList) | AniList 7.4 | MAL null | Kitsu 7.6
+anime: Fate/Grand Order: Absolute Demonic Front - Babylonia -> Fate/Grand Order Absolute Demonic Front: Babylonia (2019) (AniList) | AniList 7.8 | MAL null | Kitsu 7.8
+anime: Baccano! -> Baccano! (2007) (AniList) | AniList 8.1 | MAL null | Kitsu 8.2
+anime: Durarara!! -> Durarara!! (2010) (AniList) | AniList 7.8 | MAL null | Kitsu 8.2
+anime: A Noiva do Mago -> The Ancient Magus' Bride (2017) (AniList) | AniList 7.8 | MAL null | Kitsu 8.2
+anime: Gokushufudou: Tatsu Imortal -> The Way of the Househusband (2021) (AniList) | AniList 7.1 | MAL null | Kitsu 7.3
+anime: Kakegurui -> Kakegurui (2017) (AniList) | AniList 7 | MAL null | Kitsu 7.4
+anime: Claymore -> Claymore (2007) (AniList) | AniList 7.4 | MAL null | Kitsu 7.7
+anime: Made in Abyss -> Made in Abyss (2017) (AniList) | AniList 8.4 | MAL null | Kitsu 8.2
+anime: Tonikawa: Over the Moon for You -> TONIKAWA: Over The Moon For You (2020) (AniList) | AniList 7.7 | MAL null | Kitsu 8
+anime: Kingdom -> Kingdom (2012) (AniList) | AniList 7.4 | MAL null | Kitsu 7.6
+anime: Saihate no Paladin -> The Faraway Paladin (2021) (AniList) | AniList 6.8 | MAL null | Kitsu 7
+anime: Isekai Cheat Magician -> Isekai Cheat Magician (2019) (AniList) | AniList 5.2 | MAL null | Kitsu 5.5
+anime: My Next Life as a Villainess: All Routes Lead to Doom! -> My Next Life as a Villainess: All Routes Lead to Doom! (2020) (AniList) | AniList 7.3 | MAL null | Kitsu 7.6
+anime: Tomo-chan Is a Girl! -> Tomo-chan Is a Girl! (2023) (AniList) | AniList 7.6 | MAL null | Kitsu 7.8
+Pronto. Com nota: 464 de 469
