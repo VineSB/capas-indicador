@@ -1,4 +1,5 @@
-   imdb "Dune" 2021 -> Dune (2021, feature) | Dune: Part Three (2026, feature) | Dune: Part Two (2024, feature) | Dune (1984, feature) | Dune: Prophecy (2024, TV series) | Dune (2000, TV mini-series)
-ok: Duna -> Dune (2021) (IMDb)
-ok: Only Murders in the Building -> Only Murders in the Building (TVmaze)
-Pronto. Com capa: 2. Sem capa: 0
+ok: BOCCHI THE ROCK! -> BOCCHI THE ROCK! (AniList)
+ok: Code Geass: Lelouch of the Rebellion -> Code Geass: Lelouch of the Rebellion (AniList)
+ok: Kill la Kill -> Kill la Kill (AniList)
+ok: Tengen Toppa Gurren Lagann -> Gurren Lagann (AniList)
+Pronto. Com capa: 4. Sem capa: 0

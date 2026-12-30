@@ -2462,5 +2462,21 @@
  "_match/duna": {
   "titulo": "Duna",
   "achou": "Dune (2021) (IMDb)"
+ },
+ "_match/bocchi-the-rock": {
+  "titulo": "BOCCHI THE ROCK!",
+  "achou": "BOCCHI THE ROCK! (AniList)"
+ },
+ "_match/code-geass-lelouch-of-the-rebellion": {
+  "titulo": "Code Geass: Lelouch of the Rebellion",
+  "achou": "Code Geass: Lelouch of the Rebellion (AniList)"
+ },
+ "_match/kill-la-kill": {
+  "titulo": "Kill la Kill",
+  "achou": "Kill la Kill (AniList)"
+ },
+ "_match/tengen-toppa-gurren-lagann": {
+  "titulo": "Tengen Toppa Gurren Lagann",
+  "achou": "Gurren Lagann (AniList)"
  }
 }
