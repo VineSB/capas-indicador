@@ -1,4 +1,12 @@
 [
- {"t":"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend","tp":"anime","s":"the-reincarnated-elf-left-on-a-journey-to-master-his-magic-and-with-his-extra-lifespan-became-a-living-legend","q":"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf"},
- {"t":"The Reincarnated Elf (Majutsu wo Kiwamete Tabi ni Deta Tensei Elf)","tp":"anime","s":"the-reincarnated-elf-majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf","q":"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf"}
+ {"t":"Jack Reacher: Sem Retorno","tp":"filme","s":"jack-reacher-sem-retorno","imdb":"Jack Reacher: Never Go Back","ano":2016},
+ {"t":"A Guerra do Amanhã","tp":"filme","s":"a-guerra-do-amanha","imdb":"The Tomorrow War","ano":2021},
+ {"t":"Warrior","tp":"serie","s":"warrior","imdb":"Warrior","ano":2019,"q":"Warrior"},
+ {"t":"Bosch","tp":"serie","s":"bosch","imdb":"Bosch","ano":2014,"q":"Bosch"},
+ {"t":"O Dono de Kingstown","tp":"serie","s":"o-dono-de-kingstown","imdb":"Mayor of Kingstown","ano":2021,"q":"Mayor of Kingstown"},
+ {"t":"Justified","tp":"serie","s":"justified","imdb":"Justified","ano":2010,"q":"Justified"},
+ {"t":"Baki Hanma","tp":"anime","s":"baki-hanma","q":"Baki Hanma"},
+ {"t":"Sekiro: No Defeat","tp":"anime","s":"sekiro-no-defeat","q":"Sekiro: No Defeat"},
+ {"t":"Lord of Mysteries (2ª temporada)","tp":"anime","s":"lord-of-mysteries-2-temporada","q":"Lord of Mysteries"},
+ {"t":"Sakamoto Days (2ª temporada)","tp":"anime","s":"sakamoto-days-2-temporada","q":"Sakamoto Days"}
 ]
