@@ -1,5 +1,20 @@
+filme: Jack Reacher: Sem Retorno -> Jack Reacher: Never Go Back (2016) (IMDb)
+filme: A Guerra do Amanhã -> The Tomorrow War (2021) (IMDb)
+serie: Warrior -> Warrior (2019) (IMDb)
+serie: Bosch -> Bosch (2014) (IMDb)
+serie: O Dono de Kingstown -> Mayor of Kingstown (2021) (IMDb)
+serie: Justified -> Justified (2010) (IMDb)
    jikan falhou: fetch failed ETIMEDOUT
-anime: The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend -> The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend (2027) (AniList) | AniList 7.1 | MAL null | Kitsu null
+anime: Baki Hanma -> Baki Hanma (2021) (AniList) | AniList 7.6 | MAL null | Kitsu 7.7
    jikan falhou: fetch failed ETIMEDOUT
-anime: The Reincarnated Elf (Majutsu wo Kiwamete Tabi ni Deta Tensei Elf) -> The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend (2027) (AniList) | AniList 7.1 | MAL null | Kitsu null
-Pronto. Com nota: 643 de 647
+anime: Sekiro: No Defeat -> Sekiro: No Defeat (2027) (AniList) | AniList null | MAL null | Kitsu null
+   jikan falhou: fetch failed ETIMEDOUT
+anime: Lord of Mysteries (2ª temporada) -> Lord of Mysteries (2025) (AniList) | AniList 8.5 | MAL null | Kitsu 8.4
+anime: Sakamoto Days (2ª temporada) -> SAKAMOTO DAYS (2025) (AniList) | AniList 7.6 | MAL null | Kitsu 7.7
+anime: Edens Zero -> EDENS ZERO (2021) (AniList) | AniList 6.9 | MAL null | Kitsu 7.2
+anime: Rurouni Kenshin (2023) -> Rurouni Kenshin (2023) (2023) (AniList) | AniList 7.4 | MAL null | Kitsu 7.6
+anime: Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest! -> Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest! (2026) (AniList) | AniList 6.3 | MAL null | Kitsu 6.7
+anime: The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life -> The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life (2026) (AniList) | AniList 7.4 | MAL null | Kitsu 7.4
+anime: Saga of Tanya the Evil -> Saga of Tanya the Evil (2017) (AniList) | AniList 7.8 | MAL null | Kitsu 8
+anime: Marriagetoxin (2ª temporada) -> MARRIAGETOXIN (2026) (AniList) | AniList 7.6 | MAL null | Kitsu 7.6
+Pronto. Com nota: 658 de 663
