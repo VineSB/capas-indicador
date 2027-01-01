@@ -1,3 +1,17 @@
-ok: The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend -> The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend (AniList)
-ok: The Reincarnated Elf (Majutsu wo Kiwamete Tabi ni Deta Tensei Elf) -> The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend (AniList)
-Pronto. Com capa: 2. Sem capa: 0
+   imdb "Jack Reacher: Never Go Back" 2016 -> Jack Reacher: Never Go Back (2016, feature) | Never Go Back (2017, feature) | We Can Never Go Back (2026, short) | Never Go Back (2020, feature) [sem img] | Dennis Lloyd: Never Go Back (2019, musicVideo) | Never Go Back (2012, short)
+ok: Jack Reacher: Sem Retorno -> Jack Reacher: Never Go Back (2016) (IMDb)
+   imdb "The Tomorrow War" 2021 -> The Tomorrow War (2021, feature) | Tomorrow, When the War Began (2010, feature) | Tomorrow, When the War Began (2016, TV mini-series) | Tomorrow Was the War (1987, feature) | Tomorrow After the War (2015, feature) | A jesli jutro wojna sie skonczy (2023, feature)
+ok: A Guerra do Amanhã -> The Tomorrow War (2021) (IMDb)
+   imdb "Warrior" 2019 -> Warrior (2011, feature) | Warrior (2019, TV series) | Way of the Warrior Kid (2026, feature) | Desert Warrior (2025, feature) | The 13th Warrior (1999, feature) | The Road Warrior (1981, feature)
+ok: Warrior -> Warrior (2019) (IMDb)
+   imdb "Bosch" 2014 -> Bosch (2014, TV series) | Bosch: Start of Watch (2027, TV series) | Bosch: Legacy (2022, TV series) | Johnny Yong Bosch (?, ?) | Ocean Boy (2022, feature) | Jorge Bosch (?, ?) [sem img]
+ok: Bosch -> Bosch (2014) (IMDb)
+   imdb "Mayor of Kingstown" 2021 -> Mayor of Kingstown (2021, TV series) | Mark Gerretsen (?, ?) [sem img] | Two Mics Up Eps. 127 Mayor of Kingston Celebrity Actor Marcus Brandon (2023, podcastSeries)
+ok: O Dono de Kingstown -> Mayor of Kingstown (2021) (IMDb)
+   imdb "Justified" 2010 -> Justified (2010, TV series) | Justified: City Primeval (2023, TV mini-series) | Justified (2016, short) | Justified (2018, feature) | Bonnie & Clyde: Justified (2013, video) | Justified (2025, short)
+ok: Justified -> Justified (2010) (IMDb)
+ok: Baki Hanma -> Baki Hanma (AniList)
+ok: Sekiro: No Defeat -> Sekiro: No Defeat (AniList)
+ok: Lord of Mysteries (2ª temporada) -> Lord of Mysteries (AniList)
+ok: Sakamoto Days (2ª temporada) -> SAKAMOTO DAYS (AniList)
+Pronto. Com capa: 10. Sem capa: 0
