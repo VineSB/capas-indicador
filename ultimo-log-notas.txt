@@ -1,3 +1,5 @@
    jikan falhou: fetch failed ETIMEDOUT
-anime: Grimgar of Fantasy and Ash (Hai to Gensou no Grimgar) -> Grimgar of Fantasy and Ash (2016) (AniList) | AniList 7.4 | MAL null | Kitsu 7.7
-Pronto. Com nota: 641 de 645
+anime: The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend -> The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend (2027) (AniList) | AniList 7.1 | MAL null | Kitsu null
+   jikan falhou: fetch failed ETIMEDOUT
+anime: The Reincarnated Elf (Majutsu wo Kiwamete Tabi ni Deta Tensei Elf) -> The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend (2027) (AniList) | AniList 7.1 | MAL null | Kitsu null
+Pronto. Com nota: 643 de 647
